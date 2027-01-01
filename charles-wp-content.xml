@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	
+	<!-- generator="WordPress/7.2" created="2027-01-01 13:27" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -27,15 +27,15 @@
 
 <channel>
 	<title>Charles Le Morvan</title>
-	<link>https://charles.mikimalio.com</link>
+	<link>https://charles.minimalio.org</link>
 	<description></description>
-	<pubDate>Tue, 23 Sep 2025 12:59:52 +0000</pubDate>
+	<pubDate>Fri, 01 Jan 2027 13:27:19 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>https://charles.mikimalio.com</wp:base_site_url>
-	<wp:base_blog_url>https://charles.mikimalio.com</wp:base_blog_url>
+	<wp:base_site_url>https://charles.minimalio.org</wp:base_site_url>
+	<wp:base_blog_url>https://charles.minimalio.org</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[Minimalio]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Minimalio]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[root]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Minimalio]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 		<wp:category>
 		<wp:term_id>1</wp:term_id>
@@ -60,13 +60,13 @@
 	<wp:term><wp:term_id>5</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[secondary-2]]></wp:term_slug><wp:term_name><![CDATA[secondary (2)]]></wp:term_name>
 </wp:term>
 
-	
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 		<item>
 		<title><![CDATA[Photography]]></title>
-		<link>https://charles.mikimalio.com/</link>
+		<link>https://charles.minimalio.org/</link>
 		<pubDate>Fri, 11 Jul 2025 09:44:12 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/?page_id=9</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
@@ -92,9 +92,9 @@
 							</item>
 					<item>
 		<title><![CDATA[Ideas]]></title>
-		<link>https://charles.mikimalio.com/ideas/</link>
+		<link>https://charles.minimalio.org/ideas/</link>
 		<pubDate>Fri, 11 Jul 2025 09:44:55 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/?page_id=12</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
@@ -120,10 +120,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://charles.mikimalio.com/13/</link>
+		<link>https://charles.minimalio.org/13/</link>
 		<pubDate>Tue, 23 Sep 2025 11:54:24 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/2025/09/23/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/2025/09/23/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -177,10 +177,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://charles.mikimalio.com/14/</link>
+		<link>https://charles.minimalio.org/14/</link>
 		<pubDate>Tue, 23 Sep 2025 11:54:24 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/2025/09/23/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/2025/09/23/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -233,119 +233,10 @@
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[The Moon #1]]></title>
-		<link>https://charles.mikimalio.com/portfolio/the-moon-1/</link>
-		<pubDate>Fri, 11 Jul 2025 09:48:02 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/childs/child2/?post_type=portfolio&#038;p=36</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:heading {"textAlign":"center","level":5} -->
-<h5 class="wp-block-heading has-text-align-center">Photographic Chart of the Moon</h5>
-<!-- /wp:heading -->
-
-<!-- wp:spacer {"height":"2rem"} -->
-<div style="height:2rem" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->
-
-<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"280455e3","galleryStyle":"grid","imageRatio":"3-4","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":233,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-233x300.webp","orientation":"portrait"},"large":{"height":1024,"width":794,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-794x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp","height":1548,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":120,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i-a_photographic_chart_of_the_moon_plate_i-a_2018-22-1-25/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":233,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-233x300.webp","orientation":"portrait"},"large":{"height":1024,"width":795,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-795x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp","height":1546,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":121,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_ii-a_photographic_chart_of_the_moon_plate_ii-a_2018-22-1-26/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":236,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-236x300.webp","orientation":"portrait"},"large":{"height":1024,"width":807,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-807x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp","height":1523,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":119,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018-22-1-1/","caption":""}],"colDevice":"smartphone","deskCol":5,"tabCol":4,"phoneCol":2} -->
-<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-5 md:grid-cols-4 grid-cols-2 dg__2 tg__2 pg__2" data-id="280455e3" data-grid="grid" id="280455e3"><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp" alt="Gallery Image" class="wp-image-120"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp" alt="Gallery Image" class="wp-image-121"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp" alt="Gallery Image" class="wp-image-119"/></a></figure></figure>
-<!-- /wp:minimalio-blocks/minimalio-gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>36</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-11 09:48:02]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-11 09:48:02]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-09-23 12:22:33]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-09-23 12:22:33]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[the-moon-1]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[121]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[The Moon is my favorite]]></title>
-		<link>https://charles.mikimalio.com/when-i-think-about-the-moon/</link>
-		<pubDate>Fri, 11 Jul 2025 09:48:27 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/childs/child2/?p=39</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":119,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-807x1024.webp" alt="" class="wp-image-119"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>39</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-11 09:48:27]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-11 09:48:27]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-09-23 12:24:56]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-09-23 12:24:56]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[when-i-think-about-the-moon]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="visions"><![CDATA[Visions]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[119]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
 		<title><![CDATA[photography-portfolio]]></title>
-		<link>https://charles.mikimalio.com/photography-portfolio/</link>
+		<link>https://charles.minimalio.org/photography-portfolio/</link>
 		<pubDate>Fri, 11 Jul 2025 10:08:11 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/2025/07/11/photography-portfolio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[.post-card figure img {
@@ -368,22 +259,187 @@
 		<wp:is_sticky>0</wp:is_sticky>
 														</item>
 					<item>
-		<title><![CDATA[The Moon #2]]></title>
-		<link>https://charles.mikimalio.com/portfolio/the-moon-2/</link>
-		<pubDate>Fri, 11 Jul 2025 10:44:40 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/childs/child2/?post_type=portfolio&#038;p=73</guid>
+		<title><![CDATA[carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018-22-1-3/</link>
+		<pubDate>Fri, 11 Jul 2025 12:57:52 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>122</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-11 12:57:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-11 12:57:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 12:57:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 12:57:52]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018-22-1-3]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>36</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1528;s:4:"file";s:109:"2025/07/carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3.webp";s:8:"filesize";i:527576;s:5:"sizes";a:4:{s:6:"medium";a:5:{s:4:"file";s:109:"carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3-236x300.webp";s:5:"width";i:236;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:20038;}s:5:"large";a:5:{s:4:"file";s:110:"carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3-804x1024.webp";s:5:"width";i:804;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:183794;}s:9:"thumbnail";a:5:{s:4:"file";s:109:"carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8220;}s:12:"medium_large";a:5:{s:4:"file";s:109:"carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3-768x978.webp";s:5:"width";i:768;s:6:"height";i:978;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:169310;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018-22-1-9/</link>
+		<pubDate>Fri, 11 Jul 2025 12:57:58 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>124</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-11 12:57:58]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-11 12:57:58]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 12:57:58]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 12:57:58]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018-22-1-9]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>36</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1517;s:4:"file";s:107:"2025/07/carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9.webp";s:8:"filesize";i:508026;s:5:"sizes";a:4:{s:6:"medium";a:5:{s:4:"file";s:107:"carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9-237x300.webp";s:5:"width";i:237;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:15706;}s:5:"large";a:5:{s:4:"file";s:108:"carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9-810x1024.webp";s:5:"width";i:810;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:165026;}s:9:"thumbnail";a:5:{s:4:"file";s:107:"carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:6406;}s:12:"medium_large";a:5:{s:4:"file";s:107:"carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9-768x971.webp";s:5:"width";i:768;s:6:"height";i:971;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:150474;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018-22-1-7/</link>
+		<pubDate>Fri, 11 Jul 2025 12:58:07 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>127</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-11 12:58:07]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-11 12:58:07]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 12:58:07]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 12:58:07]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018-22-1-7]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>36</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1504;s:4:"file";s:109:"2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp";s:8:"filesize";i:376082;s:5:"sizes";a:4:{s:6:"medium";a:5:{s:4:"file";s:109:"carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-239x300.webp";s:5:"width";i:239;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11526;}s:5:"large";a:5:{s:4:"file";s:110:"carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-817x1024.webp";s:5:"width";i:817;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:115846;}s:9:"thumbnail";a:5:{s:4:"file";s:109:"carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4676;}s:12:"medium_large";a:5:{s:4:"file";s:109:"carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-768x963.webp";s:5:"width";i:768;s:6:"height";i:963;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:102798;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii-a_photographic_chart_of_the_moon_plate_vii-a_2018-22-1-31/</link>
+		<pubDate>Fri, 11 Jul 2025 12:58:10 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>128</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-11 12:58:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-11 12:58:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 12:58:10]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 12:58:10]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_vii-a_photographic_chart_of_the_moon_plate_vii-a_2018-22-1-31]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>36</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1533;s:4:"file";s:114:"2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp";s:8:"filesize";i:410846;s:5:"sizes";a:4:{s:6:"medium";a:5:{s:4:"file";s:114:"carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-235x300.webp";s:5:"width";i:235;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14826;}s:5:"large";a:5:{s:4:"file";s:115:"carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-802x1024.webp";s:5:"width";i:802;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:130294;}s:9:"thumbnail";a:5:{s:4:"file";s:114:"carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:6398;}s:12:"medium_large";a:5:{s:4:"file";s:114:"carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-768x981.webp";s:5:"width";i:768;s:6:"height";i:981;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:120002;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_viii-a_photographic_chart_of_the_moon_plate_viii-a_2018-22-1-32/</link>
+		<pubDate>Fri, 11 Jul 2025 12:58:13 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>129</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-11 12:58:13]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-11 12:58:13]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 12:58:13]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 12:58:13]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_viii-a_photographic_chart_of_the_moon_plate_viii-a_2018-22-1-32]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>36</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1555;s:4:"file";s:116:"2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp";s:8:"filesize";i:465374;s:5:"sizes";a:5:{s:6:"medium";a:5:{s:4:"file";s:116:"carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-232x300.webp";s:5:"width";i:232;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:15260;}s:5:"large";a:5:{s:4:"file";s:117:"carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-790x1024.webp";s:5:"width";i:790;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:149498;}s:9:"thumbnail";a:5:{s:4:"file";s:116:"carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:6350;}s:12:"medium_large";a:5:{s:4:"file";s:116:"carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-768x995.webp";s:5:"width";i:768;s:6:"height";i:995;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:141742;}s:9:"1536x1536";a:5:{s:4:"file";s:118:"carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-1185x1536.webp";s:5:"width";i:1185;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:308208;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[The Moon #7]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-7/</link>
+		<pubDate>Tue, 02 Sep 2025 13:12:33 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/childs/child2/?post_type=portfolio&#038;p=219</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":120,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-794x1024.webp" alt="" class="wp-image-120"/></figure>
+<div class="wp-block-column"><!-- wp:image {"id":127,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-817x1024.webp" alt="" class="wp-image-127"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Photographic Chart of the Moon, plate 2</h3>
+<h3 class="wp-block-heading">Photographic Chart of the Moon, plate 7</h3>
 <!-- /wp:heading -->
 
 <!-- wp:heading {"level":4} -->
@@ -408,18 +464,18 @@
 <div style="height:2rem" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
-<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"e3cbfd28","galleryStyle":"grid","imageRatio":"3-4","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":233,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-233x300.webp","orientation":"portrait"},"large":{"height":1024,"width":795,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-795x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp","height":1546,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":121,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_ii-a_photographic_chart_of_the_moon_plate_ii-a_2018-22-1-26/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":233,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-233x300.webp","orientation":"portrait"},"large":{"height":1024,"width":794,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-794x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp","height":1548,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":120,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i-a_photographic_chart_of_the_moon_plate_i-a_2018-22-1-25/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":236,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-236x300.webp","orientation":"portrait"},"large":{"height":1024,"width":807,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-807x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp","height":1523,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":119,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018-22-1-1/","caption":""}],"colDevice":"smartphone","deskCol":5,"tabCol":3,"phoneCol":2} -->
-<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-5 md:grid-cols-3 grid-cols-2 dg__2 tg__2 pg__2" data-id="e3cbfd28" data-grid="grid" id="e3cbfd28"><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp" alt="Gallery Image" class="wp-image-121"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp" alt="Gallery Image" class="wp-image-120"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp" alt="Gallery Image" class="wp-image-119"/></a></figure></figure>
+<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"26812cfd","galleryStyle":"grid","imageRatio":"3-4","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":232,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-232x300.webp","orientation":"portrait"},"large":{"height":1024,"width":790,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-790x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp","height":1555,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":129,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_viii-a_photographic_chart_of_the_moon_plate_viii-a_2018-22-1-32/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":235,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-235x300.webp","orientation":"portrait"},"large":{"height":1024,"width":802,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-802x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp","height":1533,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":128,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii-a_photographic_chart_of_the_moon_plate_vii-a_2018-22-1-31/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":239,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-239x300.webp","orientation":"portrait"},"large":{"height":1024,"width":817,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-817x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp","height":1504,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":127,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018-22-1-7/","caption":""}],"colDevice":"smartphone","deskCol":5,"tabCol":3,"phoneCol":2} -->
+<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-5 md:grid-cols-3 grid-cols-2 dg__2 tg__2 pg__2" data-id="26812cfd" data-grid="grid" id="26812cfd"><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp" alt="Gallery Image" class="wp-image-129"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp" alt="Gallery Image" class="wp-image-128"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp" alt="Gallery Image" class="wp-image-127"/></a></figure></figure>
 <!-- /wp:minimalio-blocks/minimalio-gallery -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>73</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-11 10:44:40]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-11 10:44:40]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-09-23 12:24:04]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-09-23 12:24:04]]></wp:post_modified_gmt>
+		<wp:post_id>219</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-02 13:12:33]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-02 13:12:33]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-02 13:12:33]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-02 13:12:33]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[the-moon-2]]></wp:post_name>
+		<wp:post_name><![CDATA[the-moon-7]]></wp:post_name>
 		<wp:status><![CDATA[publish]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
@@ -427,6 +483,10 @@
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
 														<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[127]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
 		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
@@ -441,196 +501,13 @@
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[120]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[The Moon #3]]></title>
-		<link>https://charles.mikimalio.com/portfolio/the-moon-3/</link>
-		<pubDate>Fri, 11 Jul 2025 10:44:47 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/childs/child2/?post_type=portfolio&#038;p=74</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":119,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-807x1024.webp" alt="" class="wp-image-119"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Photographic Chart of the Moon, plate 3</h3>
-<!-- /wp:heading -->
-
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">Medium</h4>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>photogravure with ink on tissue paper overlay</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">Dimensions</h4>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>image: 31.1 × 25.5 cm (12 1/4 × 10 1/16 in.)<br>plate: 38.9 × 29.5 cm (15 5/16 × 11 5/8 in.)<br>sheet: 49 × 37.9 cm (19 5/16 × 14 15/16 in.)<br>tissue: 42.55 × 37.47 cm (16 3/4 × 14 3/4 in.)</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->
-
-<!-- wp:spacer {"height":"2rem"} -->
-<div style="height:2rem" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->
-
-<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"dc7a2036","galleryStyle":"grid","imageRatio":"3-4","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":233,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-233x300.webp","orientation":"portrait"},"large":{"height":1024,"width":795,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-795x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp","height":1546,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":121,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_ii-a_photographic_chart_of_the_moon_plate_ii-a_2018-22-1-26/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":233,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-233x300.webp","orientation":"portrait"},"large":{"height":1024,"width":794,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-794x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp","height":1548,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":120,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i-a_photographic_chart_of_the_moon_plate_i-a_2018-22-1-25/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":236,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-236x300.webp","orientation":"portrait"},"large":{"height":1024,"width":807,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-807x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp","height":1523,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":119,"url":"https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp","alt":"","link":"https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018-22-1-1/","caption":""}],"colDevice":"smartphone","deskCol":5,"tabCol":3,"phoneCol":2} -->
-<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-5 md:grid-cols-3 grid-cols-2 dg__2 tg__2 pg__2" data-id="dc7a2036" data-grid="grid" id="dc7a2036"><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp" alt="Gallery Image" class="wp-image-121"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp" alt="Gallery Image" class="wp-image-120"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp" alt="Gallery Image" class="wp-image-119"/></a></figure></figure>
-<!-- /wp:minimalio-blocks/minimalio-gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>74</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-11 10:44:47]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-11 10:44:47]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-09-23 12:23:49]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-09-23 12:23:49]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[the-moon-3]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[119]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1]]></title>
-		<link>https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018-22-1-1/</link>
-		<pubDate>Fri, 11 Jul 2025 12:57:38 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>119</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-11 12:57:38]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-11 12:57:38]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-11 12:57:38]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-11 12:57:38]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018-22-1-1]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>36</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1523;s:4:"file";s:105:"2025/07/carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1.webp";s:8:"filesize";i:454980;s:5:"sizes";a:4:{s:6:"medium";a:5:{s:4:"file";s:105:"carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-236x300.webp";s:5:"width";i:236;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11624;}s:5:"large";a:5:{s:4:"file";s:106:"carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-807x1024.webp";s:5:"width";i:807;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:138410;}s:9:"thumbnail";a:5:{s:4:"file";s:105:"carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4724;}s:12:"medium_large";a:5:{s:4:"file";s:105:"carte_photographique_de_la_lune_planche_i_photographic_chart_of_the_moon_plate_i_2018.22.1.1-768x975.webp";s:5:"width";i:768;s:6:"height";i:975;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:124292;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25]]></title>
-		<link>https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_i-a_photographic_chart_of_the_moon_plate_i-a_2018-22-1-25/</link>
-		<pubDate>Fri, 11 Jul 2025 12:57:41 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>120</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-11 12:57:41]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-11 12:57:41]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-11 12:57:41]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-11 12:57:41]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_i-a_photographic_chart_of_the_moon_plate_i-a_2018-22-1-25]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>36</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1548;s:4:"file";s:110:"2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25.webp";s:8:"filesize";i:437424;s:5:"sizes";a:5:{s:6:"medium";a:5:{s:4:"file";s:110:"carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-233x300.webp";s:5:"width";i:233;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14748;}s:5:"large";a:5:{s:4:"file";s:111:"carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-794x1024.webp";s:5:"width";i:794;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:137512;}s:9:"thumbnail";a:5:{s:4:"file";s:110:"carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:6354;}s:12:"medium_large";a:5:{s:4:"file";s:110:"carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-768x991.webp";s:5:"width";i:768;s:6:"height";i:991;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:129980;}s:9:"1536x1536";a:5:{s:4:"file";s:112:"carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-1191x1536.webp";s:5:"width";i:1191;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:294070;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26]]></title>
-		<link>https://charles.mikimalio.com/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_ii-a_photographic_chart_of_the_moon_plate_ii-a_2018-22-1-26/</link>
-		<pubDate>Fri, 11 Jul 2025 12:57:47 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>121</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-11 12:57:47]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-11 12:57:47]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-11 12:57:47]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-11 12:57:47]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[carte_photographique_de_la_lune_planche_ii-a_photographic_chart_of_the_moon_plate_ii-a_2018-22-1-26]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>36</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:1546;s:4:"file";s:112:"2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26.webp";s:8:"filesize";i:475638;s:5:"sizes";a:5:{s:6:"medium";a:5:{s:4:"file";s:112:"carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-233x300.webp";s:5:"width";i:233;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:17152;}s:5:"large";a:5:{s:4:"file";s:113:"carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-795x1024.webp";s:5:"width";i:795;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:164414;}s:9:"thumbnail";a:5:{s:4:"file";s:112:"carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:7316;}s:12:"medium_large";a:5:{s:4:"file";s:112:"carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-768x989.webp";s:5:"width";i:768;s:6:"height";i:989;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:155226;}s:9:"1536x1536";a:5:{s:4:"file";s:114:"carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-1192x1536.webp";s:5:"width";i:1192;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:330296;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Contact]]></title>
-		<link>https://charles.mikimalio.com/contact/</link>
+		<link>https://charles.minimalio.org/contact/</link>
 		<pubDate>Tue, 23 Sep 2025 10:02:54 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/?page_id=256</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:paragraph -->
@@ -658,9 +535,9 @@
 														</item>
 					<item>
 		<title><![CDATA[Exhibitions]]></title>
-		<link>https://charles.mikimalio.com/exhibitions/</link>
+		<link>https://charles.minimalio.org/exhibitions/</link>
 		<pubDate>Tue, 23 Sep 2025 11:00:48 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/?page_id=265</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:paragraph -->
@@ -684,10 +561,10 @@
 														</item>
 					<item>
 		<title><![CDATA[portrait]]></title>
-		<link>https://charles.mikimalio.com/biography/portrait/</link>
+		<link>https://charles.minimalio.org/biography/portrait/</link>
 		<pubDate>Tue, 23 Sep 2025 11:09:06 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/wp-content/uploads/2025/09/portrait.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/wp-content/uploads/2025/09/portrait.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -705,7 +582,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://charles.mikimalio.com/wp-content/uploads/2025/09/portrait.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://charles.minimalio.org/wp-content/uploads/2025/09/portrait.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/09/portrait.webp]]></wp:meta_value>
@@ -717,15 +594,15 @@
 							</item>
 					<item>
 		<title><![CDATA[Biography]]></title>
-		<link>https://charles.mikimalio.com/biography/</link>
+		<link>https://charles.minimalio.org/biography/</link>
 		<pubDate>Fri, 11 Jul 2025 09:45:13 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/?page_id=14</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"id":275,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://charles.mikimalio.com/domains/charles.mikimalio.com/wp-content/uploads/2025/09/portrait.webp" alt="" class="wp-image-275"/></figure>
+<figure class="wp-block-image size-full"><img src="https://charles.minimalio.org/wp-content/uploads/2025/09/portrait.webp" alt="" class="wp-image-275"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -773,10 +650,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://charles.mikimalio.com/278/</link>
+		<link>https://charles.minimalio.org/278/</link>
 		<pubDate>Tue, 23 Sep 2025 11:55:02 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/2025/09/23/278/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/2025/09/23/278/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -830,10 +707,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://charles.mikimalio.com/279/</link>
+		<link>https://charles.minimalio.org/279/</link>
 		<pubDate>Tue, 23 Sep 2025 11:55:02 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/2025/09/23/279/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/2025/09/23/279/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -887,10 +764,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://charles.mikimalio.com/280/</link>
+		<link>https://charles.minimalio.org/280/</link>
 		<pubDate>Tue, 23 Sep 2025 11:55:02 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/2025/09/23/280/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/2025/09/23/280/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -943,11 +820,35 @@
 		</wp:postmeta>
 							</item>
 					<item>
+		<title><![CDATA[very-simple-portfolio]]></title>
+		<link>https://charles.minimalio.org/very-simple-portfolio/</link>
+		<pubDate>Tue, 23 Sep 2025 13:02:12 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/very-simple-portfolio/</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>287</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-23 13:02:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-23 13:02:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 12:55:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 12:55:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[very-simple-portfolio]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[custom_css]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
+					<item>
 		<title><![CDATA[minimalio]]></title>
-		<link>https://charles.mikimalio.com/minimalio/</link>
-		<pubDate>Tue, 23 Sep 2025 12:27:46 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/minimalio/</guid>
+		<link>https://charles.minimalio.org/minimalio/</link>
+		<pubDate>Thu, 31 Dec 2026 13:42:53 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://charles.minimalio.org/minimalio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[/* mobile default bottom border */
 .vertical .header {
@@ -962,7 +863,7 @@
     top: 0 !important;
     padding: 0;
     z-index: 40;
-		border-right: 1px solid black;
+    border-right: 1px solid black;
   }
 
   .vertical .header {
@@ -988,7 +889,10 @@
   .vertical .header .header__col-right {
     flex: 1;
     align-items: flex-start;
-		margin-top:10rem;
+  }
+
+  .vertical .header .header__col-right .menu-main-container {
+    margin-top: 10rem;
   }
 
   .vertical .header .header__col-right .menu-main-container {
@@ -1017,22 +921,24 @@
     padding-right: 2rem;
     padding-bottom: var(--wp-admin--admin-bar--height);
   }
+}
+/* adjusting the footer for the end of the page content */
 
-  /* adjusting the footer for the end of the page content */
-	
-	@media screen and (min-width: 769px) {
-  .vertical .minimalio-footer {
-		padding-left:250px;
+@media screen and (min-width: 769px) {
+  .vertical > .minimalio-footer {
+    padding-left: 250px;
   }
-	}
-	
+}
+
 /* 	portfolio and blog filtering size */
 
-	.posts-ajax__row, .posts__categories-wrapper {
+.posts-ajax__row,
+.posts__categories-wrapper {
   margin-top: 7px;
 }
-	
-	body .posts__tab-label, body .posts-ajax__tab-label {
+
+body .posts__tab-label,
+body .posts-ajax__tab-label {
   font-size: 16px;
 }
 
@@ -1041,28 +947,32 @@
 .portfolio-post-type .post-card-3 {
   border: 1px solid black;
 }
-	
-	.portfolio-post-type .post-card-3:hover .post-card__body {
+
+.portfolio-post-type .post-card-3:hover .post-card__body {
   border: none;
 }
 
+.portfolio-post-type .post-card-3 .post-card__heading {
+  font-size: 18px;
+}
+
 /* blog post cards border	 */
-	
-	.blog-post-type .post-card {
-		  border: 1px solid black;
-	}
-	
-		
-	.blog-post-type .post-card .post-card__body {
-padding-left:1rem;
-		padding-right:1rem;
-	}]]></content:encoded>
+
+.blog-post-type .post-card {
+  border: 1px solid black;
+}
+
+.blog-post-type .post-card .post-card__body {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>291</wp:post_id>
-		<wp:post_date><![CDATA[2025-09-23 12:27:46]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-09-23 12:27:46]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-09-23 12:59:23]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-09-23 12:59:23]]></wp:post_modified_gmt>
+		<wp:post_id>297</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:42:53]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:42:53]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:42:53]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:42:53]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[minimalio]]></wp:post_name>
@@ -1075,10 +985,10 @@ padding-left:1rem;
 														</item>
 					<item>
 		<title><![CDATA[Navigation]]></title>
-		<link>https://charles.mikimalio.com/navigation/</link>
+		<link>https://charles.minimalio.org/navigation/</link>
 		<pubDate>Tue, 23 Sep 2025 11:53:21 +0000</pubDate>
 		<dc:creator><![CDATA[]]></dc:creator>
-		<guid isPermaLink="false">https://charles.mikimalio.com/domains/charles.mikimalio.com/2025/09/23/navigation/</guid>
+		<guid isPermaLink="false">https://charles.minimalio.org/2025/09/23/navigation/</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:page-list /-->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -1099,9 +1009,9 @@ padding-left:1rem;
 														</item>
 					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://charles.mikimalio.com/wp-global-styles-photography-portfolio/</link>
+		<link>https://charles.minimalio.org/wp-global-styles-photography-portfolio/</link>
 		<pubDate>Fri, 11 Jul 2025 09:44:04 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/2025/07/11/wp-global-styles-photography-portfolio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
@@ -1123,10 +1033,65 @@ padding-left:1rem;
 										<category domain="wp_theme" nicename="photography-portfolio"><![CDATA[photography-portfolio]]></category>
 						</item>
 					<item>
+		<title><![CDATA[The Moon is my favorite]]></title>
+		<link>https://charles.minimalio.org/when-i-think-about-the-moon/</link>
+		<pubDate>Fri, 11 Jul 2025 09:48:27 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/childs/child2/?p=39</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
+<div class="wp-block-column" style="flex-basis:25%"></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"50%"} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":128,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-802x1024.webp" alt="" class="wp-image-128"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"25%"} -->
+<div class="wp-block-column" style="flex-basis:25%"></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>39</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-11 09:48:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-11 09:48:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 09:48:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 09:48:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[when-i-think-about-the-moon]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="visions"><![CDATA[Visions]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[128]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[Bright side of the Moon]]></title>
-		<link>https://charles.mikimalio.com/bright-side-of-the-moon/</link>
+		<link>https://charles.minimalio.org/bright-side-of-the-moon/</link>
 		<pubDate>Fri, 11 Jul 2025 13:22:37 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/?p=143</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
@@ -1139,8 +1104,8 @@ padding-left:1rem;
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:image {"id":120,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_i.a_photographic_chart_of_the_moon_plate_i.a_2018.22.1.25-794x1024.webp" alt="" class="wp-image-120"/></figure>
+<!-- wp:image {"id":129,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-790x1024.webp" alt="" class="wp-image-129"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -1156,8 +1121,8 @@ padding-left:1rem;
 		<wp:post_id>143</wp:post_id>
 		<wp:post_date><![CDATA[2025-07-11 13:22:37]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2025-07-11 13:22:37]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-09-23 12:24:44]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-09-23 12:24:44]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 13:22:37]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 13:22:37]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[bright-side-of-the-moon]]></wp:post_name>
@@ -1169,6 +1134,10 @@ padding-left:1rem;
 		<wp:is_sticky>0</wp:is_sticky>
 										<category domain="category" nicename="visions"><![CDATA[Visions]]></category>
 						<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[129]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
 		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
@@ -1176,16 +1145,12 @@ padding-left:1rem;
 		<wp:meta_key><![CDATA[_wp_old_slug]]></wp:meta_key>
 		<wp:meta_value><![CDATA[when-i-think-about-the-moon-2]]></wp:meta_value>
 		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[120]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[I wish I was a moon]]></title>
-		<link>https://charles.mikimalio.com/i-wish-i-was-a-moon/</link>
+		<link>https://charles.minimalio.org/i-wish-i-was-a-moon/</link>
 		<pubDate>Fri, 11 Jul 2025 13:23:16 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/?p=145</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
@@ -1198,8 +1163,8 @@ padding-left:1rem;
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:image {"id":121,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://charles.mikimalio.com/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ii.a_photographic_chart_of_the_moon_plate_ii.a_2018.22.1.26-795x1024.webp" alt="" class="wp-image-121"/></figure>
+<!-- wp:image {"id":127,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-817x1024.webp" alt="" class="wp-image-127"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -1215,8 +1180,8 @@ padding-left:1rem;
 		<wp:post_id>145</wp:post_id>
 		<wp:post_date><![CDATA[2025-07-11 13:23:16]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2025-07-11 13:23:16]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-09-23 12:24:32]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-09-23 12:24:32]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2025-07-11 13:23:16]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-11 13:23:16]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[i-wish-i-was-a-moon]]></wp:post_name>
@@ -1229,14 +1194,14 @@ padding-left:1rem;
 										<category domain="category" nicename="wishes"><![CDATA[Wishes]]></category>
 						<wp:postmeta>
 		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[121]]></wp:meta_value>
+		<wp:meta_value><![CDATA[127]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://charles.mikimalio.com/wp-global-styles-simple-portfolio/</link>
+		<link>https://charles.minimalio.org/wp-global-styles-simple-portfolio/</link>
 		<pubDate>Tue, 02 Sep 2025 13:11:46 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/2025/09/02/wp-global-styles-simple-portfolio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
@@ -1258,10 +1223,170 @@ padding-left:1rem;
 										<category domain="wp_theme" nicename="simple-portfolio"><![CDATA[simple-portfolio]]></category>
 						</item>
 					<item>
+		<title><![CDATA[The Moon #8]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-8/</link>
+		<pubDate>Tue, 02 Sep 2025 13:12:48 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/childs/child2/?post_type=portfolio&#038;p=221</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":122,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_iii_photographic_chart_of_the_moon_plate_iii_2018.22.1.3-804x1024.webp" alt="" class="wp-image-122"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Photographic Chart of the Moon, plate 8</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Medium</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>photogravure with ink on tissue paper overlay</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Dimensions</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>image: 31.1 × 25.5 cm (12 1/4 × 10 1/16 in.)<br>plate: 38.9 × 29.5 cm (15 5/16 × 11 5/8 in.)<br>sheet: 49 × 37.9 cm (19 5/16 × 14 15/16 in.)<br>tissue: 42.55 × 37.47 cm (16 3/4 × 14 3/4 in.)</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:spacer {"height":"2rem"} -->
+<div style="height:2rem" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"ad28e609","galleryStyle":"grid","imageRatio":"3-4","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":232,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-232x300.webp","orientation":"portrait"},"large":{"height":1024,"width":790,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-790x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp","height":1555,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":129,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_viii-a_photographic_chart_of_the_moon_plate_viii-a_2018-22-1-32/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":235,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-235x300.webp","orientation":"portrait"},"large":{"height":1024,"width":802,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-802x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp","height":1533,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":128,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii-a_photographic_chart_of_the_moon_plate_vii-a_2018-22-1-31/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":239,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-239x300.webp","orientation":"portrait"},"large":{"height":1024,"width":817,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-817x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp","height":1504,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":127,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018-22-1-7/","caption":""}],"colDevice":"smartphone","deskCol":5,"tabCol":3,"phoneCol":2} -->
+<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-5 md:grid-cols-3 grid-cols-2 dg__2 tg__2 pg__2" data-id="ad28e609" data-grid="grid" id="ad28e609"><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp" alt="Gallery Image" class="wp-image-129"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp" alt="Gallery Image" class="wp-image-128"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp" alt="Gallery Image" class="wp-image-127"/></a></figure></figure>
+<!-- /wp:minimalio-blocks/minimalio-gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>221</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-02 13:12:48]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-02 13:12:48]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-02 13:12:48]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-02 13:12:48]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-moon-8]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[122]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[The Moon #9]]></title>
+		<link>https://charles.minimalio.org/portfolio/the-moon-9/</link>
+		<pubDate>Tue, 02 Sep 2025 13:12:55 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/childs/child2/?post_type=portfolio&#038;p=222</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":124,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_ix_photographic_chart_of_the_moon_plate_ix_2018.22.1.9-810x1024.webp" alt="" class="wp-image-124"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Photographic Chart of the Moon, plate 9</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Medium</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>photogravure with ink on tissue paper overlay</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Dimensions</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>image: 31.1 × 25.5 cm (12 1/4 × 10 1/16 in.)<br>plate: 38.9 × 29.5 cm (15 5/16 × 11 5/8 in.)<br>sheet: 49 × 37.9 cm (19 5/16 × 14 15/16 in.)<br>tissue: 42.55 × 37.47 cm (16 3/4 × 14 3/4 in.)</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:spacer {"height":"2rem"} -->
+<div style="height:2rem" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"2de76b66","galleryStyle":"grid","imageRatio":"3-4","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":232,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-232x300.webp","orientation":"portrait"},"large":{"height":1024,"width":790,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32-790x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp","height":1555,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":129,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_viii-a_photographic_chart_of_the_moon_plate_viii-a_2018-22-1-32/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":235,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-235x300.webp","orientation":"portrait"},"large":{"height":1024,"width":802,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31-802x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp","height":1533,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":128,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii-a_photographic_chart_of_the_moon_plate_vii-a_2018-22-1-31/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":239,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-239x300.webp","orientation":"portrait"},"large":{"height":1024,"width":817,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7-817x1024.webp","orientation":"portrait"},"full":{"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp","height":1504,"width":1200,"orientation":"portrait"}},"mime":"image/webp","type":"image","subtype":"webp","id":127,"url":"https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp","alt":"","link":"http://localhost:8888/childs/child2/portfolio/the-moon-1/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018-22-1-7/","caption":""}],"colDevice":"smartphone","deskCol":5,"tabCol":3,"phoneCol":2} -->
+<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-5 md:grid-cols-3 grid-cols-2 dg__2 tg__2 pg__2" data-id="2de76b66" data-grid="grid" id="2de76b66"><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_viii.a_photographic_chart_of_the_moon_plate_viii.a_2018.22.1.32.webp" alt="Gallery Image" class="wp-image-129"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii.a_photographic_chart_of_the_moon_plate_vii.a_2018.22.1.31.webp" alt="Gallery Image" class="wp-image-128"/></a></figure><figure class="wp-block-image none ratio_3-4"><a href="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp"><img src="https://charles.minimalio.org/wp-content/uploads/2025/07/carte_photographique_de_la_lune_planche_vii_photographic_chart_of_the_moon_plate_vii_2018.22.1.7.webp" alt="Gallery Image" class="wp-image-127"/></a></figure></figure>
+<!-- /wp:minimalio-blocks/minimalio-gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>222</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-02 13:12:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-02 13:12:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-02 13:12:55]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-02 13:12:55]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-moon-9]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[124]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://charles.mikimalio.com/wp-global-styles-very-simple-portfolio/</link>
+		<link>https://charles.minimalio.org/wp-global-styles-very-simple-portfolio/</link>
 		<pubDate>Tue, 23 Sep 2025 10:02:22 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/2025/09/23/wp-global-styles-very-simple-portfolio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
@@ -1284,9 +1409,9 @@ padding-left:1rem;
 						</item>
 					<item>
 		<title><![CDATA[Navigation]]></title>
-		<link>https://charles.mikimalio.com/navigation-2/</link>
+		<link>https://charles.minimalio.org/navigation-2/</link>
 		<pubDate>Fri, 11 Jul 2025 09:29:10 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/childs/child2/2025/07/11/navigation/</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:page-list /-->]]></content:encoded>

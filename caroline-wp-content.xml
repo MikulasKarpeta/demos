@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	
+	<!-- generator="WordPress/7.2" created="2027-01-01 14:11" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -27,15 +27,15 @@
 
 <channel>
 	<title>Caroline Doe</title>
-	<link>https://caroline.mikimalio.com</link>
+	<link>https://caroline.minimalio.org</link>
 	<description>Designer</description>
-	<pubDate>Tue, 01 Jul 2025 10:13:39 +0000</pubDate>
+	<pubDate>Fri, 01 Jan 2027 14:11:05 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>https://caroline.mikimalio.com</wp:base_site_url>
-	<wp:base_blog_url>https://caroline.mikimalio.com</wp:base_blog_url>
+	<wp:base_site_url>https://caroline.minimalio.org</wp:base_site_url>
+	<wp:base_blog_url>https://caroline.minimalio.org</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[Miki]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Miki]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[root]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Miki]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 		<wp:category>
 		<wp:term_id>1</wp:term_id>
@@ -67,13 +67,13 @@
 			<wp:term><wp:term_id>5</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[main]]></wp:term_slug><wp:term_name><![CDATA[main]]></wp:term_name>
 </wp:term>
 
-	
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 		<item>
 		<title><![CDATA[About me]]></title>
-		<link>https://caroline.mikimalio.com/about-me/</link>
+		<link>https://caroline.minimalio.org/about-me/</link>
 		<pubDate>Thu, 03 Aug 2023 10:17:22 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/demo1/demo1-5/?page_id=6</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
@@ -83,7 +83,7 @@
 
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"id":142,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/11/pexels-pixabay-458497.webp" alt="" class="wp-image-142"/></figure>
+<figure class="wp-block-image size-full"><img src="https://caroline.minimalio.org/wp-content/uploads/2023/11/pexels-pixabay-458497.webp" alt="" class="wp-image-142"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -153,15 +153,19 @@
 							</item>
 					<item>
 		<title><![CDATA[Crafting History]]></title>
-		<link>https://caroline.mikimalio.com/portfolio/camera-9/</link>
+		<link>https://caroline.minimalio.org/portfolio/camera-9/</link>
 		<pubDate>Thu, 03 Aug 2023 11:26:51 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/demo1/demo1-5/?post_type=portfolio&#038;p=23</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
+		<content:encoded><![CDATA[<!-- wp:group {"align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"></div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"66%"} -->
 <div class="wp-block-column" style="flex-basis:66%"><!-- wp:image {"id":120,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-3045246-2.webp" alt="" class="wp-image-120"/></figure>
+<figure class="wp-block-image size-full"><img src="https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-3045246-2.webp" alt="" class="wp-image-120"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -174,13 +178,29 @@
 <h5 class="wp-block-heading">To design old cameras, this visionary designer starts with a deep appreciation for the vintage aesthetics of photography. He painstakingly sources authentic materials and components that capture the essence of a bygone era. Every detail, from the leatherette finish to the tactile knobs, is carefully chosen to evoke a sense of nostalgia. His creations not only capture the look but also the feel of vintage cameras, transporting photographers to another time.</h5>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
+<!-- /wp:columns -->
+
+<!-- wp:spacer {"height":"4rem"} -->
+<div style="height:4rem" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>23</wp:post_id>
 		<wp:post_date><![CDATA[2023-08-03 11:26:51]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-08-03 11:26:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 10:10:55]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 10:10:55]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2023-11-27 16:24:48]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-27 16:24:48]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[camera-9]]></wp:post_name>
@@ -192,6 +212,10 @@
 		<wp:is_sticky>0</wp:is_sticky>
 										<category domain="portfolio-categories" nicename="vintage"><![CDATA[Vintage]]></category>
 						<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[104]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
 		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
@@ -203,26 +227,22 @@
 		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[]]></wp:meta_value>
 		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[120]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[The Art of Precision]]></title>
-		<link>https://caroline.mikimalio.com/portfolio/camera-11/</link>
+		<link>https://caroline.minimalio.org/portfolio/camera-11/</link>
 		<pubDate>Thu, 03 Aug 2023 11:26:29 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/demo1/demo1-5/?post_type=portfolio&#038;p=25</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
+		<content:encoded><![CDATA[<!-- wp:group {"align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"></div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"66%"} -->
 <div class="wp-block-column" style="flex-basis:66%"><!-- wp:image {"id":119,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-1983042-1.webp" alt="" class="wp-image-119"/></figure>
+<figure class="wp-block-image size-full"><img src="https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-1983042-1.webp" alt="" class="wp-image-119"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -235,13 +255,29 @@
 <h5 class="wp-block-heading">For this designer, precision is paramount. He employs a blend of traditional craftsmanship and modern engineering to ensure that his old cameras not only look authentic but also function flawlessly. Each camera is assembled by hand, with a keen eye for detail. From the shutter mechanism to the lens quality, every element is meticulously calibrated to offer the best possible photographic experience.</h5>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
+<!-- /wp:columns -->
+
+<!-- wp:spacer {"height":"4rem"} -->
+<div style="height:4rem" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>25</wp:post_id>
 		<wp:post_date><![CDATA[2023-08-03 11:26:29]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-08-03 11:26:29]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 10:11:04]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 10:11:04]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2023-11-27 16:26:30]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-27 16:26:30]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[camera-11]]></wp:post_name>
@@ -251,8 +287,12 @@
 		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="portfolio-categories" nicename="classic"><![CDATA[Classic]]></category>
+										<category domain="portfolio-categories" nicename="modern"><![CDATA[Modern]]></category>
 						<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[103]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
 		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
@@ -264,26 +304,22 @@
 		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[]]></wp:meta_value>
 		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[119]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Vintage Visions]]></title>
-		<link>https://caroline.mikimalio.com/portfolio/camera-12/</link>
+		<link>https://caroline.minimalio.org/portfolio/camera-12/</link>
 		<pubDate>Thu, 03 Aug 2023 11:27:23 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/demo1/demo1-5/?post_type=portfolio&#038;p=40</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
+		<content:encoded><![CDATA[<!-- wp:group {"align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"></div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"66%"} -->
 <div class="wp-block-column" style="flex-basis:66%"><!-- wp:image {"id":122,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-6828003-1.webp" alt="" class="wp-image-122"/></figure>
+<figure class="wp-block-image size-full"><img src="https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-6828003-1.webp" alt="" class="wp-image-122"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -296,13 +332,29 @@
 <h5 class="wp-block-heading">In a world of digital marvels, this designer's passion lies in resurrecting the charm of old cameras. His journey begins with meticulous research into the bygone eras of photography, studying the craftsmanship of vintage cameras and the artistic nuances of early photography techniques. Armed with this historical knowledge, he sets out to recreate these timeless gems, paying homage to the craftsmanship of a bygone era.</h5>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
+<!-- /wp:columns -->
+
+<!-- wp:spacer {"height":"4rem"} -->
+<div style="height:4rem" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>40</wp:post_id>
 		<wp:post_date><![CDATA[2023-08-03 11:27:23]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-08-03 11:27:23]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 10:11:30]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 10:11:30]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2024-01-08 12:39:01]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2024-01-08 12:39:01]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[camera-12]]></wp:post_name>
@@ -314,6 +366,10 @@
 		<wp:is_sticky>0</wp:is_sticky>
 										<category domain="portfolio-categories" nicename="modern"><![CDATA[Modern]]></category>
 						<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[106]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
 		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
@@ -323,22 +379,14 @@
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[122]]></wp:meta_value>
+		<wp:meta_value><![CDATA[757094147]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Cameras]]></title>
-		<link>https://caroline.mikimalio.com/</link>
+		<link>https://caroline.minimalio.org/</link>
 		<pubDate>Thu, 03 Aug 2023 10:17:12 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/demo1/demo1-5/?page_id=5</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
@@ -372,10 +420,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://caroline.mikimalio.com/73/</link>
+		<link>https://caroline.minimalio.org/73/</link>
 		<pubDate>Mon, 27 Nov 2023 12:37:50 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/2023/11/27/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/2023/11/27/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -429,10 +477,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://caroline.mikimalio.com/74/</link>
+		<link>https://caroline.minimalio.org/74/</link>
 		<pubDate>Mon, 27 Nov 2023 12:37:50 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/2023/11/27/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/2023/11/27/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -486,9 +534,9 @@
 							</item>
 					<item>
 		<title><![CDATA[wince-child]]></title>
-		<link>https://caroline.mikimalio.com/wince-child/</link>
+		<link>https://caroline.minimalio.org/wince-child/</link>
 		<pubDate>Fri, 15 Sep 2023 12:25:31 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/demo1/demo1-5/2023/09/15/wince-child/</guid>
 		<description></description>
 		<content:encoded><![CDATA[/* header */
@@ -533,9 +581,9 @@
 														</item>
 					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://caroline.mikimalio.com/wp-global-styles-wince-child/</link>
+		<link>https://caroline.minimalio.org/wp-global-styles-wince-child/</link>
 		<pubDate>Fri, 15 Sep 2023 12:23:19 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/demo1/demo1-5/2023/09/15/wp-global-styles-wince-child/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
@@ -557,11 +605,110 @@
 										<category domain="wp_theme" nicename="wince-child"><![CDATA[wince-child]]></category>
 						</item>
 					<item>
+		<title><![CDATA[pexels-alex-andrews-1983042_1K]]></title>
+		<link>https://caroline.minimalio.org/portfolio/camera-1/pexels-alex-andrews-1983042_1k/</link>
+		<pubDate>Mon, 27 Nov 2023 12:56:29 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-1983042_1K.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-27 12:56:29]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-11-27 12:56:29]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-11-27 12:56:29]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-27 12:56:29]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-alex-andrews-1983042_1k]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>15</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-1983042_1K.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/08/pexels-alex-andrews-1983042_1K.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:839;s:4:"file";s:43:"2023/08/pexels-alex-andrews-1983042_1K.webp";s:8:"filesize";i:74778;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:43:"pexels-alex-andrews-1983042_1K-300x252.webp";s:5:"width";i:300;s:6:"height";i:252;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14296;}s:9:"thumbnail";a:5:{s:4:"file";s:43:"pexels-alex-andrews-1983042_1K-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:5732;}s:12:"medium_large";a:5:{s:4:"file";s:43:"pexels-alex-andrews-1983042_1K-768x644.webp";s:5:"width";i:768;s:6:"height";i:644;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:57732;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-alex-andrews-3045246_1K]]></title>
+		<link>https://caroline.minimalio.org/portfolio/camera-1/pexels-alex-andrews-3045246_1k/</link>
+		<pubDate>Mon, 27 Nov 2023 12:56:30 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-3045246_1K.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-27 12:56:30]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-11-27 12:56:30]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-11-27 12:56:30]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-27 12:56:30]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-alex-andrews-3045246_1k]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>15</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-3045246_1K.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/08/pexels-alex-andrews-3045246_1K.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:667;s:4:"file";s:43:"2023/08/pexels-alex-andrews-3045246_1K.webp";s:8:"filesize";i:17872;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:43:"pexels-alex-andrews-3045246_1K-300x200.webp";s:5:"width";i:300;s:6:"height";i:200;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:2266;}s:9:"thumbnail";a:5:{s:4:"file";s:43:"pexels-alex-andrews-3045246_1K-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1424;}s:12:"medium_large";a:5:{s:4:"file";s:43:"pexels-alex-andrews-3045246_1K-768x512.webp";s:5:"width";i:768;s:6:"height";i:512;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:10582;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-alex-andrews-6828003_1K]]></title>
+		<link>https://caroline.minimalio.org/portfolio/camera-1/pexels-alex-andrews-6828003_1k/</link>
+		<pubDate>Mon, 27 Nov 2023 12:56:32 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-6828003_1K.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-27 12:56:32]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-11-27 12:56:32]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-11-27 12:56:32]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-27 12:56:32]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-alex-andrews-6828003_1k]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>15</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-6828003_1K.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/08/pexels-alex-andrews-6828003_1K.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:912;s:6:"height";i:1000;s:4:"file";s:43:"2023/08/pexels-alex-andrews-6828003_1K.webp";s:8:"filesize";i:54166;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:43:"pexels-alex-andrews-6828003_1K-274x300.webp";s:5:"width";i:274;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:7280;}s:9:"thumbnail";a:5:{s:4:"file";s:43:"pexels-alex-andrews-6828003_1K-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:2890;}s:12:"medium_large";a:5:{s:4:"file";s:43:"pexels-alex-andrews-6828003_1K-768x842.webp";s:5:"width";i:768;s:6:"height";i:842;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:42476;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[pexels-alex-andrews-1983042]]></title>
-		<link>https://caroline.mikimalio.com/pexels-alex-andrews-1983042-2/</link>
+		<link>https://caroline.minimalio.org/portfolio/camera-1/pexels-alex-andrews-1983042-2/</link>
 		<pubDate>Mon, 27 Nov 2023 13:04:44 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-1983042-1.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-1983042-1.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -574,12 +721,12 @@
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[pexels-alex-andrews-1983042-2]]></wp:post_name>
 		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
+		<wp:post_parent>15</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-1983042-1.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-1983042-1.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/08/pexels-alex-andrews-1983042-1.webp]]></wp:meta_value>
@@ -591,10 +738,10 @@
 							</item>
 					<item>
 		<title><![CDATA[pexels-alex-andrews-3045246]]></title>
-		<link>https://caroline.mikimalio.com/pexels-alex-andrews-3045246-6/</link>
+		<link>https://caroline.minimalio.org/portfolio/camera-1/pexels-alex-andrews-3045246-6/</link>
 		<pubDate>Mon, 27 Nov 2023 13:04:54 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-3045246-2.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-3045246-2.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -607,12 +754,12 @@
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[pexels-alex-andrews-3045246-6]]></wp:post_name>
 		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
+		<wp:post_parent>15</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-3045246-2.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-3045246-2.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/08/pexels-alex-andrews-3045246-2.webp]]></wp:meta_value>
@@ -624,10 +771,10 @@
 							</item>
 					<item>
 		<title><![CDATA[pexels-alex-andrews-6828003]]></title>
-		<link>https://caroline.mikimalio.com/pexels-alex-andrews-6828003-2/</link>
+		<link>https://caroline.minimalio.org/portfolio/camera-1/pexels-alex-andrews-6828003-2/</link>
 		<pubDate>Mon, 27 Nov 2023 13:05:11 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-6828003-1.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-6828003-1.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -640,12 +787,12 @@
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[pexels-alex-andrews-6828003-2]]></wp:post_name>
 		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
+		<wp:post_parent>15</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://caroline.mikimalio.com/wp-content/uploads/2023/08/pexels-alex-andrews-6828003-1.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://caroline.minimalio.org/wp-content/uploads/2023/08/pexels-alex-andrews-6828003-1.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/08/pexels-alex-andrews-6828003-1.webp]]></wp:meta_value>
@@ -657,10 +804,10 @@
 							</item>
 					<item>
 		<title><![CDATA[pexels-pixabay-458497]]></title>
-		<link>https://caroline.mikimalio.com/about-me/pexels-pixabay-458497/</link>
+		<link>https://caroline.minimalio.org/about-me/pexels-pixabay-458497/</link>
 		<pubDate>Mon, 27 Nov 2023 13:36:14 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-content/uploads/2023/11/pexels-pixabay-458497.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-content/uploads/2023/11/pexels-pixabay-458497.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -678,7 +825,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://caroline.mikimalio.com/wp-content/uploads/2023/11/pexels-pixabay-458497.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://caroline.minimalio.org/wp-content/uploads/2023/11/pexels-pixabay-458497.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/11/pexels-pixabay-458497.webp]]></wp:meta_value>
@@ -690,115 +837,10 @@
 							</item>
 					<item>
 		<title><![CDATA[Minimalio-child]]></title>
-		<link>https://caroline.mikimalio.com/minimalio-child/</link>
+		<link>https://caroline.minimalio.org/minimalio-child/</link>
 		<pubDate>Sat, 16 Dec 2023 14:36:39 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/2023/12/16/minimalio-child/</guid>
-		<description></description>
-		<content:encoded><![CDATA[/* header */
-
-.header {
-	padding-bottom:0;
-}
-
-/* portfolio filters */
-
-.blog-filters-ajax-001__row {
-  justify-content: flex-end; 
-}
-
-
-.blog-filters-ajax-001__categories-wrapper .blog-filters-ajax-001__tab:last-child span {
-	margin-right:0;
-}
-
-/* footer */
-
-@media screen and (max-width:782px) {
-.footer-widget p, .footer-widget h4 {
-	text-align:center!important;
-}
-}]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>157</wp:post_id>
-		<wp:post_date><![CDATA[2023-12-16 14:36:39]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-12-16 14:36:39]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-16 14:36:39]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-16 14:36:39]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[minimalio-child]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[custom_css]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														</item>
-					<item>
-		<title><![CDATA[Custom Styles]]></title>
-		<link>https://caroline.mikimalio.com/wp-global-styles-minimalio-child/</link>
-		<pubDate>Sat, 16 Dec 2023 16:23:25 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://caroline.mikimalio.com/domains/caroline.mikimalio.com/wp-global-styles-minimalio-child/</guid>
-		<description></description>
-		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>170</wp:post_id>
-		<wp:post_date><![CDATA[2023-12-16 16:23:25]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-12-16 16:23:25]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-16 16:23:25]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-16 16:23:25]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[wp-global-styles-minimalio-child]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="minimalio-child"><![CDATA[Minimalio-child]]></category>
-						</item>
-					<item>
-		<title><![CDATA[favicon]]></title>
-		<link>https://caroline.mikimalio.com/favicon/</link>
-		<pubDate>Wed, 20 Dec 2023 15:08:35 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://caroline.mikimalio.com/wp-content/uploads/2023/12/favicon.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>172</wp:post_id>
-		<wp:post_date><![CDATA[2023-12-20 15:08:35]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-12-20 15:08:35]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-20 15:08:35]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-20 15:08:35]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[favicon]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://caroline.mikimalio.com/wp-content/uploads/2023/12/favicon.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023/12/favicon.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:512;s:6:"height";i:512;s:4:"file";s:20:"2023/12/favicon.webp";s:8:"filesize";i:1266;s:5:"sizes";a:2:{s:6:"medium";a:5:{s:4:"file";s:20:"favicon-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:226;}s:9:"thumbnail";a:5:{s:4:"file";s:20:"favicon-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:108;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[minimalio]]></title>
-		<link>https://caroline.mikimalio.com/minimalio/</link>
-		<pubDate>Tue, 01 Jul 2025 10:06:46 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://caroline.mikimalio.com/minimalio/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/2023/12/16/minimalio-child/</guid>
 		<description></description>
 		<content:encoded><![CDATA[/* header */
 
@@ -820,14 +862,14 @@
 }
 }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>178</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-01 10:06:46]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-01 10:06:46]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 10:06:46]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 10:06:46]]></wp:post_modified_gmt>
+		<wp:post_id>157</wp:post_id>
+		<wp:post_date><![CDATA[2023-12-16 14:36:39]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-12-16 14:36:39]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 12:55:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 12:55:12]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[minimalio]]></wp:post_name>
+		<wp:post_name><![CDATA[minimalio-child]]></wp:post_name>
 		<wp:status><![CDATA[publish]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
@@ -837,28 +879,28 @@
 														</item>
 					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://caroline.mikimalio.com/wp-global-styles-minimalio/</link>
-		<pubDate>Tue, 01 Jul 2025 10:07:38 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://caroline.mikimalio.com/wp-global-styles-minimalio/</guid>
+		<link>https://caroline.minimalio.org/wp-global-styles-minimalio-child/</link>
+		<pubDate>Sat, 16 Dec 2023 16:23:25 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://caroline.minimalio.org/wp-global-styles-minimalio-child/</guid>
 		<description></description>
-		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
+		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>180</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-01 10:07:38]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-01 10:07:38]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 10:07:38]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 10:07:38]]></wp:post_modified_gmt>
+		<wp:post_id>170</wp:post_id>
+		<wp:post_date><![CDATA[2023-12-16 16:23:25]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-12-16 16:23:25]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-16 16:23:25]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-16 16:23:25]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[wp-global-styles-minimalio]]></wp:post_name>
+		<wp:post_name><![CDATA[wp-global-styles-minimalio-child]]></wp:post_name>
 		<wp:status><![CDATA[publish]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="minimalio"><![CDATA[minimalio]]></category>
+										<category domain="wp_theme" nicename="minimalio-child"><![CDATA[Minimalio-child]]></category>
 						</item>
 				</channel>
 </rss>

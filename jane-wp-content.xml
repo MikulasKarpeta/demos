@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	
+	<!-- generator="WordPress/7.2" created="2027-01-01 14:10" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -27,21 +27,27 @@
 
 <channel>
 	<title>Jane Doe</title>
-	<link>https://jane.mikimalio.com</link>
+	<link>https://jane.minimalio.org</link>
 	<description>Photographer</description>
-	<pubDate>Wed, 02 Jul 2025 07:59:52 +0000</pubDate>
+	<pubDate>Fri, 01 Jan 2027 14:10:58 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>https://jane.mikimalio.com</wp:base_site_url>
-	<wp:base_blog_url>https://jane.mikimalio.com</wp:base_blog_url>
+	<wp:base_site_url>https://jane.minimalio.org</wp:base_site_url>
+	<wp:base_blog_url>https://jane.minimalio.org</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[Miki]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Jane Doe]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[root]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Jane Doe]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 		<wp:category>
-		<wp:term_id>7</wp:term_id>
-		<wp:category_nicename><![CDATA[nature]]></wp:category_nicename>
+		<wp:term_id>13</wp:term_id>
+		<wp:category_nicename><![CDATA[ideas]]></wp:category_nicename>
 		<wp:category_parent><![CDATA[]]></wp:category_parent>
-		<wp:cat_name><![CDATA[Nature]]></wp:cat_name>
+		<wp:cat_name><![CDATA[Ideas]]></wp:cat_name>
+	</wp:category>
+		<wp:category>
+		<wp:term_id>12</wp:term_id>
+		<wp:category_nicename><![CDATA[travels]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Travels]]></wp:cat_name>
 	</wp:category>
 		<wp:category>
 		<wp:term_id>1</wp:term_id>
@@ -49,31 +55,52 @@
 		<wp:category_parent><![CDATA[]]></wp:category_parent>
 		<wp:cat_name><![CDATA[Uncategorized]]></wp:cat_name>
 	</wp:category>
-		<wp:category>
-		<wp:term_id>8</wp:term_id>
-		<wp:category_nicename><![CDATA[urban]]></wp:category_nicename>
-		<wp:category_parent><![CDATA[]]></wp:category_parent>
-		<wp:cat_name><![CDATA[Urban]]></wp:cat_name>
-	</wp:category>
 					<wp:term><wp:term_id>2</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[main]]></wp:term_slug><wp:term_name><![CDATA[main]]></wp:term_name>
 </wp:term>
+	<wp:term><wp:term_id>6</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[secondary]]></wp:term_slug><wp:term_name><![CDATA[secondary]]></wp:term_name>
+</wp:term>
 
-	
-
-<image>
-	<url>https://jane.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon-32x32.webp</url>
-	<title>Jane Doe</title>
-	<link>https://jane.mikimalio.com</link>
-	<width>32</width>
-	<height>32</height>
-</image> 
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 		<item>
+		<title><![CDATA[pexels-henry-&-co-2506211]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-2506211/</link>
+		<pubDate>Thu, 28 Sep 2023 10:13:31 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-2506211.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>12</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:13:31]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:13:31]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:13:31]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:13:31]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-2506211]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-2506211.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-2506211.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-2506211.webp";s:8:"filesize";i:65842;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-2506211-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1606;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-2506211-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11224;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-2506211-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:902;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-2506211-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14360;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-2506211-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:24024;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-2506211-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:39812;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[pexels-henry-&-co-2662792]]></title>
-		<link>https://jane.mikimalio.com/pexels-henry-co-2662792/</link>
+		<link>https://jane.minimalio.org/pexels-henry-co-2662792/</link>
 		<pubDate>Thu, 28 Sep 2023 10:13:49 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -91,7 +118,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-2662792.webp]]></wp:meta_value>
@@ -102,11 +129,242 @@
 		</wp:postmeta>
 							</item>
 					<item>
+		<title><![CDATA[pexels-henry-&-co-3073101]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-3073101/</link>
+		<pubDate>Thu, 28 Sep 2023 10:14:04 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-3073101.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>16</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:14:04]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:14:04]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:14:04]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:14:04]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-3073101]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-3073101.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-3073101.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-3073101.webp";s:8:"filesize";i:325550;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-3073101-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:10482;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-3073101-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:83958;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-3073101-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4570;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-3073101-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:105040;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-3073101-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:168566;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-3073101-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:253230;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-henry-&-co-3205686]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-3205686/</link>
+		<pubDate>Thu, 28 Sep 2023 10:14:14 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-3205686.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>17</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:14:14]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:14:14]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:14:14]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:14:14]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-3205686]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-3205686.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-3205686.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-3205686.webp";s:8:"filesize";i:207556;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-3205686-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:9112;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-3205686-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:53340;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-3205686-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4192;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-3205686-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:64596;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-3205686-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:100824;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-3205686-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:152692;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-henry-&-co-4365945]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-4365945/</link>
+		<pubDate>Thu, 28 Sep 2023 10:14:30 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-4365945.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>19</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:14:30]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:14:30]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:14:30]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:14:30]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-4365945]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-4365945.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-4365945.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-4365945.webp";s:8:"filesize";i:151110;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-4365945-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:12598;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-4365945-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:61396;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-4365945-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:5632;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-4365945-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:69484;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-4365945-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:98396;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-4365945-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:132392;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-henry-&-co-5958056]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-5958056/</link>
+		<pubDate>Thu, 28 Sep 2023 10:15:34 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-5958056.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>26</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:15:34]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:15:34]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:15:34]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:15:34]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-5958056]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-5958056.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-5958056.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-5958056.webp";s:8:"filesize";i:312004;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-5958056-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:13144;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-5958056-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:97088;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-5958056-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:5528;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-5958056-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:115204;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-5958056-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:172356;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-5958056-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:259370;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-henry-&-co-7207746]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-7207746/</link>
+		<pubDate>Thu, 28 Sep 2023 10:16:09 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-7207746.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>30</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:16:09]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:16:09]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:16:09]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:16:09]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-7207746]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-7207746.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-7207746.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-7207746.webp";s:8:"filesize";i:28010;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-7207746-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1572;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-7207746-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:7500;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-7207746-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:966;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-7207746-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8846;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-7207746-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:12760;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-7207746-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:18946;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-henry-&-co-7287062]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-7287062/</link>
+		<pubDate>Thu, 28 Sep 2023 10:16:16 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-7287062.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>31</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:16:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:16:16]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:16:16]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:16:16]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-7287062]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-7287062.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-7287062.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-7287062.webp";s:8:"filesize";i:142950;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-7287062-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:2448;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-7287062-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:22994;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-7287062-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1310;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-7287062-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:28604;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-7287062-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:50154;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-7287062-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:82848;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-henry-&-co-8366840]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-8366840/</link>
+		<pubDate>Thu, 28 Sep 2023 10:16:45 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-8366840.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>34</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:16:45]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:16:45]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:16:45]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:16:45]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-8366840]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-8366840.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-8366840.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:36:"2023/09/pexels-henry-co-8366840.webp";s:8:"filesize";i:420194;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:36:"pexels-henry-co-8366840-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:9156;}s:5:"large";a:5:{s:4:"file";s:37:"pexels-henry-co-8366840-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:127218;}s:9:"thumbnail";a:5:{s:4:"file";s:36:"pexels-henry-co-8366840-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3274;}s:12:"medium_large";a:5:{s:4:"file";s:37:"pexels-henry-co-8366840-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:155570;}s:9:"1536x1536";a:5:{s:4:"file";s:38:"pexels-henry-co-8366840-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:238786;}s:9:"2048x2048";a:5:{s:4:"file";s:38:"pexels-henry-co-8366840-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:346008;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[pexels-henry-&-co-10005504]]></title>
-		<link>https://jane.mikimalio.com/pexels-henry-co-10005504/</link>
+		<link>https://jane.minimalio.org/pexels-henry-co-10005504/</link>
 		<pubDate>Thu, 28 Sep 2023 10:17:06 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -124,7 +382,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-10005504.webp]]></wp:meta_value>
@@ -135,11 +393,44 @@
 		</wp:postmeta>
 							</item>
 					<item>
+		<title><![CDATA[pexels-henry-&-co-10016759]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-10016759/</link>
+		<pubDate>Thu, 28 Sep 2023 10:17:15 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10016759.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>37</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:17:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:17:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:17:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:17:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-10016759]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10016759.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-10016759.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:37:"2023/09/pexels-henry-co-10016759.webp";s:8:"filesize";i:171338;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:37:"pexels-henry-co-10016759-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:9862;}s:5:"large";a:5:{s:4:"file";s:38:"pexels-henry-co-10016759-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:57896;}s:9:"thumbnail";a:5:{s:4:"file";s:37:"pexels-henry-co-10016759-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4180;}s:12:"medium_large";a:5:{s:4:"file";s:38:"pexels-henry-co-10016759-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:68460;}s:9:"1536x1536";a:5:{s:4:"file";s:39:"pexels-henry-co-10016759-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:100186;}s:9:"2048x2048";a:5:{s:4:"file";s:39:"pexels-henry-co-10016759-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:145806;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[pexels-henry-&-co-11842906]]></title>
-		<link>https://jane.mikimalio.com/pexels-henry-co-11842906/</link>
+		<link>https://jane.minimalio.org/pexels-henry-co-11842906/</link>
 		<pubDate>Thu, 28 Sep 2023 10:17:41 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -157,7 +448,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-11842906.webp]]></wp:meta_value>
@@ -168,302 +459,110 @@
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[Custom Styles]]></title>
-		<link>https://jane.mikimalio.com/wp-global-styles-wince-child/</link>
-		<pubDate>Thu, 28 Sep 2023 10:22:00 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/2023/09/28/wp-global-styles-wince-child/</guid>
-		<description></description>
-		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>46</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:22:00]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-09-28 10:22:00]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[wp-global-styles-wince-child]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="wince-child"><![CDATA[wince-child]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Abstract]]></title>
-		<link>https://jane.mikimalio.com/portfolio/abstract/</link>
-		<pubDate>Thu, 28 Sep 2023 10:28:20 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/?post_type=portfolio&#038;p=51</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":40} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp" alt="" class="wp-image-40"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":36} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp" alt="" class="wp-image-36"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":14} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp" alt="" class="wp-image-14"/></figure>
-<!-- /wp:image --></figure>
-<!-- /wp:gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>51</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:28:20]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:28:20]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 11:08:44]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 11:08:44]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[abstract]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[36]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[14]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Nature]]></title>
-		<link>https://jane.mikimalio.com/portfolio/nature/</link>
-		<pubDate>Thu, 28 Sep 2023 10:30:05 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/?post_type=portfolio&#038;p=52</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":40} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp" alt="" class="wp-image-40"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":36} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp" alt="" class="wp-image-36"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":14} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp" alt="" class="wp-image-14"/></figure>
-<!-- /wp:image --></figure>
-<!-- /wp:gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>52</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:30:05]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:30:05]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 11:08:35]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 11:08:35]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[nature]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[14]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[40]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Structure]]></title>
-		<link>https://jane.mikimalio.com/portfolio/structure/</link>
-		<pubDate>Thu, 28 Sep 2023 10:31:32 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/?post_type=portfolio&#038;p=53</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":40} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp" alt="" class="wp-image-40"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":36} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp" alt="" class="wp-image-36"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":14} -->
-<figure class="wp-block-image"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp" alt="" class="wp-image-14"/></figure>
-<!-- /wp:image --></figure>
-<!-- /wp:gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>53</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:31:32]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:31:32]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 11:07:57]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 11:07:57]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[structure]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[36]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[40]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Portfolio]]></title>
-		<link>https://jane.mikimalio.com/</link>
-		<pubDate>Thu, 28 Sep 2023 10:32:49 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/?page_id=56</guid>
+		<title><![CDATA[pexels-henry-&-co-12408456]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-12408456/</link>
+		<pubDate>Thu, 28 Sep 2023 10:17:51 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12408456.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>56</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:32:49]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:32:49]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-09-28 10:32:49]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-09-28 10:32:49]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:post_id>41</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:17:51]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:17:51]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:17:51]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:17:51]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[portfolio]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[pexels-henry-co-12408456]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
-		<wp:meta_value><![CDATA[templates/pages/portfolio-atbottompage.php]]></wp:meta_value>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12408456.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-12408456.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:37:"2023/09/pexels-henry-co-12408456.webp";s:8:"filesize";i:154874;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:37:"pexels-henry-co-12408456-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8258;}s:5:"large";a:5:{s:4:"file";s:38:"pexels-henry-co-12408456-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:43630;}s:9:"thumbnail";a:5:{s:4:"file";s:37:"pexels-henry-co-12408456-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4052;}s:12:"medium_large";a:5:{s:4:"file";s:38:"pexels-henry-co-12408456-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:51190;}s:9:"1536x1536";a:5:{s:4:"file";s:39:"pexels-henry-co-12408456-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:74896;}s:9:"2048x2048";a:5:{s:4:"file";s:39:"pexels-henry-co-12408456-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:113456;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[About me]]></title>
-		<link>https://jane.mikimalio.com/about-me/</link>
-		<pubDate>Thu, 28 Sep 2023 10:59:16 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/?page_id=67</guid>
+		<title><![CDATA[pexels-henry-&-co-12520355]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-12520355/</link>
+		<pubDate>Thu, 28 Sep 2023 10:18:00 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12520355.webp</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:image {"id":252,"width":"200px","height":"undefinedpx","sizeSlug":"medium","linkDestination":"none"} -->
-<figure class="wp-block-image size-medium is-resized"><img src="http://jane.mikimalio.com/domains/jane.mikimalio.com/wp-content/uploads/2023/12/pexels-jaspereology-3199036-237x300.webp" alt="" class="wp-image-252" style="width:200px;height:undefinedpx"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":5} -->
-<h5 class="wp-block-heading">Through my lens, I seek to unravel the captivating stories that unfold in the heart of the city, showcasing the dynamic interplay of light, shadows, and the vibrant energy that defines urban living.<br><br>Pictures from <a href="https://www.pexels.com/@hngstrm/" data-type="link" data-id="https://www.pexels.com/@hngstrm/">Henry &amp; CO.</a> Thank you!</h5>
-<!-- /wp:heading --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:paragraph {"align":"right"} -->
-<p class="has-text-align-right"><a href="http://www.instagram.com" data-type="link" data-id="www.instagram.com">instagram</a><br><a href="http://www.facebook.com" data-type="link" data-id="www.facebook.com">facebook</a><br><a href="http://www.pexels.com" data-type="link" data-id="www.pexels.com">pexels</a></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns --></div>
-<!-- /wp:group -->
-
-<!-- wp:spacer -->
-<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->]]></content:encoded>
+		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>67</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:59:16]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:59:16]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-12 13:49:39]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-12 13:49:39]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:post_id>42</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:18:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:18:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:18:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:18:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[about-me]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[pexels-henry-co-12520355]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12520355.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-12520355.webp]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
-		<wp:meta_key><![CDATA[footnotes]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:37:"2023/09/pexels-henry-co-12520355.webp";s:8:"filesize";i:236954;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:37:"pexels-henry-co-12520355-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:13120;}s:5:"large";a:5:{s:4:"file";s:38:"pexels-henry-co-12520355-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:83398;}s:9:"thumbnail";a:5:{s:4:"file";s:37:"pexels-henry-co-12520355-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:5930;}s:12:"medium_large";a:5:{s:4:"file";s:38:"pexels-henry-co-12520355-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:95798;}s:9:"1536x1536";a:5:{s:4:"file";s:39:"pexels-henry-co-12520355-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:136016;}s:9:"2048x2048";a:5:{s:4:"file";s:39:"pexels-henry-co-12520355-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:196196;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-henry-&-co-15453631]]></title>
+		<link>https://jane.minimalio.org/pexels-henry-co-15453631/</link>
+		<pubDate>Thu, 28 Sep 2023 10:18:10 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-15453631.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>43</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:18:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:18:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:18:10]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:18:10]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-henry-co-15453631]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-15453631.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-henry-co-15453631.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:37:"2023/09/pexels-henry-co-15453631.webp";s:8:"filesize";i:487280;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:37:"pexels-henry-co-15453631-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:10100;}s:5:"large";a:5:{s:4:"file";s:38:"pexels-henry-co-15453631-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:115352;}s:9:"thumbnail";a:5:{s:4:"file";s:37:"pexels-henry-co-15453631-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3226;}s:12:"medium_large";a:5:{s:4:"file";s:38:"pexels-henry-co-15453631-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:143102;}s:9:"1536x1536";a:5:{s:4:"file";s:39:"pexels-henry-co-15453631-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:241260;}s:9:"2048x2048";a:5:{s:4:"file";s:39:"pexels-henry-co-15453631-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:382988;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://jane.mikimalio.com/69/</link>
+		<link>https://jane.minimalio.org/69/</link>
 		<pubDate>Fri, 10 Nov 2023 12:48:43 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/2023/11/10/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/2023/11/10/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -521,10 +620,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://jane.mikimalio.com/73/</link>
+		<link>https://jane.minimalio.org/73/</link>
 		<pubDate>Fri, 10 Nov 2023 12:48:43 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/2023/11/10/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/2023/11/10/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -582,10 +681,10 @@
 							</item>
 					<item>
 		<title><![CDATA[wince-child]]></title>
-		<link>https://jane.mikimalio.com/wince-child/</link>
+		<link>https://jane.minimalio.org/wince-child/</link>
 		<pubDate>Fri, 10 Nov 2023 13:16:29 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/2023/11/10/wince-child/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/2023/11/10/wince-child/</guid>
 		<description></description>
 		<content:encoded><![CDATA[.footer__widgets {
 	padding-bottom:0;
@@ -613,16 +712,404 @@
 		<wp:is_sticky>0</wp:is_sticky>
 														</item>
 					<item>
+		<title><![CDATA[pexels-jaspereology-3199036]]></title>
+		<link>https://jane.minimalio.org/about-me/pexels-jaspereology-3199036/</link>
+		<pubDate>Tue, 12 Dec 2023 13:49:34 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-content/uploads/2023/12/pexels-jaspereology-3199036.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>252</wp:post_id>
+		<wp:post_date><![CDATA[2023-12-12 13:49:34]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-12-12 13:49:34]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-12 13:49:34]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-12 13:49:34]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-jaspereology-3199036]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>67</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://jane.minimalio.org/wp-content/uploads/2023/12/pexels-jaspereology-3199036.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/12/pexels-jaspereology-3199036.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:791;s:6:"height";i:1000;s:4:"file";s:40:"2023/12/pexels-jaspereology-3199036.webp";s:8:"filesize";i:11074;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:40:"pexels-jaspereology-3199036-237x300.webp";s:5:"width";i:237;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:2550;}s:9:"thumbnail";a:5:{s:4:"file";s:40:"pexels-jaspereology-3199036-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1422;}s:12:"medium_large";a:5:{s:4:"file";s:40:"pexels-jaspereology-3199036-768x971.webp";s:5:"width";i:768;s:6:"height";i:971;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11384;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Minimalio-child]]></title>
+		<link>https://jane.minimalio.org/minimalio-child/</link>
+		<pubDate>Sat, 16 Dec 2023 11:34:00 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/2023/12/16/minimalio-child/</guid>
+		<description></description>
+		<content:encoded><![CDATA[/* .header {
+	padding-bottom:0;
+}
+ */
+@media screen and (max-width:781px) {
+.footer-widget p, .footer-widget h4 {
+	text-align:center!important;
+}
+}
+/* 
+.my-posts {
+	margin-top:2rem;
+} */]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>264</wp:post_id>
+		<wp:post_date><![CDATA[2023-12-16 11:34:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-12-16 11:34:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-02-13 14:43:49]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-02-13 14:43:49]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[minimalio-child]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[custom_css]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
+					<item>
+		<title><![CDATA[Custom Styles]]></title>
+		<link>https://jane.minimalio.org/wp-global-styles-wince-child/</link>
+		<pubDate>Thu, 28 Sep 2023 10:22:00 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/2023/09/28/wp-global-styles-wince-child/</guid>
+		<description></description>
+		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>46</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:22:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:22:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wp-global-styles-wince-child]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="wp_theme" nicename="wince-child"><![CDATA[wince-child]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Abstract]]></title>
+		<link>https://jane.minimalio.org/portfolio/abstract/</link>
+		<pubDate>Thu, 28 Sep 2023 10:28:20 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/?post_type=portfolio&#038;p=51</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":34,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-8366840.webp"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-8366840-682x1024.webp" alt="" class="wp-image-34"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":14,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-2662792-682x1024.webp" alt="" class="wp-image-14"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":30,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-7207746.webp"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-7207746-682x1024.webp" alt="" class="wp-image-30"/></a></figure>
+<!-- /wp:image -->
+
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>51</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:28:20]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:28:20]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-12 13:51:18]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-12 13:51:18]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[abstract]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[12]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[14]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Nature]]></title>
+		<link>https://jane.minimalio.org/portfolio/nature/</link>
+		<pubDate>Thu, 28 Sep 2023 10:30:05 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/?post_type=portfolio&#038;p=52</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":43,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-15453631.webp"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-15453631-682x1024.webp" alt="" class="wp-image-43"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":42,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12520355.webp"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12520355-682x1024.webp" alt="" class="wp-image-42"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":40,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-11842906-682x1024.webp" alt="" class="wp-image-40"/></a></figure>
+<!-- /wp:image -->
+
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>52</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:30:05]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:30:05]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-16 12:00:34]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-16 12:00:34]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[nature]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[31]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[40]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Structure]]></title>
+		<link>https://jane.minimalio.org/portfolio/structure/</link>
+		<pubDate>Thu, 28 Sep 2023 10:31:32 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/?post_type=portfolio&#038;p=53</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":41,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12408456.webp"><img alt="" class="wp-image-41" src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-12408456-682x1024.webp"></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":37,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10016759.webp"><img alt="" class="wp-image-37" src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10016759-682x1024.webp"></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":36,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp"><img alt="" class="wp-image-36" src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-10005504-682x1024.webp"></a></figure>
+<!-- /wp:image -->
+
+
+
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>53</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:31:32]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:31:32]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 12:23:33]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 12:23:33]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[structure]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[36]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[19]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Portfolio]]></title>
+		<link>https://jane.minimalio.org/</link>
+		<pubDate>Thu, 28 Sep 2023 10:32:49 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/?page_id=56</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>56</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:32:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:32:49]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:32:49]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:32:49]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[portfolio]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+		<wp:meta_value><![CDATA[templates/pages/portfolio-atbottompage.php]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[About me]]></title>
+		<link>https://jane.minimalio.org/about-me/</link>
+		<pubDate>Thu, 28 Sep 2023 10:59:16 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/?page_id=67</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"id":252,"width":"200px","height":"undefinedpx","sizeSlug":"medium","linkDestination":"none"} -->
+<figure class="wp-block-image size-medium is-resized"><img alt="" class="wp-image-252" src="https://jane.minimalio.org/wp-content/uploads/2023/12/pexels-jaspereology-3199036-237x300.webp" style="width:200px;height:undefinedpx"></figure>
+<!-- /wp:image -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":5} -->
+<h5 class="wp-block-heading">Through my lens, I seek to unravel the captivating stories that unfold in the heart of the city, showcasing the dynamic interplay of light, shadows, and the vibrant energy that defines urban living.<br><br>Pictures from <a data-id="https://www.pexels.com/@hngstrm/" data-type="link" href="https://www.pexels.com/@hngstrm/">Henry &amp; CO.</a> Thank you!</h5>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph {"align":"right"} -->
+<p class="has-text-align-right"><a data-id="www.instagram.com" data-type="link" href="https://www.instagram.com">instagram</a><br><a data-id="www.facebook.com" data-type="link" href="https://www.facebook.com">facebook</a><br><a data-id="www.pexels.com" data-type="link" href="http://www.pexels.com">pexels</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:spacer -->
+<div aria-hidden="true" class="wp-block-spacer" style="height:100px"></div>
+<!-- /wp:spacer -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>67</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:59:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:59:16]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 12:23:33]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 12:23:33]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about-me]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[footnotes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[main]]></title>
+		<link>https://jane.minimalio.org/main/</link>
+		<pubDate>Thu, 28 Sep 2023 11:02:08 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/2023/09/28/main/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page","description":"","id":"56","kind":"post-type","label":"Portfolio","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/portfolio/"} /--><!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page","description":"","id":"49","kind":"post-type","label":"home-2","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/home-2/"} /--><!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page menu-item-home","description":"","id":"45","kind":"post-type","label":"home-1","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/"} /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>72</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 11:02:08]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 11:02:08]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 11:02:08]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 11:02:08]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[main]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_navigation]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[Waterfall's Whispers]]></title>
-		<link>https://jane.mikimalio.com/whispers-of-waterfalls/</link>
+		<link>https://jane.minimalio.org/whispers-of-waterfalls/</link>
 		<pubDate>Mon, 10 Jul 2023 14:00:13 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=141</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":14,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-2662792.webp" alt="" class="wp-image-14"/></figure>
+<div class="wp-block-column"><!-- wp:image {"id":16,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-3073101.webp" alt="" class="wp-image-16"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -636,8 +1123,8 @@
 		<wp:post_id>141</wp:post_id>
 		<wp:post_date><![CDATA[2023-07-10 14:00:13]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-07-10 14:00:13]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-02 07:59:26]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-02 07:59:26]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 11:54:48]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:54:48]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[whispers-of-waterfalls]]></wp:post_name>
@@ -647,10 +1134,14 @@
 		<wp:post_type><![CDATA[post]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="nature"><![CDATA[Nature]]></category>
+										<category domain="category" nicename="travels"><![CDATA[Travels]]></category>
 						<wp:postmeta>
 		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
 		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[16]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
@@ -660,22 +1151,18 @@
 		<wp:meta_key><![CDATA[_wp_old_date]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023-09-28]]></wp:meta_value>
 		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[14]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Enchanted Forest]]></title>
-		<link>https://jane.mikimalio.com/enchanted-forest/</link>
+		<link>https://jane.minimalio.org/enchanted-forest/</link>
 		<pubDate>Sun, 20 Aug 2023 14:05:59 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=174</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":36,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-10005504.webp" alt="" class="wp-image-36"/></figure>
+<div class="wp-block-column"><!-- wp:image {"id":26,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-5958056.webp" alt="" class="wp-image-26"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -689,21 +1176,25 @@
 		<wp:post_id>174</wp:post_id>
 		<wp:post_date><![CDATA[2023-08-20 14:05:59]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-08-20 14:05:59]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-02 07:59:21]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-02 07:59:21]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 11:54:48]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:54:48]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[enchanted-forest]]></wp:post_name>
 		<wp:status><![CDATA[publish]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
+		<wp:menu_order>1</wp:menu_order>
 		<wp:post_type><![CDATA[post]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="urban"><![CDATA[Urban]]></category>
+										<category domain="category" nicename="ideas"><![CDATA[Ideas]]></category>
 						<wp:postmeta>
 		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
 		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[26]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
@@ -713,22 +1204,18 @@
 		<wp:meta_key><![CDATA[_wp_old_date]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023-09-28]]></wp:meta_value>
 		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[36]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Mystical Moorlands]]></title>
-		<link>https://jane.mikimalio.com/mystical-moorlands/</link>
+		<link>https://jane.minimalio.org/mystical-moorlands/</link>
 		<pubDate>Thu, 28 Sep 2023 14:06:43 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=175</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":40,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://jane.mikimalio.com/wp-content/uploads/2023/09/pexels-henry-co-11842906.webp" alt="" class="wp-image-40"/></figure>
+<div class="wp-block-column"><!-- wp:image {"id":17,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://jane.minimalio.org/wp-content/uploads/2023/09/pexels-henry-co-3205686.webp" alt="" class="wp-image-17"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -742,45 +1229,45 @@
 		<wp:post_id>175</wp:post_id>
 		<wp:post_date><![CDATA[2023-09-28 14:06:43]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-09-28 14:06:43]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-02 07:59:17]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-02 07:59:17]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 11:54:48]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:54:48]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[mystical-moorlands]]></wp:post_name>
 		<wp:status><![CDATA[publish]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
+		<wp:menu_order>11</wp:menu_order>
 		<wp:post_type><![CDATA[post]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="nature"><![CDATA[Nature]]></category>
+										<category domain="category" nicename="travels"><![CDATA[Travels]]></category>
 						<wp:postmeta>
 		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
 		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[17]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[40]]></wp:meta_value>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Blog]]></title>
-		<link>https://jane.mikimalio.com/blog/</link>
+		<link>https://jane.minimalio.org/blog/</link>
 		<pubDate>Mon, 20 Nov 2023 14:52:11 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/?page_id=182</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/?page_id=182</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>182</wp:post_id>
 		<wp:post_date><![CDATA[2023-11-20 14:52:11]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-11-20 14:52:11]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 11:06:14]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 11:06:14]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2024-05-09 09:07:54]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2024-05-09 09:07:54]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[blog]]></wp:post_name>
@@ -797,10 +1284,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://jane.mikimalio.com/184/</link>
+		<link>https://jane.minimalio.org/184/</link>
 		<pubDate>Mon, 20 Nov 2023 14:52:21 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/?p=184</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/?p=184</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -853,141 +1340,11 @@
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[pexels-jaspereology-3199036]]></title>
-		<link>https://jane.mikimalio.com/about-me/pexels-jaspereology-3199036/</link>
-		<pubDate>Tue, 12 Dec 2023 13:49:34 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/wp-content/uploads/2023/12/pexels-jaspereology-3199036.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>252</wp:post_id>
-		<wp:post_date><![CDATA[2023-12-12 13:49:34]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-12-12 13:49:34]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-12 13:49:34]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-12 13:49:34]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[pexels-jaspereology-3199036]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>67</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://jane.mikimalio.com/wp-content/uploads/2023/12/pexels-jaspereology-3199036.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023/12/pexels-jaspereology-3199036.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:791;s:6:"height";i:1000;s:4:"file";s:40:"2023/12/pexels-jaspereology-3199036.webp";s:8:"filesize";i:11074;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:40:"pexels-jaspereology-3199036-237x300.webp";s:5:"width";i:237;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:2550;}s:9:"thumbnail";a:5:{s:4:"file";s:40:"pexels-jaspereology-3199036-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1422;}s:12:"medium_large";a:5:{s:4:"file";s:40:"pexels-jaspereology-3199036-768x971.webp";s:5:"width";i:768;s:6:"height";i:971;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11384;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Minimalio-child]]></title>
-		<link>https://jane.mikimalio.com/minimalio-child/</link>
-		<pubDate>Sat, 16 Dec 2023 11:34:00 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/2023/12/16/minimalio-child/</guid>
-		<description></description>
-		<content:encoded><![CDATA[.header {
-	padding-bottom:0;
-}
-
-@media screen and (max-width:781px) {
-.footer-widget p, .footer-widget h4 {
-	text-align:center!important;
-}
-}]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>264</wp:post_id>
-		<wp:post_date><![CDATA[2023-12-16 11:34:00]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-12-16 11:34:00]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-16 12:27:26]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-16 12:27:26]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[minimalio-child]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[custom_css]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														</item>
-					<item>
-		<title><![CDATA[cropped-favicon.webp]]></title>
-		<link>https://jane.mikimalio.com/cropped-favicon-webp/</link>
-		<pubDate>Wed, 20 Dec 2023 15:14:26 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://jane.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[https://jane.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon.webp]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>280</wp:post_id>
-		<wp:post_date><![CDATA[2023-12-20 15:14:26]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-12-20 15:14:26]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-20 15:14:26]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-20 15:14:26]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[cropped-favicon-webp]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://jane.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023/12/cropped-favicon.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_context]]></wp:meta_key>
-		<wp:meta_value><![CDATA[site-icon]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:512;s:6:"height";i:512;s:4:"file";s:28:"2023/12/cropped-favicon.webp";s:8:"filesize";i:528;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:28:"cropped-favicon-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:226;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"cropped-favicon-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:108;}s:13:"site_icon-270";a:5:{s:4:"file";s:28:"cropped-favicon-270x270.webp";s:5:"width";i:270;s:6:"height";i:270;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:192;}s:13:"site_icon-192";a:5:{s:4:"file";s:28:"cropped-favicon-192x192.webp";s:5:"width";i:192;s:6:"height";i:192;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:128;}s:13:"site_icon-180";a:5:{s:4:"file";s:28:"cropped-favicon-180x180.webp";s:5:"width";i:180;s:6:"height";i:180;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:128;}s:12:"site_icon-32";a:5:{s:4:"file";s:26:"cropped-favicon-32x32.webp";s:5:"width";i:32;s:6:"height";i:32;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:58;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[main]]></title>
-		<link>https://jane.mikimalio.com/main/</link>
-		<pubDate>Thu, 28 Sep 2023 11:02:08 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/2023/09/28/main/</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page","description":"","id":"56","kind":"post-type","label":"Portfolio","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/portfolio/"} /--><!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page","description":"","id":"49","kind":"post-type","label":"home-2","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/home-2/"} /--><!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page menu-item-home","description":"","id":"45","kind":"post-type","label":"home-1","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/"} /-->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>72</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 11:02:08]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 11:02:08]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-09-28 11:02:08]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-09-28 11:02:08]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[main]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_navigation]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://jane.mikimalio.com/wp-global-styles-minimalio-child/</link>
+		<link>https://jane.minimalio.org/wp-global-styles-minimalio-child/</link>
 		<pubDate>Sat, 16 Dec 2023 12:00:28 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://jane.mikimalio.com/domains/jane.mikimalio.com/2023/12/16/wp-global-styles-minimalio-child/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/2023/12/16/wp-global-styles-minimalio-child/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -1008,19 +1365,190 @@
 										<category domain="wp_theme" nicename="minimalio-child"><![CDATA[Minimalio-child]]></category>
 						</item>
 					<item>
+		<title><![CDATA[]]></title>
+		<link>https://jane.minimalio.org/292/</link>
+		<pubDate>Thu, 13 Feb 2025 14:24:05 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/?p=292</guid>
+		<description></description>
+		<content:encoded><![CDATA[ ]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>292</wp:post_id>
+		<wp:post_date><![CDATA[2025-02-13 14:31:06]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-02-13 14:24:05]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-02-13 14:31:06]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-02-13 14:31:06]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[292]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="nav_menu" nicename="secondary"><![CDATA[secondary]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[56]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+		<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[]]></title>
+		<link>https://jane.minimalio.org/293/</link>
+		<pubDate>Thu, 13 Feb 2025 14:24:05 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/?p=293</guid>
+		<description></description>
+		<content:encoded><![CDATA[ ]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>293</wp:post_id>
+		<wp:post_date><![CDATA[2025-02-13 14:31:06]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-02-13 14:24:05]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-02-13 14:31:06]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-02-13 14:31:06]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[293]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="nav_menu" nicename="secondary"><![CDATA[secondary]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[67]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+		<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[]]></title>
+		<link>https://jane.minimalio.org/294/</link>
+		<pubDate>Thu, 13 Feb 2025 14:24:05 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/?p=294</guid>
+		<description></description>
+		<content:encoded><![CDATA[ ]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>294</wp:post_id>
+		<wp:post_date><![CDATA[2025-02-13 14:31:06]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-02-13 14:24:05]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-02-13 14:31:06]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-02-13 14:31:06]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[294]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="nav_menu" nicename="secondary"><![CDATA[secondary]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[182]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+		<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://jane.mikimalio.com/wp-global-styles-minimalio/</link>
-		<pubDate>Tue, 01 Jul 2025 11:01:55 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://jane.mikimalio.com/wp-global-styles-minimalio/</guid>
+		<link>https://jane.minimalio.org/wp-global-styles-minimalio/</link>
+		<pubDate>Sun, 26 Oct 2025 10:25:58 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://jane.minimalio.org/wp-global-styles-minimalio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>289</wp:post_id>
-		<wp:post_date><![CDATA[2025-07-01 11:01:55]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-07-01 11:01:55]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 11:01:55]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 11:01:55]]></wp:post_modified_gmt>
+		<wp:post_id>351</wp:post_id>
+		<wp:post_date><![CDATA[2025-10-26 10:25:58]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-10-26 10:25:58]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-10-26 10:25:58]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-10-26 10:25:58]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[wp-global-styles-minimalio]]></wp:post_name>
@@ -1030,7 +1558,7 @@
 		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="minimalio"><![CDATA[minimalio]]></category>
+										<category domain="wp_theme" nicename="minimalio"><![CDATA[Minimalio]]></category>
 						</item>
 				</channel>
 </rss>

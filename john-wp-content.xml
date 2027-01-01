@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	
+	<!-- generator="WordPress/7.2" created="2027-01-01 14:10" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -27,15 +27,15 @@
 
 <channel>
 	<title>John Doe</title>
-	<link>https://john.mikimalio.com</link>
+	<link>https://john.minimalio.org</link>
 	<description>Photographer</description>
-	<pubDate>Tue, 01 Jul 2025 13:57:23 +0000</pubDate>
+	<pubDate>Fri, 01 Jan 2027 14:10:59 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>https://john.mikimalio.com</wp:base_site_url>
-	<wp:base_blog_url>https://john.mikimalio.com</wp:base_blog_url>
+	<wp:base_site_url>https://john.minimalio.org</wp:base_site_url>
+	<wp:base_blog_url>https://john.minimalio.org</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[Miki]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Miki]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[root]]></wp:author_login><wp:author_email><![CDATA[mikulaskarpeta@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[Miki]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 		<wp:category>
 		<wp:term_id>5</wp:term_id>
@@ -58,54 +58,13 @@
 					<wp:term><wp:term_id>2</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[main]]></wp:term_slug><wp:term_name><![CDATA[main]]></wp:term_name>
 </wp:term>
 
-	
-
-<image>
-	<url>https://john.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon-32x32.webp</url>
-	<title>John Doe</title>
-	<link>https://john.mikimalio.com</link>
-	<width>32</width>
-	<height>32</height>
-</image> 
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 		<item>
-		<title><![CDATA[Custom Styles]]></title>
-		<link>https://john.mikimalio.com/wp-global-styles-wince-child/</link>
-		<pubDate>Thu, 28 Sep 2023 10:22:00 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/2023/09/28/wp-global-styles-wince-child/</guid>
-		<description></description>
-		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>46</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:22:00]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-09-28 10:22:00]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[wp-global-styles-wince-child]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="wince-child"><![CDATA[wince-child]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
 		<title><![CDATA[Portfolio]]></title>
-		<link>https://john.mikimalio.com/</link>
+		<link>https://john.minimalio.org/</link>
 		<pubDate>Thu, 28 Sep 2023 10:32:49 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/content/content-1/?page_id=56</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
@@ -130,130 +89,308 @@
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[About me]]></title>
-		<link>https://john.mikimalio.com/about-me/</link>
-		<pubDate>Thu, 28 Sep 2023 10:59:16 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-1/?page_id=67</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"right"}} -->
-<div class="wp-block-group"><!-- wp:image {"align":"right","id":260,"width":"200px","height":"undefinedpx","sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image alignright size-full is-resized"><img src="http://john.mikimalio.com/domains/john.mikimalio.com/wp-content/uploads/2023/12/pexels-brandon-nickerson-395085.webp" alt="" class="wp-image-260" style="width:200px;height:undefinedpx"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"layout":{"type":"constrained","contentSize":""}} -->
-<div class="wp-block-group"><!-- wp:heading {"textAlign":"right","level":5} -->
-<h5 class="wp-block-heading has-text-align-right"><a href="http://www.instagram.com" data-type="link" data-id="www.instagram.com">instagram</a></h5>
-<!-- /wp:heading -->
-
-<!-- wp:heading {"textAlign":"right","level":5} -->
-<h5 class="wp-block-heading has-text-align-right"><a href="mailto:email@email.com">email@email.com</a></h5>
-<!-- /wp:heading -->
-
-<!-- wp:heading {"textAlign":"right","level":5} -->
-<h5 class="wp-block-heading has-text-align-right">+420 798 798 798</h5>
-<!-- /wp:heading -->
-
-<!-- wp:spacer {"height":"32px"} -->
-<div style="height:32px" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer --></div>
-<!-- /wp:group -->
-
-<!-- wp:heading {"textAlign":"right","level":5} -->
-<h5 class="wp-block-heading has-text-align-right">Through my lens, I endeavor to unearth the hidden poetry that resides within the serene landscapes of our planet. From the majestic grandeur of snow-capped mountains reaching skyward to the tranquil depths of emerald-hued forests, I seek to unveil the intricate details, vibrant colors, and raw, untouched wilderness that often elude the casual observer.</h5>
-<!-- /wp:heading -->
-
-<!-- wp:heading {"textAlign":"right","level":5} -->
-<h5 class="wp-block-heading has-text-align-right">It's in these remote corners of the Earth where I find solace, where the whisper of the wind through leaves and the babbling of a crystal-clear stream harmonize with the symphony of birdsong and rustling leaves, creating a sense of timelessness.<br><br>Pictures from <a href="https://www.pexels.com/@sincegameon/" data-type="link" data-id="https://www.pexels.com/@hngstrm/">Shivansh Sharma</a> Thank you!<br></h5>
-<!-- /wp:heading --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns --></div>
-<!-- /wp:group -->
-
-<!-- wp:spacer -->
-<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>67</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 10:59:16]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 10:59:16]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-12 13:58:08]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-12 13:58:08]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[about-me]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[page]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[pexels-shivansh-sharma-12967911]]></title>
-		<link>https://john.mikimalio.com/pexels-shivansh-sharma-12967911/</link>
-		<pubDate>Thu, 28 Sep 2023 12:25:47 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911.webp</guid>
+		<title><![CDATA[pexels-shivansh-sharma-12355751]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-12355751/</link>
+		<pubDate>Thu, 28 Sep 2023 12:24:12 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-12355751.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>95</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 12:25:47]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 12:25:47]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-09-28 12:25:47]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-09-28 12:25:47]]></wp:post_modified_gmt>
+		<wp:post_id>84</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:24:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:24:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:24:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:24:12]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[open]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[pexels-shivansh-sharma-12967911]]></wp:post_name>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-12355751]]></wp:post_name>
 		<wp:status><![CDATA[inherit]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-12355751.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-12967911.webp]]></wp:meta_value>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-12355751.webp]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1408;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-12967911.webp";s:8:"filesize";i:219874;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-12967911-165x300.webp";s:5:"width";i:165;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8702;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-12967911-563x1024.webp";s:5:"width";i:563;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:73964;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-12967911-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4590;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-12967911-768x1396.webp";s:5:"width";i:768;s:6:"height";i:1396;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:118584;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-12967911-845x1536.webp";s:5:"width";i:845;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:135916;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-12967911-1126x2048.webp";s:5:"width";i:1126;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:194618;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1440;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-12355751.webp";s:8:"filesize";i:806240;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-12355751-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:18430;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-12355751-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:170752;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-12355751-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8374;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-12355751-768x1365.webp";s:5:"width";i:768;s:6:"height";i:1365;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:289190;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-12355751-864x1536.webp";s:5:"width";i:864;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:360542;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-12355751-1152x2048.webp";s:5:"width";i:1152;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:557258;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-13507939]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-13507939/</link>
+		<pubDate>Thu, 28 Sep 2023 12:26:30 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13507939.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>100</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:26:30]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:26:30]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:26:30]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:26:30]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-13507939]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13507939.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-13507939.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1440;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-13507939.webp";s:8:"filesize";i:23404;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-13507939-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1214;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13507939-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:6012;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-13507939-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:724;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13507939-768x1365.webp";s:5:"width";i:768;s:6:"height";i:1365;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:9192;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13507939-864x1536.webp";s:5:"width";i:864;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:10628;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-13507939-1152x2048.webp";s:5:"width";i:1152;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:15764;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-13816121]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-13816121/</link>
+		<pubDate>Thu, 28 Sep 2023 12:26:52 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13816121.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:26:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:26:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:26:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:26:52]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-13816121]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13816121.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-13816121.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1440;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-13816121.webp";s:8:"filesize";i:251964;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-13816121-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:31420;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13816121-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:128410;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-13816121-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14736;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13816121-768x1365.webp";s:5:"width";i:768;s:6:"height";i:1365;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:167194;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13816121-864x1536.webp";s:5:"width";i:864;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:188166;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-13816121-1152x2048.webp";s:5:"width";i:1152;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:232216;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-13820529]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-13820529/</link>
+		<pubDate>Thu, 28 Sep 2023 12:27:00 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13820529.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:27:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:27:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:27:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:27:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-13820529]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13820529.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-13820529.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1440;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-13820529.webp";s:8:"filesize";i:526592;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-13820529-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:23474;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13820529-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:170698;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-13820529-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11202;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13820529-768x1365.webp";s:5:"width";i:768;s:6:"height";i:1365;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:256522;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-13820529-864x1536.webp";s:5:"width";i:864;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:306298;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-13820529-1152x2048.webp";s:5:"width";i:1152;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:434928;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-14113674]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-14113674/</link>
+		<pubDate>Thu, 28 Sep 2023 12:27:27 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14113674.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>107</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:27:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:27:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:27:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:27:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-14113674]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14113674.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-14113674.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1314;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-14113674.webp";s:8:"filesize";i:244814;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-14113674-154x300.webp";s:5:"width";i:154;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:19068;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-14113674-526x1024.webp";s:5:"width";i:526;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:93736;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-14113674-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:9610;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-14113674-768x1496.webp";s:5:"width";i:768;s:6:"height";i:1496;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:151672;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-14113674-788x1536.webp";s:5:"width";i:788;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:159976;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-14113674-1051x2048.webp";s:5:"width";i:1051;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:219250;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-14981318]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-14981318/</link>
+		<pubDate>Thu, 28 Sep 2023 12:28:42 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14981318.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>116</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:28:42]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:28:42]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:28:42]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:28:42]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-14981318]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14981318.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-14981318.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1475;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-14981318.webp";s:8:"filesize";i:272192;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-14981318-173x300.webp";s:5:"width";i:173;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3964;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-14981318-590x1024.webp";s:5:"width";i:590;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:36220;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-14981318-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:2180;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-14981318-768x1333.webp";s:5:"width";i:768;s:6:"height";i:1333;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:63164;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-14981318-885x1536.webp";s:5:"width";i:885;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:87336;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-14981318-1180x2048.webp";s:5:"width";i:1180;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:151360;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-15199741]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-15199741/</link>
+		<pubDate>Thu, 28 Sep 2023 12:29:08 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15199741.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>119</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:29:08]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:29:08]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:29:08]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:29:08]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-15199741]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15199741.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-15199741.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1439;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-15199741.webp";s:8:"filesize";i:879502;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-15199741-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:17318;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-15199741-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:219292;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-15199741-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8670;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-15199741-768x1366.webp";s:5:"width";i:768;s:6:"height";i:1366;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:367592;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-15199741-863x1536.webp";s:5:"width";i:863;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:442950;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-15199741-1151x2048.webp";s:5:"width";i:1151;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:683450;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-15307430]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-15307430/</link>
+		<pubDate>Thu, 28 Sep 2023 12:29:17 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>120</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:29:17]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:29:17]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:29:17]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:29:17]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-15307430]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-15307430.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1440;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-15307430.webp";s:8:"filesize";i:223168;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-15307430-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:6176;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-15307430-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:61252;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-15307430-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3836;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-15307430-768x1365.webp";s:5:"width";i:768;s:6:"height";i:1365;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:96408;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-15307430-864x1536.webp";s:5:"width";i:864;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:116022;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-15307430-1152x2048.webp";s:5:"width";i:1152;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:168824;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-17129067]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-17129067/</link>
+		<pubDate>Thu, 28 Sep 2023 12:31:47 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17129067.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>137</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:31:47]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:31:47]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:31:47]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:31:47]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-17129067]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17129067.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-17129067.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-17129067.webp";s:8:"filesize";i:217452;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17129067-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:7300;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17129067-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:61646;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17129067-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3488;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17129067-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:73926;}s:9:"1536x1536";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-17129067-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:114430;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-17129067-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:166312;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://john.mikimalio.com/143/</link>
+		<link>https://john.minimalio.org/143/</link>
 		<pubDate>Fri, 10 Nov 2023 13:59:29 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/2023/11/10/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/2023/11/10/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -311,10 +448,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://john.mikimalio.com/146/</link>
+		<link>https://john.minimalio.org/146/</link>
 		<pubDate>Fri, 10 Nov 2023 13:59:29 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/2023/11/10/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/2023/11/10/</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -371,11 +508,110 @@
 		</wp:postmeta>
 							</item>
 					<item>
+		<title><![CDATA[pexels-shivansh-sharma-17609105]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-17609105/</link>
+		<pubDate>Thu, 28 Sep 2023 12:32:28 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17609105.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>148</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:32:28]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:32:28]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:32:28]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:32:28]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-17609105]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17609105.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-17609105.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1706;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-17609105.webp";s:8:"filesize";i:248630;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17609105-200x300.webp";s:5:"width";i:200;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8022;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17609105-682x1024.webp";s:5:"width";i:682;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:73484;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17609105-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3378;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17609105-768x1152.webp";s:5:"width";i:768;s:6:"height";i:1152;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:88628;}s:9:"1536x1536";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-17609105-1024x1536.webp";s:5:"width";i:1024;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:141460;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-17609105-1365x2048.webp";s:5:"width";i:1365;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:207712;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-17612294]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-17612294/</link>
+		<pubDate>Thu, 28 Sep 2023 12:32:36 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17612294.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>149</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:32:36]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:32:36]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:32:36]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:32:36]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-17612294]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17612294.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-17612294.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1440;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-17612294.webp";s:8:"filesize";i:172250;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17612294-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8574;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17612294-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:63478;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17612294-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4324;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17612294-768x1365.webp";s:5:"width";i:768;s:6:"height";i:1365;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:93496;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17612294-864x1536.webp";s:5:"width";i:864;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:109140;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-17612294-1152x2048.webp";s:5:"width";i:1152;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:148648;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[pexels-shivansh-sharma-17870839]]></title>
+		<link>https://john.minimalio.org/pexels-shivansh-sharma-17870839/</link>
+		<pubDate>Thu, 28 Sep 2023 12:32:44 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17870839.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>150</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 12:32:44]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 12:32:44]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 12:32:44]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 12:32:44]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pexels-shivansh-sharma-17870839]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17870839.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-17870839.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1439;s:6:"height";i:2560;s:4:"file";s:44:"2023/09/pexels-shivansh-sharma-17870839.webp";s:8:"filesize";i:424238;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17870839-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:16960;}s:5:"large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17870839-576x1024.webp";s:5:"width";i:576;s:6:"height";i:1024;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:133748;}s:9:"thumbnail";a:5:{s:4:"file";s:44:"pexels-shivansh-sharma-17870839-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:8336;}s:12:"medium_large";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17870839-768x1366.webp";s:5:"width";i:768;s:6:"height";i:1366;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:197016;}s:9:"1536x1536";a:5:{s:4:"file";s:45:"pexels-shivansh-sharma-17870839-863x1536.webp";s:5:"width";i:863;s:6:"height";i:1536;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:229232;}s:9:"2048x2048";a:5:{s:4:"file";s:46:"pexels-shivansh-sharma-17870839-1151x2048.webp";s:5:"width";i:1151;s:6:"height";i:2048;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:322582;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[pexels-shivansh-sharma-15307430_1K]]></title>
-		<link>https://john.mikimalio.com/pexels-shivansh-sharma-15307430_1k/</link>
+		<link>https://john.minimalio.org/portfolio/mother-nature/pexels-shivansh-sharma-15307430_1k/</link>
 		<pubDate>Thu, 28 Sep 2023 12:39:52 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -388,12 +624,12 @@
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[pexels-shivansh-sharma-15307430_1k]]></wp:post_name>
 		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
+		<wp:post_parent>158</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/09/pexels-shivansh-sharma-15307430_1K.webp]]></wp:meta_value>
@@ -404,390 +640,11 @@
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[Pattern]]></title>
-		<link>https://john.mikimalio.com/portfolio/pattern/</link>
-		<pubDate>Fri, 10 Nov 2023 14:12:41 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/?post_type=portfolio&#038;p=166</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":288,"sizeSlug":"large","linkDestination":"media"} -->
-<figure class="wp-block-image size-large"><a href="https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp" alt="" class="wp-image-288"/></a></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":154,"sizeSlug":"large","linkDestination":"media"} -->
-<figure class="wp-block-image size-large"><a href="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp" alt="" class="wp-image-154"/></a></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":95,"sizeSlug":"large","linkDestination":"media"} -->
-<figure class="wp-block-image size-large"><a href="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911-563x1024.webp" alt="" class="wp-image-95"/></a></figure>
-<!-- /wp:image --></figure>
-<!-- /wp:gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>166</wp:post_id>
-		<wp:post_date><![CDATA[2023-11-10 14:12:41]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-11-10 14:12:41]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 14:14:22]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 14:14:22]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[pattern]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[288]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Solitude]]></title>
-		<link>https://john.mikimalio.com/portfolio/solitude/</link>
-		<pubDate>Fri, 10 Nov 2023 14:13:51 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/?post_type=portfolio&#038;p=167</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":154,"sizeSlug":"large","linkDestination":"media"} -->
-<figure class="wp-block-image size-large"><a href="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp" alt="" class="wp-image-154"/></a></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":95,"sizeSlug":"large","linkDestination":"media"} -->
-<figure class="wp-block-image size-large"><a href="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911-563x1024.webp" alt="" class="wp-image-95"/></a></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":288,"sizeSlug":"full","linkDestination":"media"} -->
-<figure class="wp-block-image size-full"><a href="https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp" alt="" class="wp-image-288"/></a></figure>
-<!-- /wp:image --></figure>
-<!-- /wp:gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>167</wp:post_id>
-		<wp:post_date><![CDATA[2023-11-10 14:13:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-11-10 14:13:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 14:25:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 14:25:51]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[solitude]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[95]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Travel]]></title>
-		<link>https://john.mikimalio.com/portfolio/travel/</link>
-		<pubDate>Fri, 10 Nov 2023 14:15:12 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/?post_type=portfolio&#038;p=169</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":154,"sizeSlug":"large","linkDestination":"media"} -->
-<figure class="wp-block-image size-large"><a href="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp" alt="" class="wp-image-154"/></a></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":95,"sizeSlug":"large","linkDestination":"media"} -->
-<figure class="wp-block-image size-large"><a href="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911-563x1024.webp" alt="" class="wp-image-95"/></a></figure>
-<!-- /wp:image -->
-
-<!-- wp:image {"id":288,"sizeSlug":"full","linkDestination":"media"} -->
-<figure class="wp-block-image size-full"><a href="https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp"><img src="https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp" alt="" class="wp-image-288"/></a></figure>
-<!-- /wp:image --></figure>
-<!-- /wp:gallery -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>169</wp:post_id>
-		<wp:post_date><![CDATA[2023-11-10 14:15:12]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-11-10 14:15:12]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 14:25:46]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 14:25:46]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[travel]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[154]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Whispers of Waterfalls]]></title>
-		<link>https://john.mikimalio.com/whispers-of-waterfalls/</link>
-		<pubDate>Mon, 10 Jul 2023 14:00:13 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=141</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":95,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-12967911.webp" alt="" class="wp-image-95"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Whispers of Waterfalls</h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>| Beneath towering waterfalls, I felt the power of nature's verses as the cascading waters spoke of ancient forces. My own words flowed like the falls, capturing the awe-inspiring beauty of these liquid poems. The waterfalls, with their thundering descent and shimmering mist, served as both muse and metaphor. I stood in their presence, entranced by their unyielding energy, and my verses became a tribute to the relentless flow of life and the eternal rhythm of nature.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[Cascading tales of liquid poetry.]]></excerpt:encoded>
-		<wp:post_id>181</wp:post_id>
-		<wp:post_date><![CDATA[2023-07-10 14:00:13]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-07-10 14:00:13]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 14:17:29]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 14:17:29]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[whispers-of-waterfalls]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="my-trips"><![CDATA[my trips]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_old_date]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023-09-28]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[95]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Enchanted Forest]]></title>
-		<link>https://john.mikimalio.com/enchanted-forest/</link>
-		<pubDate>Sun, 20 Aug 2023 14:05:59 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=174</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":154,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://john.mikimalio.com/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp" alt="" class="wp-image-154"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Enchanted Forest</h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Amongst the giants of the enchanted forest, I discovered the art of quiet contemplation. My verses resonated with the wisdom of the trees, translating their silent conversations into a poetic ode to their enduring majesty. The forest, a realm of towering giants and dappled sunlight, offered me a sanctuary for introspection and introspection. I sat beneath the canopy of leaves, feeling the heartbeat of the forest, and my verses became a testament to the deep connection between humans and the natural world.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>| Beneath towering waterfalls, I felt the power of nature's verses as the cascading waters spoke of ancient forces. My own words flowed like the falls, capturing the awe-inspiring beauty of these liquid poems. The waterfalls, with their thundering descent and shimmering mist, served as both muse and metaphor. I stood in their presence, entranced by their unyielding energy, and my verses became a tribute to the relentless flow of life and the eternal rhythm of nature.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[Where trees share secrets in silence.]]></excerpt:encoded>
-		<wp:post_id>188</wp:post_id>
-		<wp:post_date><![CDATA[2023-08-20 14:05:59]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-08-20 14:05:59]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 14:17:18]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 14:17:18]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[enchanted-forest]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="imagination"><![CDATA[imagination]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_old_date]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023-09-28]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[154]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Mystical Moorlands]]></title>
-		<link>https://john.mikimalio.com/mystical-moorlands/</link>
-		<pubDate>Thu, 28 Sep 2023 14:06:43 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=175</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":288,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp" alt="" class="wp-image-288"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Mystical Moorlands</h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>On the windswept moorlands, I embraced the solitude and solitude. My verses painted the vast, open landscape with words, capturing the ethereal beauty of heather-covered hills and the cries of distant curlews. The moorlands, a landscape of sweeping vistas and ever-changing skies, became a canvas for my poetic expression. I wandered across the undulating terrain, feeling</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[Windswept tales across open moors."]]></excerpt:encoded>
-		<wp:post_id>189</wp:post_id>
-		<wp:post_date><![CDATA[2023-09-28 14:06:43]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-09-28 14:06:43]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 14:17:34]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 14:17:34]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[mystical-moorlands]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="my-trips"><![CDATA[my trips]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[288]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Blog]]></title>
-		<link>https://john.mikimalio.com/blog/</link>
-		<pubDate>Mon, 20 Nov 2023 18:39:43 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/?page_id=196</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>196</wp:post_id>
-		<wp:post_date><![CDATA[2023-11-20 18:39:43]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-11-20 18:39:43]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 13:58:03]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 13:58:03]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[blog]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[page]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
-		<wp:meta_value><![CDATA[templates/pages/blog-template.php]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
 		<title><![CDATA[]]></title>
-		<link>https://john.mikimalio.com/212/</link>
+		<link>https://john.minimalio.org/212/</link>
 		<pubDate>Mon, 20 Nov 2023 18:45:18 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/?p=212</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/?p=212</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -841,10 +698,10 @@
 							</item>
 					<item>
 		<title><![CDATA[pexels-brandon-nickerson-395085]]></title>
-		<link>https://john.mikimalio.com/about-me/pexels-brandon-nickerson-395085/</link>
+		<link>https://john.minimalio.org/about-me/pexels-brandon-nickerson-395085/</link>
 		<pubDate>Tue, 12 Dec 2023 13:58:05 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/wp-content/uploads/2023/12/pexels-brandon-nickerson-395085.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/wp-content/uploads/2023/12/pexels-brandon-nickerson-395085.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -862,7 +719,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://john.mikimalio.com/wp-content/uploads/2023/12/pexels-brandon-nickerson-395085.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://john.minimalio.org/wp-content/uploads/2023/12/pexels-brandon-nickerson-395085.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2023/12/pexels-brandon-nickerson-395085.webp]]></wp:meta_value>
@@ -874,10 +731,10 @@
 							</item>
 					<item>
 		<title><![CDATA[wince-child]]></title>
-		<link>https://john.mikimalio.com/wince-child/</link>
+		<link>https://john.minimalio.org/wince-child/</link>
 		<pubDate>Wed, 13 Dec 2023 10:45:37 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/2023/12/13/wince-child/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/2023/12/13/wince-child/</guid>
 		<description></description>
 		<content:encoded><![CDATA[
 @media screen and (max-width:781px) {
@@ -903,23 +760,18 @@
 														</item>
 					<item>
 		<title><![CDATA[Minimalio-child]]></title>
-		<link>https://john.mikimalio.com/minimalio-child/</link>
+		<link>https://john.minimalio.org/minimalio-child/</link>
 		<pubDate>Sat, 16 Dec 2023 12:07:29 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/2023/12/16/minimalio-child/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/2023/12/16/minimalio-child/</guid>
 		<description></description>
-		<content:encoded><![CDATA[
-@media screen and (max-width:781px) {
-.footer-widget p, .footer-widget h4 {
-	text-align:center!important;
-}
-}]]></content:encoded>
+		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>267</wp:post_id>
 		<wp:post_date><![CDATA[2023-12-16 12:07:29]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2023-12-16 12:07:29]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-16 12:07:29]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-16 12:07:29]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 12:55:11]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 12:55:11]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[minimalio-child]]></wp:post_name>
@@ -931,80 +783,133 @@
 		<wp:is_sticky>0</wp:is_sticky>
 														</item>
 					<item>
-		<title><![CDATA[cropped-favicon.webp]]></title>
-		<link>https://john.mikimalio.com/cropped-favicon-webp/</link>
-		<pubDate>Wed, 20 Dec 2023 13:20:00 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://john.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon.webp</guid>
+		<title><![CDATA[Custom Styles]]></title>
+		<link>https://john.minimalio.org/wp-global-styles-wince-child/</link>
+		<pubDate>Thu, 28 Sep 2023 10:22:00 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/2023/09/28/wp-global-styles-wince-child/</guid>
 		<description></description>
-		<content:encoded><![CDATA[https://john.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon.webp]]></content:encoded>
+		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>283</wp:post_id>
-		<wp:post_date><![CDATA[2023-12-20 13:20:00]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2023-12-20 13:20:00]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2023-12-20 13:20:00]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2023-12-20 13:20:00]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:post_id>46</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:22:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-09-28 10:22:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-09-28 10:22:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[cropped-favicon-webp]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_name><![CDATA[wp-global-styles-wince-child]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://john.mikimalio.com/wp-content/uploads/2023/12/cropped-favicon.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023/12/cropped-favicon.webp]]></wp:meta_value>
+										<category domain="wp_theme" nicename="wince-child"><![CDATA[wince-child]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_context]]></wp:meta_key>
-		<wp:meta_value><![CDATA[site-icon]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:512;s:6:"height";i:512;s:4:"file";s:28:"2023/12/cropped-favicon.webp";s:8:"filesize";i:528;s:5:"sizes";a:6:{s:6:"medium";a:5:{s:4:"file";s:28:"cropped-favicon-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:226;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"cropped-favicon-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:108;}s:13:"site_icon-270";a:5:{s:4:"file";s:28:"cropped-favicon-270x270.webp";s:5:"width";i:270;s:6:"height";i:270;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:192;}s:13:"site_icon-192";a:5:{s:4:"file";s:28:"cropped-favicon-192x192.webp";s:5:"width";i:192;s:6:"height";i:192;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:128;}s:13:"site_icon-180";a:5:{s:4:"file";s:28:"cropped-favicon-180x180.webp";s:5:"width";i:180;s:6:"height";i:180;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:128;}s:12:"site_icon-32";a:5:{s:4:"file";s:26:"cropped-favicon-32x32.webp";s:5:"width";i:32;s:6:"height";i:32;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:58;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[pexels-shivansh-sharma-13801876_1K]]></title>
-		<link>https://john.mikimalio.com/portfolio/pattern/pexels-shivansh-sharma-13801876_1k/</link>
-		<pubDate>Mon, 30 Jun 2025 14:13:43 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp</guid>
+		<title><![CDATA[About me]]></title>
+		<link>https://john.minimalio.org/about-me/</link>
+		<pubDate>Thu, 28 Sep 2023 10:59:16 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-1/?page_id=67</guid>
 		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
+		<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"right"}} -->
+<div class="wp-block-group"><!-- wp:image {"align":"right","id":260,"width":"200px","height":"undefinedpx","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image alignright size-full is-resized"><img src="https://john.minimalio.org/wp-content/uploads/2023/12/pexels-brandon-nickerson-395085.webp" alt="" class="wp-image-260" style="width:200px;height:undefinedpx"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained","contentSize":""}} -->
+<div class="wp-block-group"><!-- wp:heading {"textAlign":"right","level":5} -->
+<h5 class="wp-block-heading has-text-align-right"><a href="https://www.instagram.com" data-type="link" data-id="www.instagram.com">instagram</a></h5>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"textAlign":"right","level":5} -->
+<h5 class="wp-block-heading has-text-align-right"><a href="mailto:email@email.com">email@email.com</a></h5>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"textAlign":"right","level":5} -->
+<h5 class="wp-block-heading has-text-align-right">+420 798 798 798</h5>
+<!-- /wp:heading -->
+
+<!-- wp:spacer {"height":"32px"} -->
+<div style="height:32px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer --></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"textAlign":"right","level":5} -->
+<h5 class="wp-block-heading has-text-align-right">Through my lens, I endeavor to unearth the hidden poetry that resides within the serene landscapes of our planet. From the majestic grandeur of snow-capped mountains reaching skyward to the tranquil depths of emerald-hued forests, I seek to unveil the intricate details, vibrant colors, and raw, untouched wilderness that often elude the casual observer.</h5>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"textAlign":"right","level":5} -->
+<h5 class="wp-block-heading has-text-align-right">It's in these remote corners of the Earth where I find solace, where the whisper of the wind through leaves and the babbling of a crystal-clear stream harmonize with the symphony of birdsong and rustling leaves, creating a sense of timelessness.</h5>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"right"} -->
+<p class="has-text-align-right"><br><br><br>Pictures from <a href="https://www.pexels.com/@sincegameon/" data-type="link" data-id="https://www.pexels.com/@hngstrm/">Shivansh Sharma</a> Thank you!<br></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>288</wp:post_id>
-		<wp:post_date><![CDATA[2025-06-30 14:13:43]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-06-30 14:13:43]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 14:13:43]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 14:13:43]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:post_id>67</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 10:59:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 10:59:16]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-12 13:58:08]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-12 13:58:08]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[pexels-shivansh-sharma-13801876_1k]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>166</wp:post_parent>
+		<wp:post_name><![CDATA[about-me]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://john.mikimalio.com/wp-content/uploads/2023/11/pexels-shivansh-sharma-13801876_1K.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2023/11/pexels-shivansh-sharma-13801876_1K.webp]]></wp:meta_value>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:562;s:6:"height";i:1000;s:4:"file";s:47:"2023/11/pexels-shivansh-sharma-13801876_1K.webp";s:8:"filesize";i:15208;s:5:"sizes";a:2:{s:6:"medium";a:5:{s:4:"file";s:47:"pexels-shivansh-sharma-13801876_1K-169x300.webp";s:5:"width";i:169;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:2854;}s:9:"thumbnail";a:5:{s:4:"file";s:47:"pexels-shivansh-sharma-13801876_1K-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:1818;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[main]]></title>
-		<link>https://john.mikimalio.com/main/</link>
+		<link>https://john.minimalio.org/main/</link>
 		<pubDate>Thu, 28 Sep 2023 11:02:08 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
+		<dc:creator><![CDATA[root]]></dc:creator>
 		<guid isPermaLink="false">http://localhost:8888/content/content-1/2023/09/28/main/</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page","description":"","id":"56","kind":"post-type","label":"Portfolio","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/portfolio/"} /--><!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page","description":"","id":"49","kind":"post-type","label":"home-2","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/home-2/"} /--><!-- wp:navigation-link {"className":" menu-item menu-item-type-post_type menu-item-object-page menu-item-home","description":"","id":"45","kind":"post-type","label":"home-1","opensInNewTab":false,"rel":null,"title":"","type":"page","url":"http://localhost:8888/content/content-1/"} /-->]]></content:encoded>
@@ -1033,11 +938,384 @@
 		</wp:postmeta>
 							</item>
 					<item>
+		<title><![CDATA[Pattern]]></title>
+		<link>https://john.minimalio.org/portfolio/pattern/</link>
+		<pubDate>Fri, 10 Nov 2023 14:12:41 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/?post_type=portfolio&#038;p=166</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":119,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15199741.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15199741-576x1024.webp" alt="" class="wp-image-119"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":107,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14113674.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14113674-526x1024.webp" alt="" class="wp-image-107"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":103,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13816121.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13816121-576x1024.webp" alt="" class="wp-image-103"/></a></figure>
+<!-- /wp:image -->
+
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>166</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-10 14:12:41]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-11-10 14:12:41]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-12 13:56:45]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-12 13:56:45]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pattern]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[84]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Solitude]]></title>
+		<link>https://john.minimalio.org/portfolio/solitude/</link>
+		<pubDate>Fri, 10 Nov 2023 14:13:51 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/?post_type=portfolio&#038;p=167</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":137,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17129067.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17129067-682x1024.webp" alt="" class="wp-image-137"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":116,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14981318.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-14981318-590x1024.webp" alt="" class="wp-image-116"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":100,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13507939.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13507939-576x1024.webp" alt="" class="wp-image-100"/></a></figure>
+<!-- /wp:image -->
+
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>167</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-10 14:13:51]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-11-10 14:13:51]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-16 12:13:16]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-16 12:13:16]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[solitude]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Travel]]></title>
+		<link>https://john.minimalio.org/portfolio/travel/</link>
+		<pubDate>Fri, 10 Nov 2023 14:15:12 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/?post_type=portfolio&#038;p=169</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"media"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":149,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17612294.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17612294-576x1024.webp" alt="" class="wp-image-149"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":154,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430_1K.webp" alt="" class="wp-image-154"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":148,"sizeSlug":"large","linkDestination":"media"} -->
+<figure class="wp-block-image size-large"><a href="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17609105.webp"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17609105-682x1024.webp" alt="" class="wp-image-148"/></a></figure>
+<!-- /wp:image -->
+
+</figure>
+<!-- /wp:gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>169</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-10 14:15:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-11-10 14:15:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-12-12 13:56:20]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-12-12 13:56:20]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[travel]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[120]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Whispers of Waterfalls]]></title>
+		<link>https://john.minimalio.org/whispers-of-waterfalls/</link>
+		<pubDate>Mon, 10 Jul 2023 14:00:13 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=141</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":150,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-17870839.webp" alt="" class="wp-image-150"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Whispers of Waterfalls</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>| Beneath towering waterfalls, I felt the power of nature's verses as the cascading waters spoke of ancient forces. My own words flowed like the falls, capturing the awe-inspiring beauty of these liquid poems. The waterfalls, with their thundering descent and shimmering mist, served as both muse and metaphor. I stood in their presence, entranced by their unyielding energy, and my verses became a tribute to the relentless flow of life and the eternal rhythm of nature.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Cascading tales of liquid poetry.]]></excerpt:encoded>
+		<wp:post_id>181</wp:post_id>
+		<wp:post_date><![CDATA[2023-07-10 14:00:13]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-07-10 14:00:13]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-11-20 18:59:45]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-20 18:59:45]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[whispers-of-waterfalls]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="my-trips"><![CDATA[my trips]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[150]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_old_date]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023-09-28]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Enchanted Forest]]></title>
+		<link>https://john.minimalio.org/enchanted-forest/</link>
+		<pubDate>Sun, 20 Aug 2023 14:05:59 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=174</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":104,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-13820529.webp" alt="" class="wp-image-104"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Enchanted Forest</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Amongst the giants of the enchanted forest, I discovered the art of quiet contemplation. My verses resonated with the wisdom of the trees, translating their silent conversations into a poetic ode to their enduring majesty. The forest, a realm of towering giants and dappled sunlight, offered me a sanctuary for introspection and introspection. I sat beneath the canopy of leaves, feeling the heartbeat of the forest, and my verses became a testament to the deep connection between humans and the natural world.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>| Beneath towering waterfalls, I felt the power of nature's verses as the cascading waters spoke of ancient forces. My own words flowed like the falls, capturing the awe-inspiring beauty of these liquid poems. The waterfalls, with their thundering descent and shimmering mist, served as both muse and metaphor. I stood in their presence, entranced by their unyielding energy, and my verses became a tribute to the relentless flow of life and the eternal rhythm of nature.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Where trees share secrets in silence.]]></excerpt:encoded>
+		<wp:post_id>188</wp:post_id>
+		<wp:post_date><![CDATA[2023-08-20 14:05:59]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-08-20 14:05:59]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-11-20 18:53:19]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-20 18:53:19]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[enchanted-forest]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="imagination"><![CDATA[imagination]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[104]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_old_date]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2023-09-28]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Mystical Moorlands]]></title>
+		<link>https://john.minimalio.org/mystical-moorlands/</link>
+		<pubDate>Thu, 28 Sep 2023 14:06:43 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">http://localhost:8888/content/content-4/?p=175</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":120,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://john.minimalio.org/wp-content/uploads/2023/09/pexels-shivansh-sharma-15307430.webp" alt="" class="wp-image-120"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Mystical Moorlands</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>On the windswept moorlands, I embraced the solitude and solitude. My verses painted the vast, open landscape with words, capturing the ethereal beauty of heather-covered hills and the cries of distant curlews. The moorlands, a landscape of sweeping vistas and ever-changing skies, became a canvas for my poetic expression. I wandered across the undulating terrain, feeling</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Windswept tales across open moors."]]></excerpt:encoded>
+		<wp:post_id>189</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-28 14:06:43]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-09-28 14:06:43]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2023-11-20 18:51:35]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2023-11-20 18:51:35]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[mystical-moorlands]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="my-trips"><![CDATA[my trips]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_eb_reusable_block_ids]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[120]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Blog]]></title>
+		<link>https://john.minimalio.org/blog/</link>
+		<pubDate>Mon, 20 Nov 2023 18:39:43 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/?page_id=196</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>196</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-20 18:39:43]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2023-11-20 18:39:43]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2024-05-09 09:09:59]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2024-05-09 09:09:59]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[blog]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+		<wp:meta_value><![CDATA[templates/pages/blog-template.php]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://john.mikimalio.com/wp-global-styles-minimalio-child/</link>
+		<link>https://john.minimalio.org/wp-global-styles-minimalio-child/</link>
 		<pubDate>Sat, 16 Dec 2023 12:13:12 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">http://john.mikimalio.com/domains/john.mikimalio.com/2023/12/16/wp-global-styles-minimalio-child/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://john.minimalio.org/2023/12/16/wp-global-styles-minimalio-child/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 2, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -1056,31 +1334,6 @@
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
 										<category domain="wp_theme" nicename="minimalio-child"><![CDATA[Minimalio-child]]></category>
-						</item>
-					<item>
-		<title><![CDATA[Custom Styles]]></title>
-		<link>https://john.mikimalio.com/wp-global-styles-minimalio/</link>
-		<pubDate>Mon, 30 Jun 2025 13:57:51 +0000</pubDate>
-		<dc:creator><![CDATA[Miki]]></dc:creator>
-		<guid isPermaLink="false">https://john.mikimalio.com/wp-global-styles-minimalio/</guid>
-		<description></description>
-		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>287</wp:post_id>
-		<wp:post_date><![CDATA[2025-06-30 13:57:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-06-30 13:57:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-06-30 13:57:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-06-30 13:57:51]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[wp-global-styles-minimalio]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="minimalio"><![CDATA[minimalio]]></category>
 						</item>
 				</channel>
 </rss>

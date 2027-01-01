@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	
+	<!-- generator="WordPress/7.2" created="2027-01-01 14:11" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -27,15 +27,15 @@
 
 <channel>
 	<title>Archie Studio</title>
-	<link>http://archie.mikimalio.com</link>
+	<link>https://archie.minimalio.org</link>
 	<description></description>
-	<pubDate>Tue, 17 Mar 2026 12:00:19 +0000</pubDate>
+	<pubDate>Fri, 01 Jan 2027 14:11:12 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>http://archie.mikimalio.com</wp:base_site_url>
-	<wp:base_blog_url>http://archie.mikimalio.com</wp:base_blog_url>
+	<wp:base_site_url>https://archie.minimalio.org</wp:base_site_url>
+	<wp:base_blog_url>https://archie.minimalio.org</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[Minimalio]]></wp:author_login><wp:author_email><![CDATA[support@minimalio.org]]></wp:author_email><wp:author_display_name><![CDATA[root]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[root]]></wp:author_login><wp:author_email><![CDATA[support@minimalio.org]]></wp:author_email><wp:author_display_name><![CDATA[root]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 		<wp:category>
 		<wp:term_id>4</wp:term_id>
@@ -61,192 +61,880 @@
 		<wp:category_parent><![CDATA[]]></wp:category_parent>
 		<wp:cat_name><![CDATA[Uncategorized]]></wp:cat_name>
 	</wp:category>
-					<wp:term><wp:term_id>3</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[main-menu]]></wp:term_slug><wp:term_name><![CDATA[main-menu]]></wp:term_name>
+				<wp:term>
+		<wp:term_id>7</wp:term_id>
+		<wp:term_taxonomy><![CDATA[portfolio-categories]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[private]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Private]]></wp:term_name>
+	</wp:term>
+		<wp:term>
+		<wp:term_id>8</wp:term_id>
+		<wp:term_taxonomy><![CDATA[portfolio-categories]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[public]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Public]]></wp:term_name>
+	</wp:term>
+			<wp:term><wp:term_id>3</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[main-menu]]></wp:term_slug><wp:term_name><![CDATA[main-menu]]></wp:term_name>
 </wp:term>
 
-	
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 		<item>
-		<title><![CDATA[Sample Page]]></title>
-		<link>http://archie.mikimalio.com/?page_id=2</link>
-		<pubDate>Mon, 09 Mar 2026 12:56:06 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?page_id=2</guid>
+		<title><![CDATA[concert_hall_01]]></title>
+		<link>https://archie.minimalio.org/portfolio/lisbon-concert-hall/concert_hall_01/</link>
+		<pubDate>Mon, 09 Mar 2026 13:28:17 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01.webp</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>This is an example page. It's different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that introduces them to potential site visitors. It might say something like this:</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:quote -->
-<blockquote class="wp-block-quote"><p>Hi there! I'm a bike messenger by day, aspiring actor by night, and this is my website. I live in Los Angeles, have a great dog named Jack, and I like pi&#241;a coladas. (And gettin' caught in the rain.)</p></blockquote>
-<!-- /wp:quote -->
-
-<!-- wp:paragraph -->
-<p>...or something like this:</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:quote -->
-<blockquote class="wp-block-quote"><p>The XYZ Doohickey Company was founded in 1971, and has been providing quality doohickeys to the public ever since. Located in Gotham City, XYZ employs over 2,000 people and does all kinds of awesome things for the Gotham community.</p></blockquote>
-<!-- /wp:quote -->
-
-<!-- wp:paragraph -->
-<p>As a new WordPress user, you should go to <a href="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-admin/">your dashboard</a> to delete this page and create new pages for your content. Have fun!</p>
-<!-- /wp:paragraph -->]]></content:encoded>
+		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 12:56:06]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 12:56:06]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:32:01]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:32:01]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[sample-page__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
+		<wp:post_id>13</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:28:17]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:17]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:28:17]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:17]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[concert_hall_01]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>6</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
-		<wp:meta_value><![CDATA[default]]></wp:meta_value>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/concert_hall_01.webp]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773063121]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[sample-page]]></wp:meta_value>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/concert_hall_01.webp";s:8:"filesize";i:376874;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"concert_hall_01-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11934;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"concert_hall_01-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3956;}s:12:"medium_large";a:5:{s:4:"file";s:28:"concert_hall_01-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:55146;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[Privacy Policy]]></title>
-		<link>http://archie.mikimalio.com/?page_id=3</link>
-		<pubDate>Mon, 09 Mar 2026 12:56:06 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?page_id=3</guid>
+		<title><![CDATA[swimming_pool_01]]></title>
+		<link>https://archie.minimalio.org/portfolio/lisbon-concert-hall/swimming_pool_01/</link>
+		<pubDate>Mon, 09 Mar 2026 13:28:21 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01.webp</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:heading -->
-<h2 class="wp-block-heading">Who we are</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>Our website address is: http://localhost:8888/childs/child5.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Comments</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor&#8217;s IP address and browser user agent string to help spam detection.</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Media</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Cookies</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select &quot;Remember Me&quot;, your login will persist for two weeks. If you log out of your account, the login cookies will be removed.</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Embedded content from other websites</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Who we share your data with</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you request a password reset, your IP address will be included in the reset email.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">How long we retain your data</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">What rights you have over your data</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Where your data is sent</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong class="privacy-policy-tutorial">Suggested text: </strong>Visitor comments may be checked through an automated spam detection service.</p>
-<!-- /wp:paragraph -->
-]]></content:encoded>
+		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>3</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 12:56:06]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 12:56:06]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:32:01]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:32:01]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[privacy-policy__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
+		<wp:post_id>16</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:28:21]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:21]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:28:21]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:21]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[swimming_pool_01]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>6</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
-		<wp:meta_value><![CDATA[default]]></wp:meta_value>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/swimming_pool_01.webp]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[draft]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773063121]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[privacy-policy]]></wp:meta_value>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:29:"2026/03/swimming_pool_01.webp";s:8:"filesize";i:346826;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:29:"swimming_pool_01-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11706;}s:9:"thumbnail";a:5:{s:4:"file";s:29:"swimming_pool_01-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3806;}s:12:"medium_large";a:5:{s:4:"file";s:29:"swimming_pool_01-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:48180;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
+					<item>
+		<title><![CDATA[swimming_pool_02]]></title>
+		<link>https://archie.minimalio.org/portfolio/lisbon-concert-hall/swimming_pool_02/</link>
+		<pubDate>Mon, 09 Mar 2026 13:28:23 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>17</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:28:23]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:23]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:28:23]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:23]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[swimming_pool_02]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>6</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/swimming_pool_02.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:29:"2026/03/swimming_pool_02.webp";s:8:"filesize";i:383742;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:29:"swimming_pool_02-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14176;}s:9:"thumbnail";a:5:{s:4:"file";s:29:"swimming_pool_02-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4960;}s:12:"medium_large";a:5:{s:4:"file";s:29:"swimming_pool_02-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:60594;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[swimming_pool_04]]></title>
+		<link>https://archie.minimalio.org/portfolio/lisbon-concert-hall/swimming_pool_04/</link>
+		<pubDate>Mon, 09 Mar 2026 13:28:26 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_04.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>19</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:28:26]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:26]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:28:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:26]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[swimming_pool_04]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>6</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_04.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/swimming_pool_04.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:29:"2026/03/swimming_pool_04.webp";s:8:"filesize";i:425728;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:29:"swimming_pool_04-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:20310;}s:9:"thumbnail";a:5:{s:4:"file";s:29:"swimming_pool_04-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:7148;}s:12:"medium_large";a:5:{s:4:"file";s:29:"swimming_pool_04-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:78186;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[trainstation_01]]></title>
+		<link>https://archie.minimalio.org/portfolio/lisbon-concert-hall/trainstation_01/</link>
+		<pubDate>Mon, 09 Mar 2026 13:28:27 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>20</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:28:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:28:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[trainstation_01]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>6</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/trainstation_01.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/trainstation_01.webp";s:8:"filesize";i:387668;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"trainstation_01-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:13128;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"trainstation_01-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4246;}s:12:"medium_large";a:5:{s:4:"file";s:28:"trainstation_01-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:59114;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[trainstation_02]]></title>
+		<link>https://archie.minimalio.org/portfolio/lisbon-concert-hall/trainstation_02/</link>
+		<pubDate>Mon, 09 Mar 2026 13:28:29 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_02.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>21</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:28:29]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:29]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:28:29]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:29]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[trainstation_02]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>6</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_02.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/trainstation_02.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/trainstation_02.webp";s:8:"filesize";i:379968;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"trainstation_02-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14040;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"trainstation_02-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4726;}s:12:"medium_large";a:5:{s:4:"file";s:28:"trainstation_02-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:58240;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[]]></title>
+		<link>https://archie.minimalio.org/42/</link>
+		<pubDate>Mon, 09 Mar 2026 13:33:04 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?p=42</guid>
+		<description></description>
+		<content:encoded><![CDATA[ ]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>42</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:33:04]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:33:04]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[42]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="nav_menu" nicename="main-menu"><![CDATA[main-menu]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[40]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+		<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[]]></title>
+		<link>https://archie.minimalio.org/43/</link>
+		<pubDate>Mon, 09 Mar 2026 13:33:04 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?p=43</guid>
+		<description></description>
+		<content:encoded><![CDATA[ ]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>43</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:33:04]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:33:04]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[43]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="nav_menu" nicename="main-menu"><![CDATA[main-menu]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[38]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+		<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[]]></title>
+		<link>https://archie.minimalio.org/44/</link>
+		<pubDate>Mon, 09 Mar 2026 13:33:04 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?p=44</guid>
+		<description></description>
+		<content:encoded><![CDATA[ ]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>44</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:33:04]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:33:04]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[44]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="nav_menu" nicename="main-menu"><![CDATA[main-menu]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[36]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+		<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[minimalio]]></title>
+		<link>https://archie.minimalio.org/minimalio/</link>
+		<pubDate>Tue, 10 Mar 2026 10:53:37 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/minimalio/</guid>
+		<description></description>
+		<content:encoded><![CDATA[/* smaller padding for the whole website */
+
+.container,
+.container-fluid {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* smaller padding for header*/
+
+.header {
+  padding: 0.5rem 0 ;
+}
+
+/* filter categories  */
+
+.posts__tab-label, .posts-ajax__tab-label {
+	font-size: 18px
+}
+
+.posts-ajax__row, .posts__categories-wrapper {justify-content: center; }
+
+.posts__tab:hover .posts__tab-label, .posts-ajax__tab:hover .posts-ajax__tab-label, .posts__tab.checked .posts__tab-label, .posts-ajax__tab.checked .posts-ajax__tab-label {color: %#afafaf;}
+
+
+/* blog post card body font size and colors */
+
+.blog-post-type .post-card .post-card__body * {font-size: 18px}
+
+.blog-post-type .post-card:hover .post-card__body {color: #afafaf;}
+
+.blog-post-type .post-card:hover .post-card__body a {color: #afafaf;}
+
+/* portfolio post card body font size and colors */
+
+.portfolio-post-type .post-card .post-card__body {font-size: 18px}
+
+.portfolio-post-type .post-card .post-card__heading {font-size: 18px}
+
+.portfolio-post-type .post-card:hover .post-card__body {color: #afafaf;}
+
+.portfolio-post-type .post-card:hover .post-card__body a {color: #afafaf;}
+
+/* custom thinner separator */
+
+.wp-block-separator {
+  border-width: 1px;
+}
+
+/* blog post card 4 */
+
+.blog-post-card-4 figure {
+  margin-bottom: 0.25rem;
+}]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>139</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-10 10:53:37]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-10 10:53:37]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:26:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:26:52]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[minimalio]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[custom_css]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
+					<item>
+		<title><![CDATA[architecture-studio]]></title>
+		<link>https://archie.minimalio.org/architecture-studio/</link>
+		<pubDate>Thu, 31 Dec 2026 12:54:26 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/architecture-studio/</guid>
+		<description></description>
+		<content:encoded><![CDATA[/* smaller padding for the whole website */
+
+.container,
+.container-fluid {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* smaller padding for header*/
+
+.header {
+  padding: 0.5rem 0 ;
+}
+
+/* filter categories  */
+
+.posts__tab-label, .posts-ajax__tab-label {
+	font-size: 18px
+}
+
+.posts-ajax__row, .posts__categories-wrapper {justify-content: center; }
+
+.posts__tab:hover .posts__tab-label, .posts-ajax__tab:hover .posts-ajax__tab-label, .posts__tab.checked .posts__tab-label, .posts-ajax__tab.checked .posts-ajax__tab-label {color: %#afafaf;}
+
+
+/* blog post card body font size and colors */
+
+.blog-post-type .post-card .post-card__body * {font-size: 18px}
+
+.blog-post-type .post-card:hover .post-card__body {color: #afafaf;}
+
+.blog-post-type .post-card:hover .post-card__body a {color: #afafaf;}
+
+/* portfolio post card body font size and colors */
+
+.portfolio-post-type .post-card .post-card__body {font-size: 18px}
+
+.portfolio-post-type .post-card .post-card__heading {font-size: 18px}
+
+.portfolio-post-type .post-card:hover .post-card__body {color: #afafaf;}
+
+.portfolio-post-type .post-card:hover .post-card__body a {color: #afafaf;}
+
+/* custom thinner separator */
+
+.wp-block-separator {
+  border-width: 1px;
+}
+
+/* blog post card 4 */
+
+.blog-post-card-4 figure {
+  margin-bottom: 0.25rem;
+}]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>152</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 12:54:26]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 12:54:26]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 12:55:14]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 12:55:14]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[architecture-studio]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[custom_css]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
+					<item>
+		<title><![CDATA[concert_hall_01-1]]></title>
+		<link>https://archie.minimalio.org/concert_hall_01-1/</link>
+		<pubDate>Thu, 31 Dec 2026 13:28:51 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>155</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:28:51]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:28:51]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:28:51]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:28:51]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[concert_hall_01-1]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/concert_hall_01-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:30:"2026/03/concert_hall_01-1.webp";s:8:"filesize";i:281010;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:30:"concert_hall_01-1-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11532;}s:9:"thumbnail";a:5:{s:4:"file";s:30:"concert_hall_01-1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3984;}s:12:"medium_large";a:5:{s:4:"file";s:30:"concert_hall_01-1-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:47754;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[concert_hall_03]]></title>
+		<link>https://archie.minimalio.org/concert_hall_03/</link>
+		<pubDate>Thu, 31 Dec 2026 13:28:53 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_03.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>157</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:28:53]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:28:53]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:28:53]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:28:53]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[concert_hall_03]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_03.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/concert_hall_03.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/concert_hall_03.webp";s:8:"filesize";i:281154;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"concert_hall_03-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:15316;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"concert_hall_03-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:5082;}s:12:"medium_large";a:5:{s:4:"file";s:28:"concert_hall_03-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:59848;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[concert_hall_04]]></title>
+		<link>https://archie.minimalio.org/concert_hall_04/</link>
+		<pubDate>Thu, 31 Dec 2026 13:28:55 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_04.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>158</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:28:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:28:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:28:55]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:28:55]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[concert_hall_04]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_04.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/concert_hall_04.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/concert_hall_04.webp";s:8:"filesize";i:230304;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"concert_hall_04-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:12226;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"concert_hall_04-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4504;}s:12:"medium_large";a:5:{s:4:"file";s:28:"concert_hall_04-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:44974;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[swimming_pool_01-1]]></title>
+		<link>https://archie.minimalio.org/swimming_pool_01-1/</link>
+		<pubDate>Thu, 31 Dec 2026 13:29:32 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>167</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:29:32]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:29:32]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:29:32]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:29:32]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[swimming_pool_01-1]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/swimming_pool_01-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:31:"2026/03/swimming_pool_01-1.webp";s:8:"filesize";i:255286;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:31:"swimming_pool_01-1-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11352;}s:9:"thumbnail";a:5:{s:4:"file";s:31:"swimming_pool_01-1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3796;}s:12:"medium_large";a:5:{s:4:"file";s:31:"swimming_pool_01-1-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:43248;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[swimming_pool_02-1]]></title>
+		<link>https://archie.minimalio.org/swimming_pool_02-1/</link>
+		<pubDate>Thu, 31 Dec 2026 13:29:33 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>168</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:29:33]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:29:33]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:29:33]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:29:33]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[swimming_pool_02-1]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/swimming_pool_02-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:31:"2026/03/swimming_pool_02-1.webp";s:8:"filesize";i:290936;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:31:"swimming_pool_02-1-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:13854;}s:9:"thumbnail";a:5:{s:4:"file";s:31:"swimming_pool_02-1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4816;}s:12:"medium_large";a:5:{s:4:"file";s:31:"swimming_pool_02-1-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:53550;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[swimming_pool_04-1]]></title>
+		<link>https://archie.minimalio.org/swimming_pool_04-1/</link>
+		<pubDate>Thu, 31 Dec 2026 13:29:35 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_04-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>170</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:29:35]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:29:35]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:29:35]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:29:35]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[swimming_pool_04-1]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_04-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/swimming_pool_04-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:31:"2026/03/swimming_pool_04-1.webp";s:8:"filesize";i:334420;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:31:"swimming_pool_04-1-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:19714;}s:9:"thumbnail";a:5:{s:4:"file";s:31:"swimming_pool_04-1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:7042;}s:12:"medium_large";a:5:{s:4:"file";s:31:"swimming_pool_04-1-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:69796;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[trainstation_01-1]]></title>
+		<link>https://archie.minimalio.org/trainstation_01-1/</link>
+		<pubDate>Thu, 31 Dec 2026 13:29:36 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>171</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:29:36]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:29:36]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:29:36]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:29:36]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[trainstation_01-1]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/trainstation_01-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:30:"2026/03/trainstation_01-1.webp";s:8:"filesize";i:291412;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:30:"trainstation_01-1-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:12650;}s:9:"thumbnail";a:5:{s:4:"file";s:30:"trainstation_01-1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4144;}s:12:"medium_large";a:5:{s:4:"file";s:30:"trainstation_01-1-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:53132;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[trainstation_03-1]]></title>
+		<link>https://archie.minimalio.org/trainstation_03-1/</link>
+		<pubDate>Thu, 31 Dec 2026 13:29:39 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_03-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>173</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:29:39]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:29:39]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:29:39]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:29:39]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[trainstation_03-1]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_03-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/trainstation_03-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:30:"2026/03/trainstation_03-1.webp";s:8:"filesize";i:255616;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:30:"trainstation_03-1-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:10370;}s:9:"thumbnail";a:5:{s:4:"file";s:30:"trainstation_03-1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3590;}s:12:"medium_large";a:5:{s:4:"file";s:30:"trainstation_03-1-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:40292;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[trainstation_04-1]]></title>
+		<link>https://archie.minimalio.org/trainstation_04-1/</link>
+		<pubDate>Thu, 31 Dec 2026 13:29:40 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_04-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>174</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-31 13:29:40]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-31 13:29:40]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 13:29:40]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 13:29:40]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[trainstation_04-1]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_04-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026/03/trainstation_04-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:30:"2026/03/trainstation_04-1.webp";s:8:"filesize";i:259278;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:30:"trainstation_04-1-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:10966;}s:9:"thumbnail";a:5:{s:4:"file";s:30:"trainstation_04-1-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3976;}s:12:"medium_large";a:5:{s:4:"file";s:30:"trainstation_04-1-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:42826;}}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Navigation]]></title>
+		<link>https://archie.minimalio.org/navigation/</link>
+		<pubDate>Mon, 09 Mar 2026 12:56:07 +0000</pubDate>
+		<dc:creator><![CDATA[]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/2026/03/09/navigation/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:page-list /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>4</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 12:56:07]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 12:56:07]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 12:56:07]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 12:56:07]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[navigation]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_navigation]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
 					<item>
 		<title><![CDATA[Lisbon Concert Hall]]></title>
-		<link>http://archie.mikimalio.com/portfolio/lisbon-concert-hall/</link>
+		<link>https://archie.minimalio.org/portfolio/lisbon-concert-hall/</link>
 		<pubDate>Mon, 09 Mar 2026 14:15:45 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?post_type=portfolio&#038;p=6</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?post_type=portfolio&#038;p=6</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"e9da55dd","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":13,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/concert_hall_01/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":21,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_02/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":20,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_01/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":17,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/swimming_pool_02/","caption":""}],"deskCol":2} -->
-<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid masonry lg:grid-cols-2 md:grid-cols-2 grid-cols-1 dg__2 tg__2 pg__2" data-id="e9da55dd" data-grid="masonry" data-caption-enabled="false" id="e9da55dd"><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01.webp" alt="Gallery Image" class="wp-image-13"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp" alt="Gallery Image" class="wp-image-21"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp" alt="Gallery Image" class="wp-image-20"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp" alt="Gallery Image" class="wp-image-17"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure></figure>
+<div class="wp-block-column"><!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"48989abd","galleryStyle":"grid","imageRatio":"1-1","images":[{"id":157,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_03.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000},{"id":158,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_04.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000},{"id":155,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01-1.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000}],"deskCol":2,"tabCol":2,"phoneCol":1,"deskGap":2,"tabGap":2,"phoneGap":2,"imageHoverEffect":"none","caption":false,"captionFontSize":14,"captionAlignment":"left"} -->
+<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-2 md:grid-cols-2 grid-cols-1 dg__2 tg__2 pg__2" data-id="48989abd" data-grid="grid" data-caption-enabled="false" id="48989abd"><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_03.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_03.webp" alt="Gallery Image" class="wp-image-157"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_04.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_04.webp" alt="Gallery Image" class="wp-image-158"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01-1.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01-1.webp" alt="Gallery Image" class="wp-image-155"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure></figure>
 <!-- /wp:minimalio-blocks/minimalio-gallery --></div>
 <!-- /wp:column -->
 
@@ -260,11 +948,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Situated along the banks of the Tagus river, the Lisbon Concert Hall emerges from its surroundings as a folded limestone volume that echoes the geometry of the city's historic fortifications. The main auditorium seats 1,800 and is wrapped in a double-layered acoustic shell of perforated cork panels, referencing Portugal's most emblematic natural material while achieving a reverberation time precisely tuned for symphonic performance.</p>
+<p>Situated along the banks of the Tagus river, the Lisbon Concert Hall emerges from its surroundings as a folded limestone volume that echoes the geometry of the city&#8217;s historic fortifications. The main auditorium seats 1,800 and is wrapped in a double-layered acoustic shell of perforated cork panels, referencing Portugal&#8217;s most emblematic natural material while achieving a reverberation time precisely tuned for symphonic performance.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>The project negotiated a delicate balance between civic ambition and environmental sensitivity, with the entire roof surface planted as an extension of the adjacent botanical garden. Since opening, the hall has become a landmark of Lisbon's western waterfront and has received the European Union Prize for Contemporary Architecture.</p>
+<p>The project negotiated a delicate balance between civic ambition and environmental sensitivity, with the entire roof surface planted as an extension of the adjacent botanical garden. Since opening, the hall has become a landmark of Lisbon&#8217;s western waterfront and has received the European Union Prize for Contemporary Architecture.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->]]></content:encoded>
@@ -272,8 +960,8 @@
 		<wp:post_id>6</wp:post_id>
 		<wp:post_date><![CDATA[2026-03-09 14:15:45]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-03-09 14:15:45]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-17 11:57:25]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-17 11:57:25]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 15:17:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 15:17:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[lisbon-concert-hall]]></wp:post_name>
@@ -283,7 +971,8 @@
 		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
+										<category domain="portfolio-categories" nicename="public"><![CDATA[Public]]></category>
+						<wp:postmeta>
 		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[13]]></wp:meta_value>
 		</wp:postmeta>
@@ -293,7 +982,7 @@
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[23]]></wp:meta_value>
+		<wp:meta_value><![CDATA[158]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
@@ -305,172 +994,41 @@
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[Marseille Family House]]></title>
-		<link>http://archie.mikimalio.com/?post_type=portfolio&#038;p=8</link>
-		<pubDate>Mon, 09 Mar 2026 13:29:19 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?post_type=portfolio&#038;p=8</guid>
+		<title><![CDATA[Custom Styles]]></title>
+		<link>https://archie.minimalio.org/wp-global-styles-architecture-studio/</link>
+		<pubDate>Mon, 09 Mar 2026 13:26:03 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/2026/03/09/wp-global-styles-architecture-studio/</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":14,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/family_house_01.webp" alt="" class="wp-image-14"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":5} -->
-<h5 class="wp-block-heading">Marseille Family House</h5>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"style":{"color":{"text":"#5e5e5e"},"elements":{"link":{"color":{"text":"#5e5e5e"}}}}} -->
-<p class="has-text-color has-link-color" style="color:#5e5e5e">Location: Les Calanques, Marseille, France<br>Year Completed: 2019<br>Area: 310 m²<br>Client: Private<br>Status: Built<br>Category: Residential / Family House</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Positioned on a rocky promontory above the Mediterranean at the edge of the Calanques National Park, this family house responds to one of the most demanding site constraints imaginable — extreme summer heat, salt-laden winds, protected vegetation and panoramic views that must be earned rather than presumed. </p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The building is organised as three interlocking limestone volumes that step with the natural terracing of the hillside, their arrangement generating shaded external courtyards that channel the prevailing mistral into natural ventilation paths through the house. All construction materials were sourced within 50 kilometres to minimise the environmental footprint of a remote build.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
+		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>8</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:29:19]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:29:19]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:34:52]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:34:52]]></wp:post_modified_gmt>
+		<wp:post_id>7</wp:post_id>
+		<wp:post_date><![CDATA[2026-03-09 13:26:03]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-03-09 13:26:03]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 13:26:03]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 13:26:03]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[marseille-family-house__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
+		<wp:post_name><![CDATA[wp-global-styles-architecture-studio]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
 		<wp:post_parent>0</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
+		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[26]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773146092]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[marseille-family-house]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Berlin Residence]]></title>
-		<link>http://archie.mikimalio.com/?post_type=portfolio&#038;p=9</link>
-		<pubDate>Mon, 09 Mar 2026 13:29:39 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?post_type=portfolio&#038;p=9</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":15,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/residence_01.webp" alt="" class="wp-image-15"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":5} -->
-<h5 class="wp-block-heading">Berlin Residence</h5>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"style":{"color":{"text":"#5e5e5e"},"elements":{"link":{"color":{"text":"#5e5e5e"}}}}} -->
-<p class="has-text-color has-link-color" style="color:#5e5e5e">Location: Charlottenburg, Berlin, Germany<br>Year Completed: 2022<br>Area: 620 m²<br>Client: Private<br>Status: Built<br>Category: Residential / Private House</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"style":{"color":{"text":"#5e5e5e"},"elements":{"link":{"color":{"text":"#5e5e5e"}}}}} -->
-<p class="has-text-color has-link-color" style="color:#5e5e5e"></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Located on a narrow infill plot between two Wilhelminian-era apartment blocks, the Berlin Residence navigates the strict height and setback regulations of its conservation area by pushing its programme into a compact five-storey section. </p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The street facade is composed of hand-pressed dark clinker brick that weathers the same tones as its neighbours, punctuated by deep-set window reveals that frame specific views into the mature linden trees of the adjacent square. Internally, the plan organises living, working and sleeping across split levels connected by a sculptural concrete stair that also serves as the building's thermal mass.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>9</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:29:39]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:29:39]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:34:52]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:34:52]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[berlin-residence__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[22]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773146092]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[berlin-residence]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
+										<category domain="wp_theme" nicename="architecture-studio"><![CDATA[architecture-studio]]></category>
+						</item>
 					<item>
 		<title><![CDATA[Prague Swimming Pool]]></title>
-		<link>http://archie.mikimalio.com/portfolio/prague-swimming-pool/</link>
+		<link>https://archie.minimalio.org/portfolio/prague-swimming-pool/</link>
 		<pubDate>Mon, 09 Mar 2026 13:29:57 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?post_type=portfolio&#038;p=10</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?post_type=portfolio&#038;p=10</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":16,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01.webp" alt="" class="wp-image-16"/></figure>
+<div class="wp-block-column"><!-- wp:image {"id":167,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01-1.webp" alt="" class="wp-image-167"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -492,7 +1050,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Set within a former industrial quarter undergoing gradual regeneration, the Holešovice Public Pool reinterprets the tradition of the Central European bathing hall. The building's exterior presents a restrained brick facade consistent with the surrounding warehouse fabric, while the interior opens dramatically into a column-free hall bathed in diffuse northern light from clerestory windows positioned above the waterline. </p>
+<p>Set within a former industrial quarter undergoing gradual regeneration, the Holešovice Public Pool reinterprets the tradition of the Central European bathing hall. The building&#8217;s exterior presents a restrained brick facade consistent with the surrounding warehouse fabric, while the interior opens dramatically into a column-free hall bathed in diffuse northern light from clerestory windows positioned above the waterline. </p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -501,15 +1059,15 @@
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
-<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"e734cc52","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":17,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/swimming_pool_02/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":23,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_04/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":21,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_02/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":20,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_01/","caption":""}],"deskCol":4,"phoneCol":2,"deskGap":4} -->
-<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid masonry lg:grid-cols-4 md:grid-cols-2 grid-cols-2 dg__4 tg__2 pg__2" data-id="e734cc52" data-grid="masonry" data-caption-enabled="false" id="e734cc52"><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp" alt="Gallery Image" class="wp-image-17"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04.webp" alt="Gallery Image" class="wp-image-23"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp" alt="Gallery Image" class="wp-image-21"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp" alt="Gallery Image" class="wp-image-20"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure></figure>
+<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"0adfa261","galleryStyle":"grid","imageRatio":"1-1","images":[{"id":167,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01-1.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000},{"id":168,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02-1.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000},{"id":170,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_04-1.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000}],"deskCol":4,"tabCol":2,"phoneCol":1,"deskGap":4,"tabGap":2,"phoneGap":2,"imageHoverEffect":"none","caption":false,"captionFontSize":14,"captionAlignment":"left"} -->
+<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 dg__4 tg__2 pg__2" data-id="0adfa261" data-grid="grid" data-caption-enabled="false" id="0adfa261"><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01-1.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_01-1.webp" alt="Gallery Image" class="wp-image-167"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02-1.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02-1.webp" alt="Gallery Image" class="wp-image-168"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_04-1.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_04-1.webp" alt="Gallery Image" class="wp-image-170"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure></figure>
 <!-- /wp:minimalio-blocks/minimalio-gallery -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>10</wp:post_id>
 		<wp:post_date><![CDATA[2026-03-09 13:29:57]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-03-09 13:29:57]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-17 11:59:17]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-17 11:59:17]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 15:19:50]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 15:19:50]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[prague-swimming-pool]]></wp:post_name>
@@ -519,7 +1077,8 @@
 		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
+										<category domain="portfolio-categories" nicename="public"><![CDATA[Public]]></category>
+						<wp:postmeta>
 		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[16]]></wp:meta_value>
 		</wp:postmeta>
@@ -542,15 +1101,15 @@
 							</item>
 					<item>
 		<title><![CDATA[Warsaw Train Station]]></title>
-		<link>http://archie.mikimalio.com/portfolio/warsaw-train-station/</link>
+		<link>https://archie.minimalio.org/portfolio/warsaw-train-station/</link>
 		<pubDate>Mon, 09 Mar 2026 13:30:28 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?post_type=portfolio&#038;p=11</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?post_type=portfolio&#038;p=11</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"id":20,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp" alt="" class="wp-image-20"/></figure>
+<figure class="wp-block-image size-full"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01.webp" alt="" class="wp-image-20"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -577,15 +1136,15 @@
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
-<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"b162326f","images":[{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":20,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_01/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":17,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/swimming_pool_02/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":16,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/swimming_pool_01/","caption":""},{"sizes":{"thumbnail":{"height":150,"width":150,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02-150x150.webp","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02-300x300.webp","orientation":"landscape"},"full":{"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp","height":1000,"width":1000,"orientation":"landscape"}},"mime":"image/webp","type":"image","subtype":"webp","id":21,"url":"http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp","alt":"","link":"http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_02/","caption":""}],"deskCol":2,"phoneCol":2,"gapDevice":"smartphone","deskGap":4} -->
-<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid masonry lg:grid-cols-2 md:grid-cols-2 grid-cols-2 dg__4 tg__2 pg__2" data-id="b162326f" data-grid="masonry" data-caption-enabled="false" id="b162326f"><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp" alt="Gallery Image" class="wp-image-20"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp" alt="Gallery Image" class="wp-image-17"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01.webp" alt="Gallery Image" class="wp-image-16"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none " data-fld-width="1000" data-fld-height="1000"><a href="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp"><img src="http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp" alt="Gallery Image" class="wp-image-21"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure></figure>
+<!-- wp:minimalio-blocks/minimalio-gallery {"galleryId":"214cdb1b","galleryStyle":"grid","imageRatio":"1-1","images":[{"id":171,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01-1.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000},{"id":173,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_03-1.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000},{"id":174,"url":"https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_04-1.webp","alt":"Gallery Image","caption":"","width":1000,"height":1000}],"deskCol":2,"tabCol":2,"phoneCol":1,"deskGap":4,"tabGap":2,"phoneGap":2,"imageHoverEffect":"none","caption":false,"captionFontSize":14,"captionAlignment":"left"} -->
+<figure class="wp-block-minimalio-blocks-minimalio-gallery wp-block-gallery grid lg:grid-cols-2 md:grid-cols-2 grid-cols-1 dg__4 tg__2 pg__2" data-id="214cdb1b" data-grid="grid" data-caption-enabled="false" id="214cdb1b"><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01-1.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01-1.webp" alt="Gallery Image" class="wp-image-171"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_03-1.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_03-1.webp" alt="Gallery Image" class="wp-image-173"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure><figure class="wp-block-image none ratio_1-1" data-fld-width="1000" data-fld-height="1000"><a href="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_04-1.webp"><img width="1000" height="1000" src="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_04-1.webp" alt="Gallery Image" class="wp-image-174"/></a><figcaption class="wp-element-caption" style="font-size:14px;text-align:left"></figcaption></figure></figure>
 <!-- /wp:minimalio-blocks/minimalio-gallery -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>11</wp:post_id>
 		<wp:post_date><![CDATA[2026-03-09 13:30:28]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-03-09 13:30:28]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-17 11:58:25]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-17 11:58:25]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-03-09 15:21:05]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-09 15:21:05]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[warsaw-train-station]]></wp:post_name>
@@ -595,7 +1154,8 @@
 		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
+										<category domain="portfolio-categories" nicename="public"><![CDATA[Public]]></category>
+						<wp:postmeta>
 		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[20]]></wp:meta_value>
 		</wp:postmeta>
@@ -605,7 +1165,7 @@
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[21]]></wp:meta_value>
+		<wp:meta_value><![CDATA[174]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
@@ -617,209 +1177,11 @@
 		</wp:postmeta>
 							</item>
 					<item>
-		<title><![CDATA[concert_hall_01]]></title>
-		<link>http://archie.mikimalio.com/portfolio/lisbon-concert-hall/concert_hall_01/</link>
-		<pubDate>Mon, 09 Mar 2026 13:28:17 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>13</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:28:17]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:17]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:28:17]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:17]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[concert_hall_01]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>6</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[http://archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2026/03/concert_hall_01.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/concert_hall_01.webp";s:8:"filesize";i:376874;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"concert_hall_01-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11934;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"concert_hall_01-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3956;}s:12:"medium_large";a:5:{s:4:"file";s:28:"concert_hall_01-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:55146;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[swimming_pool_01]]></title>
-		<link>http://archie.mikimalio.com/portfolio/lisbon-concert-hall/swimming_pool_01/</link>
-		<pubDate>Mon, 09 Mar 2026 13:28:21 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>16</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:28:21]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:21]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:28:21]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:21]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[swimming_pool_01]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>6</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_01.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2026/03/swimming_pool_01.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:29:"2026/03/swimming_pool_01.webp";s:8:"filesize";i:346826;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:29:"swimming_pool_01-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11706;}s:9:"thumbnail";a:5:{s:4:"file";s:29:"swimming_pool_01-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3806;}s:12:"medium_large";a:5:{s:4:"file";s:29:"swimming_pool_01-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:48180;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[swimming_pool_02]]></title>
-		<link>http://archie.mikimalio.com/portfolio/lisbon-concert-hall/swimming_pool_02/</link>
-		<pubDate>Mon, 09 Mar 2026 13:28:23 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>17</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:28:23]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:23]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:28:23]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:23]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[swimming_pool_02]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>6</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[http://archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2026/03/swimming_pool_02.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:29:"2026/03/swimming_pool_02.webp";s:8:"filesize";i:383742;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:29:"swimming_pool_02-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14176;}s:9:"thumbnail";a:5:{s:4:"file";s:29:"swimming_pool_02-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4960;}s:12:"medium_large";a:5:{s:4:"file";s:29:"swimming_pool_02-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:60594;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[trainstation_01]]></title>
-		<link>http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_01/</link>
-		<pubDate>Mon, 09 Mar 2026 13:28:27 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>20</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:28:27]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:27]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:28:27]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:27]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[trainstation_01]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>6</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2026/03/trainstation_01.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/trainstation_01.webp";s:8:"filesize";i:387668;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"trainstation_01-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:13128;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"trainstation_01-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4246;}s:12:"medium_large";a:5:{s:4:"file";s:28:"trainstation_01-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:59114;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[trainstation_02]]></title>
-		<link>http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_02/</link>
-		<pubDate>Mon, 09 Mar 2026 13:28:29 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>21</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:28:29]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:29]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:28:29]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:29]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[trainstation_02]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>6</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_02.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2026/03/trainstation_02.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/trainstation_02.webp";s:8:"filesize";i:379968;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"trainstation_02-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:14040;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"trainstation_02-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:4726;}s:12:"medium_large";a:5:{s:4:"file";s:28:"trainstation_02-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:58240;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[trainstation_04]]></title>
-		<link>http://archie.mikimalio.com/portfolio/lisbon-concert-hall/trainstation_04/</link>
-		<pubDate>Mon, 09 Mar 2026 13:28:31 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04.webp</guid>
-		<description></description>
-		<content:encoded><![CDATA[]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>23</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:28:31]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:28:31]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:28:31]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:28:31]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[open]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[trainstation_04]]></wp:post_name>
-		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>6</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[attachment]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[http://archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_04.webp]]></wp:attachment_url>
-											<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2026/03/trainstation_04.webp]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1000;s:6:"height";i:1000;s:4:"file";s:28:"2026/03/trainstation_04.webp";s:8:"filesize";i:342912;s:5:"sizes";a:3:{s:6:"medium";a:5:{s:4:"file";s:28:"trainstation_04-300x300.webp";s:5:"width";i:300;s:6:"height";i:300;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:11044;}s:9:"thumbnail";a:5:{s:4:"file";s:28:"trainstation_04-150x150.webp";s:5:"width";i:150;s:6:"height";i:150;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:3952;}s:12:"medium_large";a:5:{s:4:"file";s:28:"trainstation_04-768x768.webp";s:5:"width";i:768;s:6:"height";i:768;s:9:"mime-type";s:10:"image/webp";s:8:"filesize";i:47814;}}s:10:"image_meta";a:12:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}}}]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
 		<title><![CDATA[Projects]]></title>
-		<link>http://archie.mikimalio.com/</link>
+		<link>https://archie.minimalio.org/</link>
 		<pubDate>Mon, 09 Mar 2026 13:32:17 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?page_id=36</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?page_id=36</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -844,10 +1206,10 @@
 							</item>
 					<item>
 		<title><![CDATA[Blog]]></title>
-		<link>http://archie.mikimalio.com/blog/</link>
+		<link>https://archie.minimalio.org/blog/</link>
 		<pubDate>Mon, 09 Mar 2026 13:32:37 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?page_id=38</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?page_id=38</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -872,10 +1234,10 @@
 							</item>
 					<item>
 		<title><![CDATA[About us]]></title>
-		<link>http://archie.mikimalio.com/about-us/</link>
+		<link>https://archie.minimalio.org/about-us/</link>
 		<pubDate>Mon, 09 Mar 2026 13:32:45 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?page_id=40</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?page_id=40</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
@@ -997,570 +1359,11 @@
 		<wp:is_sticky>0</wp:is_sticky>
 														</item>
 					<item>
-		<title><![CDATA[]]></title>
-		<link>http://archie.mikimalio.com/42/</link>
-		<pubDate>Mon, 09 Mar 2026 13:33:04 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=42</guid>
-		<description></description>
-		<content:encoded><![CDATA[ ]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>42</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:33:04]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:33:04]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[42]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>3</wp:menu_order>
-		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="nav_menu" nicename="main-menu"><![CDATA[main-menu]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
-		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[40]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
-		<wp:meta_value><![CDATA[page]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[]]></title>
-		<link>http://archie.mikimalio.com/43/</link>
-		<pubDate>Mon, 09 Mar 2026 13:33:04 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=43</guid>
-		<description></description>
-		<content:encoded><![CDATA[ ]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>43</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:33:04]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:33:04]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[43]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>2</wp:menu_order>
-		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="nav_menu" nicename="main-menu"><![CDATA[main-menu]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
-		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[38]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
-		<wp:meta_value><![CDATA[page]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[]]></title>
-		<link>http://archie.mikimalio.com/44/</link>
-		<pubDate>Mon, 09 Mar 2026 13:33:04 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=44</guid>
-		<description></description>
-		<content:encoded><![CDATA[ ]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>44</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:33:04]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:33:04]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:33:04]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[44]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>1</wp:menu_order>
-		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="nav_menu" nicename="main-menu"><![CDATA[main-menu]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
-		<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[36]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
-		<wp:meta_value><![CDATA[page]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[minimalio]]></title>
-		<link>http://archie.mikimalio.com/minimalio/</link>
-		<pubDate>Tue, 10 Mar 2026 10:53:37 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/minimalio/</guid>
-		<description></description>
-		<content:encoded><![CDATA[/* smaller padding for the whole website */
-
-.container,
-.container-fluid {
-  padding-left: 1rem;
-  padding-right: 1rem;
-}
-
-/* smaller padding for header*/
-
-.header {
-  padding: 0.5rem 0 ;
-}
-
-/* filter categories  */
-
-.posts__tab-label, .posts-ajax__tab-label {
-	font-size: 18px
-}
-
-.posts-ajax__row, .posts__categories-wrapper {justify-content: center; }
-
-.posts__tab:hover .posts__tab-label, .posts-ajax__tab:hover .posts-ajax__tab-label, .posts__tab.checked .posts__tab-label, .posts-ajax__tab.checked .posts-ajax__tab-label {color: %#afafaf;}
-
-
-/* blog post card body font size and colors */
-
-.blog-post-type .post-card .post-card__body * {font-size: 18px}
-
-.blog-post-type .post-card:hover .post-card__body {color: #afafaf;}
-
-.blog-post-type .post-card:hover .post-card__body a {color: #afafaf;}
-
-/* portfolio post card body font size and colors */
-
-.portfolio-post-type .post-card .post-card__body {font-size: 18px}
-
-.portfolio-post-type .post-card .post-card__heading {font-size: 18px}
-
-.portfolio-post-type .post-card:hover .post-card__body {color: #afafaf;}
-
-.portfolio-post-type .post-card:hover .post-card__body a {color: #afafaf;}
-
-/* custom thinner separator */
-
-.wp-block-separator {
-  border-width: 1px;
-}
-
-/* blog post card 4 */
-
-.blog-post-card-4 figure {
-  margin-bottom: 0.25rem;
-}
-]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>139</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-10 10:53:37]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-10 10:53:37]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 11:04:11]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 11:04:11]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[minimalio]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[custom_css]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														</item>
-					<item>
-		<title><![CDATA[Navigation]]></title>
-		<link>http://archie.mikimalio.com/navigation/</link>
-		<pubDate>Mon, 09 Mar 2026 12:56:07 +0000</pubDate>
-		<dc:creator><![CDATA[]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/2026/03/09/navigation/</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:page-list /-->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>4</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 12:56:07]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 12:56:07]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 12:56:07]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 12:56:07]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[navigation]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_navigation]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														</item>
-					<item>
-		<title><![CDATA[Custom Styles]]></title>
-		<link>http://archie.mikimalio.com/wp-global-styles-architecture-studio/</link>
-		<pubDate>Mon, 09 Mar 2026 13:26:03 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/2026/03/09/wp-global-styles-architecture-studio/</guid>
-		<description></description>
-		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>7</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 13:26:03]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 13:26:03]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-09 13:26:03]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-09 13:26:03]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[wp-global-styles-architecture-studio]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="architecture-studio"><![CDATA[architecture-studio]]></category>
-						</item>
-					<item>
-		<title><![CDATA[Madrid University]]></title>
-		<link>http://archie.mikimalio.com/?post_type=portfolio&#038;p=12</link>
-		<pubDate>Sun, 08 Mar 2026 13:31:53 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?post_type=portfolio&#038;p=12</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"id":24,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/university_01.webp" alt="" class="wp-image-24"/></figure>
-<!-- /wp:image --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":5} -->
-<h5 class="wp-block-heading">Madrid University</h5>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"style":{"color":{"text":"#5e5e5e"},"elements":{"link":{"color":{"text":"#5e5e5e"}}}}} -->
-<p class="has-text-color has-link-color" style="color:#5e5e5e">Location: Ciudad Universitaria, Madrid, Spain<br>Year Completed: 2024<br>Area: 31,500 m²<br>Client: Universidad Complutense de Madrid<br>Status: Built<br>Category: Education / Academic</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"style":{"color":{"text":"#5e5e5e"},"elements":{"link":{"color":{"text":"#5e5e5e"}}}}} -->
-<p class="has-text-color has-link-color" style="color:#5e5e5e"></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The new Faculty of Sciences building for the Universidad Complutense completes the historic campus axis laid out by Modesto López Otero in the 1930s while introducing a thoroughly contemporary language of terracotta screens, shaded colonnades and flexible laboratory floors. </p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The brief called for a building capable of housing wet labs, computational research suites and undergraduate teaching spaces within a single adaptable structure — a challenge resolved through a generous 8.4-metre structural grid that accommodates all three programme types without modification. Shared seminar rooms, informal study terraces and a public café occupy the ground floor, dissolving the boundary between the university and the surrounding parkland.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>12</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-08 13:31:53]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-08 13:31:53]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:34:53]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:34:53]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[madrid-university__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[27]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_vimeo_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_hover_video_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[0]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_old_date]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2026-03-09]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773146092]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[madrid-university]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Building the Madrid University]]></title>
-		<link>http://archie.mikimalio.com/?p=58</link>
-		<pubDate>Mon, 09 Mar 2026 14:20:04 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=58</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"id":27,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/university_04.webp" alt="" class="wp-image-27"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
-<p>The new Faculty of Sciences building for the Universidad Complutense completes the historic campus axis laid out by Modesto López Otero in the 1930s while introducing a thoroughly contemporary language of terracotta screens, shaded colonnades and flexible laboratory floors. The brief called for a building capable of housing wet labs, computational research suites and undergraduate teaching spaces within a single adaptable structure — a challenge resolved through a generous 8.4-metre structural grid that accommodates all three programme types without modification. Shared seminar rooms, informal study terraces and a public café occupy the ground floor, dissolving the boundary between the university and the surrounding parkland.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Sustainability targets were embedded into the design from the earliest stage of the competition brief, resulting in a building that generates 40% of its energy needs from photovoltaic panels integrated into the horizontal brise-soleil of the south and west facades. A passive cooling system draws night air through perforated concrete ceiling panels, reducing mechanical cooling demand by a third compared to conventional laboratory buildings of equivalent size. The faculty opened in September 2024 and immediately became the largest certified Nearly Zero Energy Building on any Spanish university campus.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>58</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 14:20:04]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 14:20:04]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:36:47]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:36:47]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[building-the-madrid-university__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="2024"><![CDATA[2024]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773146207]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[building-the-madrid-university]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Family House in Marseille]]></title>
-		<link>http://archie.mikimalio.com/?p=60</link>
-		<pubDate>Mon, 09 Mar 2026 14:20:38 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=60</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"id":14,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/family_house_01.webp" alt="" class="wp-image-14"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
-<p>Positioned on a rocky promontory above the Mediterranean at the edge of the Calanques National Park, this family house responds to one of the most demanding site constraints imaginable — extreme summer heat, salt-laden winds, protected vegetation and panoramic views that must be earned rather than presumed. The building is organised as three interlocking limestone volumes that step with the natural terracing of the hillside, their arrangement generating shaded external courtyards that channel the prevailing mistral into natural ventilation paths through the house. All construction materials were sourced within 50 kilometres to minimise the environmental footprint of a remote build.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The main living space occupies the uppermost volume and is oriented precisely to frame a view of the open sea framed by two limestone headlands, visible only when standing at the kitchen counter — a moment of deliberate architectural restraint that makes the panorama feel discovered rather than displayed. Brise-soleil of locally quarried travertine fins control solar gain on the south elevation while remaining visually consistent with the rock formations of the hillside. The house has been awarded the Prix Départemental d'Architecture and featured in numerous European architectural publications.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>60</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 14:20:38]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 14:20:38]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:36:47]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:36:47]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[family-house-in-marseille__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="2024"><![CDATA[2024]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773146207]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[family-house-in-marseille]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[What lead to the Berlin Residence]]></title>
-		<link>http://archie.mikimalio.com/?p=61</link>
-		<pubDate>Mon, 09 Mar 2026 14:20:52 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=61</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"id":15,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/residence_01.webp" alt="" class="wp-image-15"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
-<p>Located on a narrow infill plot between two Wilhelminian-era apartment blocks, the Berlin Residence navigates the strict height and setback regulations of its conservation area by pushing its programme into a compact five-storey section. The street facade is composed of hand-pressed dark clinker brick that weathers the same tones as its neighbours, punctuated by deep-set window reveals that frame specific views into the mature linden trees of the adjacent square. Internally, the plan organises living, working and sleeping across split levels connected by a sculptural concrete stair that also serves as the building's thermal mass.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The clients, a writer and a photographer, required spaces that could transition fluidly between domestic intimacy and professional use. A top-floor studio with north-facing glazing opens onto a private roof terrace planted with ornamental grasses and sedum, its floor structure doubling as a rainwater retention layer. The residence achieves Passive House standard through a triple-glazed envelope, mechanical ventilation with heat recovery and a photovoltaic array integrated into the roof parapet — making the house effectively energy self-sufficient across the calendar year.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>61</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 14:20:52]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 14:20:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:36:46]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:36:46]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[what-lead-to-the-berlin-residence__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="2025"><![CDATA[2025]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1773146206]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[what-lead-to-the-berlin-residence]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
 		<title><![CDATA[Fitting a Swimming Pool to Prague]]></title>
-		<link>http://archie.mikimalio.com/fitting-a-swimming-pool-to-prague/</link>
-		<pubDate>Mon, 09 Mar 2026 14:21:59 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=62</guid>
+		<link>https://archie.minimalio.org/fitting-a-swimming-pool-to-prague/</link>
+		<pubDate>Thu, 06 Mar 2025 14:21:59 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?p=62</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
@@ -1569,7 +1372,7 @@
 
 <!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"id":17,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/swimming_pool_02.webp" alt="" class="wp-image-17"/></figure>
+<figure class="wp-block-image size-full"><img src="https://archie.minimalio.org/wp-content/uploads/2026/03/swimming_pool_02.webp" alt="" class="wp-image-17"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -1587,10 +1390,10 @@
 <!-- /wp:columns -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>62</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 14:21:59]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 14:21:59]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:37:19]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:37:19]]></wp:post_modified_gmt>
+		<wp:post_date><![CDATA[2025-03-06 14:21:59]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-03-06 14:21:59]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-10 10:15:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-10 10:15:27]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[fitting-a-swimming-pool-to-prague]]></wp:post_name>
@@ -1603,15 +1406,15 @@
 										<category domain="category" nicename="2025"><![CDATA[2025]]></category>
 						<wp:postmeta>
 		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
-		<wp:meta_value><![CDATA[17]]></wp:meta_value>
+		<wp:meta_value><![CDATA[19]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title><![CDATA[Little but Big Train Station]]></title>
-		<link>http://archie.mikimalio.com/little-but-big-train-station/</link>
-		<pubDate>Mon, 09 Mar 2026 14:22:30 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=63</guid>
+		<link>https://archie.minimalio.org/little-but-big-train-station/</link>
+		<pubDate>Fri, 09 Jan 2026 14:22:30 +0000</pubDate>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?p=63</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
@@ -1620,7 +1423,7 @@
 
 <!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"id":20,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/trainstation_01.webp" alt="" class="wp-image-20"/></figure>
+<figure class="wp-block-image size-full"><img src="https://archie.minimalio.org/wp-content/uploads/2026/03/trainstation_01.webp" alt="" class="wp-image-20"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -1638,10 +1441,10 @@
 <!-- /wp:columns -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>63</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-09 14:22:30]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-09 14:22:30]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:37:01]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:37:01]]></wp:post_modified_gmt>
+		<wp:post_date><![CDATA[2026-01-09 14:22:30]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-09 14:22:30]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-03-10 10:14:54]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-10 10:14:54]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[little-but-big-train-station]]></wp:post_name>
@@ -1659,10 +1462,10 @@
 							</item>
 					<item>
 		<title><![CDATA[Most Proud of Concert Hall]]></title>
-		<link>http://archie.mikimalio.com/most-proud-of-concert-hall/</link>
+		<link>https://archie.minimalio.org/most-proud-of-concert-hall/</link>
 		<pubDate>Mon, 09 Mar 2026 14:22:58 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/domains/archie.mikimalio.com/?p=69</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://archie.minimalio.org/?p=69</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
@@ -1671,7 +1474,7 @@
 
 <!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"id":13,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="http://archie.mikimalio.com/domains/archie.mikimalio.com/wp-content/uploads/2026/03/concert_hall_01.webp" alt="" class="wp-image-13"/></figure>
+<figure class="wp-block-image size-full"><img src="https://archie.minimalio.org/wp-content/uploads/2026/03/concert_hall_01.webp" alt="" class="wp-image-13"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -1691,8 +1494,8 @@
 		<wp:post_id>69</wp:post_id>
 		<wp:post_date><![CDATA[2026-03-09 14:22:58]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-03-09 14:22:58]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:36:58]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:36:58]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-03-10 10:14:44]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-03-10 10:14:44]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[most-proud-of-concert-hall]]></wp:post_name>
@@ -1708,31 +1511,6 @@
 		<wp:meta_value><![CDATA[13]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
-					<item>
-		<title><![CDATA[Custom Styles]]></title>
-		<link>http://archie.mikimalio.com/wp-global-styles-minimalio/</link>
-		<pubDate>Tue, 10 Mar 2026 12:34:55 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">http://archie.mikimalio.com/wp-global-styles-minimalio/</guid>
-		<description></description>
-		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>151</wp:post_id>
-		<wp:post_date><![CDATA[2026-03-10 12:34:55]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-03-10 12:34:55]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-03-10 12:34:55]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-03-10 12:34:55]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[wp-global-styles-minimalio]]></wp:post_name>
-		<wp:status><![CDATA[publish]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="wp_theme" nicename="minimalio"><![CDATA[minimalio]]></category>
-						</item>
 				</channel>
 </rss>
 	

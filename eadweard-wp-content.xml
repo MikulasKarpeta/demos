@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	
+	<!-- generator="WordPress/7.2" created="2027-01-01 13:27" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -27,15 +27,15 @@
 
 <channel>
 	<title>Eadweard Muybridge</title>
-	<link>https://eadweard.mikimalio.com</link>
+	<link>https://eadweard.minimalio.org</link>
 	<description></description>
-	<pubDate>Tue, 01 Jul 2025 13:56:11 +0000</pubDate>
+	<pubDate>Fri, 01 Jan 2027 13:27:22 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>https://eadweard.mikimalio.com</wp:base_site_url>
-	<wp:base_blog_url>https://eadweard.mikimalio.com</wp:base_blog_url>
+	<wp:base_site_url>https://eadweard.minimalio.org</wp:base_site_url>
+	<wp:base_blog_url>https://eadweard.minimalio.org</wp:base_blog_url>
 
-		<wp:author><wp:author_id>2</wp:author_id><wp:author_login><![CDATA[Minimalio]]></wp:author_login><wp:author_email><![CDATA[minimalio@minimalio.org]]></wp:author_email><wp:author_display_name><![CDATA[Minimalio]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>2</wp:author_id><wp:author_login><![CDATA[root]]></wp:author_login><wp:author_email><![CDATA[minimalio@minimalio.org]]></wp:author_email><wp:author_display_name><![CDATA[Minimalio]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 		<wp:category>
 		<wp:term_id>7</wp:term_id>
@@ -79,14 +79,14 @@
 			<wp:term><wp:term_id>3</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug><![CDATA[main-menu]]></wp:term_slug><wp:term_name><![CDATA[main-menu]]></wp:term_name>
 </wp:term>
 
-	
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 		<item>
 		<title><![CDATA[Home]]></title>
-		<link>https://eadweard.mikimalio.com/</link>
+		<link>https://eadweard.minimalio.org/</link>
 		<pubDate>Thu, 15 May 2025 11:12:48 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?page_id=9</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?page_id=9</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -111,13 +111,13 @@
 							</item>
 					<item>
 		<title><![CDATA[No. 760]]></title>
-		<link>https://eadweard.mikimalio.com/portfolio/no-760/</link>
+		<link>https://eadweard.minimalio.org/portfolio/no-760/</link>
 		<pubDate>Sun, 15 Dec 2024 11:30:00 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?post_type=portfolio&#038;p=13</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?post_type=portfolio&#038;p=13</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:image {"id":42,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp" alt="" class="wp-image-42"/></figure>
+<figure class="wp-block-image size-full"><img src="https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp" alt="" class="wp-image-42"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:columns -->
@@ -204,10 +204,10 @@
 							</item>
 					<item>
 		<title><![CDATA[No. 775]]></title>
-		<link>https://eadweard.mikimalio.com/portfolio/no-775/</link>
+		<link>https://eadweard.minimalio.org/portfolio/no-775/</link>
 		<pubDate>Fri, 15 Nov 2024 11:22:37 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?post_type=portfolio&#038;p=14</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?post_type=portfolio&#038;p=14</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:heading {"textAlign":"center","level":4} -->
 <h4 class="wp-block-heading has-text-align-center">Plate Number 775. Adjutant, flying run</h4>
@@ -218,7 +218,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:image {"id":143,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp" alt="" class="wp-image-143"/></figure>
+<figure class="wp-block-image size-full"><img src="https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp" alt="" class="wp-image-143"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:spacer {"height":"1rem"} -->
@@ -258,8 +258,8 @@
 		<wp:post_id>14</wp:post_id>
 		<wp:post_date><![CDATA[2024-11-15 11:22:37]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2024-11-15 11:22:37]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 13:53:16]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 13:53:16]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2025-05-19 11:54:14]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-05-19 11:54:14]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[no-775]]></wp:post_name>
@@ -269,14 +269,14 @@
 		<wp:post_type><![CDATA[portfolio]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="portfolio-categories" nicename="people"><![CDATA[People]]></category>
+										<category domain="portfolio-categories" nicename="animals"><![CDATA[Animals]]></category>
 						<wp:postmeta>
 		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[97]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_hover_image_id]]></wp:meta_key>
@@ -305,10 +305,10 @@
 							</item>
 					<item>
 		<title><![CDATA[No. 484]]></title>
-		<link>https://eadweard.mikimalio.com/portfolio/no-484/</link>
+		<link>https://eadweard.minimalio.org/portfolio/no-484/</link>
 		<pubDate>Tue, 15 Oct 2024 11:24:34 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?post_type=portfolio&#038;p=18</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?post_type=portfolio&#038;p=18</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:heading {"textAlign":"center","level":4} -->
 <h4 class="wp-block-heading has-text-align-center">Plate Number 484. A: Sweeping. B: Dusting a room</h4>
@@ -325,7 +325,7 @@
 <!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"id":108,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp" alt="" class="wp-image-108"/></figure>
+<figure class="wp-block-image size-full"><img src="https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp" alt="" class="wp-image-108"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -402,10 +402,10 @@
 							</item>
 					<item>
 		<title><![CDATA[plate_number_760._cockatoo_flying_2014.79.685]]></title>
-		<link>https://eadweard.mikimalio.com/plate_number_760-_cockatoo_flying_2014-79-685/</link>
+		<link>https://eadweard.minimalio.org/portfolio/no-126/plate_number_760-_cockatoo_flying_2014-79-685/</link>
 		<pubDate>Thu, 15 May 2025 11:21:26 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -418,12 +418,12 @@
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[plate_number_760-_cockatoo_flying_2014-79-685]]></wp:post_name>
 		<wp:status><![CDATA[inherit]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
+		<wp:post_parent>12</wp:post_parent>
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp]]></wp:meta_value>
@@ -435,10 +435,10 @@
 							</item>
 					<item>
 		<title><![CDATA[THOUGTS]]></title>
-		<link>https://eadweard.mikimalio.com/thoughts/</link>
+		<link>https://eadweard.minimalio.org/thoughts/</link>
 		<pubDate>Thu, 15 May 2025 14:31:06 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?page_id=60</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?page_id=60</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -467,15 +467,15 @@
 							</item>
 					<item>
 		<title><![CDATA[ABOUT ME]]></title>
-		<link>https://eadweard.mikimalio.com/about-me/</link>
+		<link>https://eadweard.minimalio.org/about-me/</link>
 		<pubDate>Thu, 15 May 2025 14:31:35 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?page_id=62</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?page_id=62</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"id":228,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/Eadweard-portrait.webp" alt="" class="wp-image-228"/></figure>
+<figure class="wp-block-image size-full"><img src="https://eadweard.minimalio.org/wp-content/uploads/2025/05/Eadweard-portrait.webp" alt="" class="wp-image-228"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 
@@ -515,10 +515,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://eadweard.mikimalio.com/64/</link>
+		<link>https://eadweard.minimalio.org/64/</link>
 		<pubDate>Thu, 15 May 2025 14:34:54 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=64</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?p=64</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -580,10 +580,10 @@
 							</item>
 					<item>
 		<title><![CDATA[]]></title>
-		<link>https://eadweard.mikimalio.com/65/</link>
+		<link>https://eadweard.minimalio.org/65/</link>
 		<pubDate>Thu, 15 May 2025 14:34:54 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=65</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?p=65</guid>
 		<description></description>
 		<content:encoded><![CDATA[ ]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -645,10 +645,10 @@
 							</item>
 					<item>
 		<title><![CDATA[WORK]]></title>
-		<link>https://eadweard.mikimalio.com/work/</link>
+		<link>https://eadweard.minimalio.org/work/</link>
 		<pubDate>Thu, 15 May 2025 14:34:54 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=66</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?p=66</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -710,10 +710,10 @@
 							</item>
 					<item>
 		<title><![CDATA[minimalio]]></title>
-		<link>https://eadweard.mikimalio.com/minimalio/</link>
+		<link>https://eadweard.minimalio.org/minimalio/</link>
 		<pubDate>Thu, 15 May 2025 14:35:46 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/2025/05/15/minimalio/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/2025/05/15/minimalio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[.vertical .menu-main-container {margin-top: 10rem!important}
 
@@ -723,27 +723,13 @@
 
 .posts-ajax__categories-wrapper span, .posts__categories-wrapper span {
 	font-size:16px;
-}
-
-body {
-	margin-top:1rem;
-}
-
-.header__brand {
-	font-family:Baskervville;
-	font-weight:100;
-}
-
-
-@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
-]]></content:encoded>
+}]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>68</wp:post_id>
 		<wp:post_date><![CDATA[2025-05-15 14:35:46]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2025-05-15 14:35:46]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-05-20 10:50:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-05-20 10:50:51]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-31 12:55:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-31 12:55:15]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[minimalio]]></wp:post_name>
@@ -756,10 +742,10 @@ body {
 														</item>
 					<item>
 		<title><![CDATA[plate_number_775.__adjutant_flying_run_2014.79.698]]></title>
-		<link>https://eadweard.mikimalio.com/plate_number_775-__adjutant_flying_run_2014-79-698-2/</link>
+		<link>https://eadweard.minimalio.org/plate_number_775-__adjutant_flying_run_2014-79-698-2/</link>
 		<pubDate>Fri, 16 May 2025 12:27:02 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-1.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-1.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -777,7 +763,7 @@ body {
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-1.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-1.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-1.webp]]></wp:meta_value>
@@ -789,10 +775,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474]]></title>
-		<link>https://eadweard.mikimalio.com/portfolio/no-775/plate_number_484-_a_sweeping-_b_dusting_a_room_2014-79-474-3/</link>
+		<link>https://eadweard.minimalio.org/portfolio/no-775/plate_number_484-_a_sweeping-_b_dusting_a_room_2014-79-474-3/</link>
 		<pubDate>Fri, 16 May 2025 12:42:05 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -810,7 +796,7 @@ body {
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp]]></wp:meta_value>
@@ -822,10 +808,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474]]></title>
-		<link>https://eadweard.mikimalio.com/plate_number_484-_a_sweeping-_b_dusting_a_room_2014-79-474-4/</link>
+		<link>https://eadweard.minimalio.org/plate_number_484-_a_sweeping-_b_dusting_a_room_2014-79-474-4/</link>
 		<pubDate>Fri, 16 May 2025 14:04:34 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-20250516-140434.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-20250516-140434.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -843,7 +829,7 @@ body {
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-20250516-140434.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-20250516-140434.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-20250516-140434.webp]]></wp:meta_value>
@@ -855,10 +841,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[plate_number_775.__adjutant_flying_run_2014.79.698]]></title>
-		<link>https://eadweard.mikimalio.com/plate_number_775-__adjutant_flying_run_2014-79-698-4/</link>
+		<link>https://eadweard.minimalio.org/plate_number_775-__adjutant_flying_run_2014-79-698-4/</link>
 		<pubDate>Fri, 16 May 2025 14:05:07 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -876,7 +862,7 @@ body {
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp]]></wp:meta_value>
@@ -888,10 +874,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[plate_number_760._cockatoo_flying_2014.79.685]]></title>
-		<link>https://eadweard.mikimalio.com/plate_number_760-_cockatoo_flying_2014-79-685-4/</link>
+		<link>https://eadweard.minimalio.org/plate_number_760-_cockatoo_flying_2014-79-685-4/</link>
 		<pubDate>Fri, 16 May 2025 14:05:44 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685-1-20250516-140544.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685-1-20250516-140544.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -909,7 +895,7 @@ body {
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685-1-20250516-140544.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685-1-20250516-140544.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/05/plate_number_760._cockatoo_flying_2014.79.685-1-20250516-140544.webp]]></wp:meta_value>
@@ -921,10 +907,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[Thoughts on no. 814]]></title>
-		<link>https://eadweard.mikimalio.com/thoughts-on-no-814/</link>
+		<link>https://eadweard.minimalio.org/thoughts-on-no-814/</link>
 		<pubDate>Mon, 19 May 2025 12:31:20 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=213</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?p=213</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
@@ -943,7 +929,7 @@ body {
 <!-- /wp:columns -->
 
 <!-- wp:image {"id":42,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp" alt="" class="wp-image-42"/></figure>
+<figure class="wp-block-image size-full"><img src="https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_760._cockatoo_flying_2014.79.685.webp" alt="" class="wp-image-42"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:columns -->
@@ -988,10 +974,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[Thoughts on no. 968]]></title>
-		<link>https://eadweard.mikimalio.com/thoughts-on-no-968/</link>
+		<link>https://eadweard.minimalio.org/thoughts-on-no-968/</link>
 		<pubDate>Mon, 19 May 2025 12:31:49 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=215</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?p=215</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
@@ -1010,7 +996,7 @@ body {
 <!-- /wp:columns -->
 
 <!-- wp:image {"id":143,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp" alt="" class="wp-image-143"/></figure>
+<figure class="wp-block-image size-full"><img src="https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_775.__adjutant_flying_run_2014.79.698-20250516-140507.webp" alt="" class="wp-image-143"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:columns -->
@@ -1055,10 +1041,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[Thoughts on no. 489]]></title>
-		<link>https://eadweard.mikimalio.com/thoughts-on-no-489-3/</link>
+		<link>https://eadweard.minimalio.org/thoughts-on-no-489-3/</link>
 		<pubDate>Mon, 19 May 2025 12:32:24 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=217</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/?p=217</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
@@ -1077,7 +1063,7 @@ body {
 <!-- /wp:columns -->
 
 <!-- wp:image {"id":108,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp" alt="" class="wp-image-108"/></figure>
+<figure class="wp-block-image size-full"><img src="https://eadweard.minimalio.org/wp-content/uploads/2025/05/plate_number_484._a_sweeping._b_dusting_a_room_2014.79.474-2.webp" alt="" class="wp-image-108"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:columns -->
@@ -1122,10 +1108,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[Eadweard-portrait]]></title>
-		<link>https://eadweard.mikimalio.com/about-me/eadweard-portrait/</link>
+		<link>https://eadweard.minimalio.org/about-me/eadweard-portrait/</link>
 		<pubDate>Mon, 19 May 2025 12:43:55 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/Eadweard-portrait.webp</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/wp-content/uploads/2025/05/Eadweard-portrait.webp</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -1143,7 +1129,7 @@ body {
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://eadweard.mikimalio.com/wp-content/uploads/2025/05/Eadweard-portrait.webp]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://eadweard.minimalio.org/wp-content/uploads/2025/05/Eadweard-portrait.webp]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2025/05/Eadweard-portrait.webp]]></wp:meta_value>
@@ -1155,10 +1141,10 @@ body {
 							</item>
 					<item>
 		<title><![CDATA[Navigation]]></title>
-		<link>https://eadweard.mikimalio.com/navigation/</link>
+		<link>https://eadweard.minimalio.org/navigation/</link>
 		<pubDate>Thu, 15 May 2025 11:07:44 +0000</pubDate>
 		<dc:creator><![CDATA[]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/2025/05/15/navigation/</guid>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/2025/05/15/navigation/</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:page-list /-->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -1179,10 +1165,10 @@ body {
 														</item>
 					<item>
 		<title><![CDATA[Custom Styles]]></title>
-		<link>https://eadweard.mikimalio.com/wp-global-styles-minimalio/</link>
+		<link>https://eadweard.minimalio.org/wp-global-styles-minimalio/</link>
 		<pubDate>Thu, 15 May 2025 11:12:38 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/2025/05/15/wp-global-styles-minimalio/</guid>
+		<dc:creator><![CDATA[root]]></dc:creator>
+		<guid isPermaLink="false">https://eadweard.minimalio.org/2025/05/15/wp-global-styles-minimalio/</guid>
 		<description></description>
 		<content:encoded><![CDATA[{"version": 3, "isGlobalStylesUserThemeJSON": true }]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -1202,227 +1188,6 @@ body {
 		<wp:is_sticky>0</wp:is_sticky>
 										<category domain="wp_theme" nicename="minimalio"><![CDATA[minimalio]]></category>
 						</item>
-					<item>
-		<title><![CDATA[Thoughts on no. 489]]></title>
-		<link>https://eadweard.mikimalio.com/?p=189</link>
-		<pubDate>Mon, 19 May 2025 12:18:52 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=189</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->
-
-<!-- wp:image {"id":120,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_736._egyptian_camel_racking_2014.79.661-2.webp" alt="" class="wp-image-120"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>189</wp:post_id>
-		<wp:post_date><![CDATA[2025-05-19 12:18:52]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-05-19 12:18:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 13:51:15]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 13:51:15]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[thoughts-on-no-489__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="animals"><![CDATA[Animals]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1751377875]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[thoughts-on-no-489]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Thoughts on no. 425]]></title>
-		<link>https://eadweard.mikimalio.com/?p=212</link>
-		<pubDate>Mon, 19 May 2025 12:30:22 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=212</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->
-
-<!-- wp:image {"id":122,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_757._pigeon_flying_2014.79.682-2.webp" alt="" class="wp-image-122"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>212</wp:post_id>
-		<wp:post_date><![CDATA[2025-05-19 12:30:22]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-05-19 12:30:22]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 13:51:15]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 13:51:15]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[thoughts-on-no-425__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="animals"><![CDATA[Animals]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_dp_original]]></wp:meta_key>
-		<wp:meta_value><![CDATA[189]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1751377875]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[thoughts-on-no-425]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title><![CDATA[Thoughts on no. 489]]></title>
-		<link>https://eadweard.mikimalio.com/?p=214</link>
-		<pubDate>Mon, 19 May 2025 12:30:57 +0000</pubDate>
-		<dc:creator><![CDATA[Minimalio]]></dc:creator>
-		<guid isPermaLink="false">https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/?p=214</guid>
-		<description></description>
-		<content:encoded><![CDATA[<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->
-
-<!-- wp:image {"id":109,"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://eadweard.mikimalio.com/domains/eadweard.mikimalio.com/wp-content/uploads/2025/05/plate_number_503._miscellaneous_stooping_etc._2014.79.489-2.webp" alt="" class="wp-image-109"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>214</wp:post_id>
-		<wp:post_date><![CDATA[2025-05-19 12:30:57]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2025-05-19 12:30:57]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2025-07-01 13:51:15]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2025-07-01 13:51:15]]></wp:post_modified_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[open]]></wp:ping_status>
-		<wp:post_name><![CDATA[thoughts-on-no-489-2__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[post]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-										<category domain="category" nicename="people"><![CDATA[People]]></category>
-						<wp:postmeta>
-		<wp:meta_key><![CDATA[_dp_original]]></wp:meta_key>
-		<wp:meta_value><![CDATA[189]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1751377875]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[thoughts-on-no-489-2]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
 				</channel>
 </rss>
 	
